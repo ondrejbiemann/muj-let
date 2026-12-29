@@ -73,6 +73,7 @@ Appka běží jako soukromý artefakt „Můj let“, https://claude.ai/artifact
 - Mraky (`oblacnost*`, `dest*`) v živé verzi třikrát denně obnovuje naplánovaná úloha. Tyhle soubory proto nenahrávej. Místně je obnoví `bash data/mraky/oblacnost.sh app`.
 
 ## Co zbývá
+- Čeká na pokyn uživatele (stav 29. 12. 2026 večer): mapy natočené na sever s přepínačem střelky (`app/mapa.js`, `app/index.html`) jsou jen v místní záloze. Do živé verze v Claude ani na GitHub ještě nešly. Stejně tak nové stání z dávky 3D letišť v `app/real`, ta nejsou ani uložená, ani ověřená přes `over.mjs`.
 - Čas cesty na letiště z aktuální polohy (`Spočítat z místa, kde teď jsem` v kroku za krokem) je jen odhad ze vzdálenosti vzdušnou čarou, poloha neopouští telefon. Přesný čas by chtěl mapovou službu přes vlastní server. Uvnitř Claude poloha nejspíš nepůjde.
 - Nápad uživatele: navigace s telefonem před sebou (šipka přes obraz kamery podle kompasu a polohy). Půjde jen na vlastním webu, uvnitř budov bude nepřesná.
 - Cesta k dopravě po příletu: Frankfurt, Düsseldorf, Madrid T4, Mnichov T2 a Bangkok mají u části zastávek jen směr a vzdálenost vzduchem, protože cesta vede vnitřkem budovy a v OpenStreetMap není (appka to píše). Vídeň vede k taxi kus po silnici. Okem jsou zkontrolované jen PRG, VIE, BER, BRU, CPH, HAM, FRA, KRK, AMS, CDG a LHR, ostatní jen podle výpisu skriptu. Čísla linek jsou z OpenStreetMap, stav 29. 12. 2026, po čase pusť `okoli.py --vse --znovu`.
