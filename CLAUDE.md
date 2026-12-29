@@ -10,7 +10,7 @@ Osobní webová aplikace pro telefon: 3D let podle skutečných dat, průvodce l
 - `npm install`, `npm start` → http://localhost:5173. `npm start -- --sit` zpřístupní appku i telefonu na stejné Wi-Fi.
 - Hledání na webu potřebuje `.env` s `ANTHROPIC_API_KEY` (vzor `.env.priklad`). Bez něj funguje vše ostatní.
 - `npm run kontrola` po každé změně (syntaxe, JSON, mapy). `npm run motor` po změně ve složce `motor/`.
-- Testy: `pip install playwright pillow`, `playwright install chromium`, pak `python testy/mapa.py prgC,addT`, `python testy/navigace.py addT`, `python testy/prestup.py`. Obrázky jsou v `testy/vystup/`, vždy se na ně podívej. Na Windows nastav `PYTHONUTF8=1` (terminál ve VS Code to má nastavené).
+- Testy: `pip install playwright pillow`, `playwright install chromium`, pak `python testy/mapa.py prgC,addT`, `python testy/navigace.py addT`, `python testy/prestup.py`, `python testy/doprava.py prilet,vieP,berP,bruP` (cesta k dopravě po příletu). Obrázky jsou v `testy/vystup/`, vždy se na ně podívej. Na Windows nastav `PYTHONUTF8=1` (terminál ve VS Code to má nastavené).
 - Python skripty spouštěj z kořene projektu.
 
 ## Co kde je
@@ -24,6 +24,8 @@ Osobní webová aplikace pro telefon: 3D let podle skutečných dat, průvodce l
 | `app/mapa.js` | Mapa terminálu: místnosti, karta, navigace, seznam míst |
 | `app/pudorys.js` | půdorys: hledání trasy v mřížce 2 m, pokyny pro chůzi; `SEZ` = letiště se skutečnou mapou |
 | `app/mapakres.js` | kreslení mapy, posun a přiblížení |
+| `app/okoli.js` | cesta od východu z terminálu k zastávce, vlaku, metru a taxi po příletu: načtení okolí, hledání trasy po chodnících, výběr zastávky podle řádku dopravy, pokyny pro chůzi |
+| `app/okoli/0.json` až `3.json` | okolí terminálů z OpenStreetMap (chodníky, východy, zastávky s linkami, taxi), 53 letišť rozdělených podle součtu kódu jako lety. Víc souborů být nesmí |
 | `app/dopravci.js` | barvy ocasů |
 | `app/pismo/` | přibalená písma (licence OFL): `text*` běžný text, `tabule*` úzké písmo pro časy, kódy a gaty (`--tab`) |
 | `app/svet3d.js` | SESTAVENÝ 3D motor, needituj; zdroj je `motor/scena.js` a okolní soubory |
@@ -32,6 +34,7 @@ Osobní webová aplikace pro telefon: 3D let podle skutečných dat, průvodce l
 | `app/lety`, `cisla`, `real`, `letiste`, `svet`, `teren` | velká data: lety, stání, krajina |
 | `data/osm` | výřezy OSM a skripty na půdorysy |
 | `data/db` | podklady pro `databaze.json` |
+| `data/okoli` | `okoli.py KÓD…` stáhne okolí letiště z Overpass a vyrobí `app/okoli`; `--cile N` přidá nejčastější cíle z Prahy a Vídně, `--vse` znovu vyrobí vše stažené, `--znovu` stáhne znovu, `--obr SLOŽKA` nakreslí náhledy tras. `stazeno` = stažená data, `hotove` = jednotlivá letiště |
 | `data/letiste3d` | `osm.py KÓD…` vezme 3D letiště (`app/real`) z OpenStreetMap: budovy a plochy, u letišť s vymyšlenou řadou stání i stání a pojezdové čáry; `--cele` to samé zkusí u každého letiště, `--zpet` vrátí původní stav ze složky `puvodni`. `over.mjs KÓD…` ověří, že motor najde trasu, `trasa.mjs KÓD > t.json` a `trasa.py t.json obr.png` nakreslí trasy shora a vypíší metry mimo dlažbu |
 | `app/zem/*.json` | skutečný pohyb po zemi z adsb.lol: u letiště `o` odlety a `p` přílety podle volacího znaku `[x, y, kolikrát tam stál, z kolika dnů, dráha, kolikrát, z kolika]`, `a` stání, kde společnost stojí nejčastěji. `t` čtverce 25 m se směry, kudy letadla opravdu pojíždějí. Motor podle toho postaví letadlo na skutečné stání, vybere skutečnou dráhu a vede trasu po používaných čarách, appka pod letem píše, co je skutečné a co odhad (`zemT` v `app.js`) |
 | `data/zem` | `vse.sh složka dny…` přečte den záznamů adsb.lol (asi 3,5 GB, jen proudem) a uloží pohyb po zemi, `shrn.py složka` z toho udělá `app/zem`, `over.mjs` ověří, že motor trasy pořád najde, `kresli.mjs KÓD > t.json` a `kresli.py t.json obr.png` nakreslí trasy přes skutečný provoz. Po větší změně stání v `app/real` pusť `shrn.py` znovu |
@@ -70,6 +73,7 @@ Appka běží jako soukromý artefakt „Můj let“, https://claude.ai/artifact
 - Mraky (`oblacnost*`, `dest*`) v živé verzi třikrát denně obnovuje naplánovaná úloha. Tyhle soubory proto nenahrávej. Místně je obnoví `bash data/mraky/oblacnost.sh app`.
 
 ## Co zbývá
+- Cesta k dopravě po příletu: Frankfurt, Düsseldorf, Madrid T4, Mnichov T2 a Bangkok mají u části zastávek jen směr a vzdálenost vzduchem, protože cesta vede vnitřkem budovy a v OpenStreetMap není (appka to píše). Vídeň vede k taxi kus po silnici. Okem jsou zkontrolované jen PRG, VIE, BER, BRU, CPH, HAM, FRA, KRK, AMS, CDG a LHR, ostatní jen podle výpisu skriptu. Čísla linek jsou z OpenStreetMap, stav 29. 12. 2026, po čase pusť `okoli.py --vse --znovu`.
 - Skutečné stání, dráha a provoz na pojezdových drahách: data jsou jen tam, kde adsb.lol vidí letadla na zemi (Stockholm například chybí). Krajina těsně kolem 47 letišť (`app/kraje.json`) je vygenerovaná a jen z jedné strany letiště. Když se tam doopravdy létá jinak (Praha skoro vždy z dráhy 24), má přednost skutečná dráha a krajina kolem je pak jen přibližná (`proLet` v `motor/letiste3d.js`). Ručně postavená Praha zůstala jen pro ukázkový let a pro start z dráhy 06. Trasa pojíždění je vypočtená, jen dává přednost čarám a směrům, kudy letadla opravdu jezdí. Gate, přepážky a pás se zavazadly bere appka z tabulí letišť (`server/tabule.js`), zatím jen Praha a Vídeň a jen s vlastním serverem. Uvnitř Claude to nejde, tam se appka ven nedostane. Další letiště je potřeba přidat po jednom.
 - 3D letiště: pole `osm` v `app/real` říká, odkud letiště je (2 = celé z OpenStreetMap, 1 = jen budovy a plochy, chybí = odhad). AMS, LIS, BRU, MXP, STN a BRQ mají v OSM málo stání, zůstaly na 1. LGW je odhad. Další letiště podle provozu se dají přidávat dávkou, vždy s kontrolou `over.mjs`.
 - Varšava: gaty 1N až 4N jsou jen odhad polohy (appka to píše), ceny MHD chybí, tip o lince S3 platí jen do 16. 1. 2027.

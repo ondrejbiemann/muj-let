@@ -1,6 +1,6 @@
 // Díky tomuhle souboru jde appka přidat na plochu telefonu a otevře se i bez připojení.
 // Zapíná se jen na vlastní adrese (https), uvnitř Claude ne. Co už jednou načetla, má příště po ruce.
-const VERZE = 'mujlet-1', ZAKLAD = ['./', 'index.html', 'app.js', 'data.js', 'dopravci.js', 'pudorys.js', 'mapakres.js', 'mapa.js', 'cesta.js', 'pruvodce.js', 'svet3d.js', 'databaze.json', 'pismo/text.woff2', 'pismo/text-ext.woff2', 'pismo/tabule.woff2', 'pismo/tabule-ext.woff2', 'manifest.webmanifest', 'ikona-192.png'];
+const VERZE = 'mujlet-1', ZAKLAD = ['./', 'index.html', 'app.js', 'data.js', 'dopravci.js', 'pudorys.js', 'okoli.js', 'mapakres.js', 'mapa.js', 'cesta.js', 'pruvodce.js', 'svet3d.js', 'databaze.json', 'pismo/text.woff2', 'pismo/text-ext.woff2', 'pismo/tabule.woff2', 'pismo/tabule-ext.woff2', 'manifest.webmanifest', 'ikona-192.png'];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(VERZE).then((c) => Promise.all(ZAKLAD.map((u) => c.add(u).catch(() => null)))).then(() => self.skipWaiting())); });
 self.addEventListener('activate', (e) => { e.waitUntil(caches.keys().then((k) => Promise.all(k.filter((n) => n !== VERZE).map((n) => caches.delete(n)))).then(() => self.clients.claim())); });
 const uloz = (q, r) => { if (r && r.ok && r.type === 'basic') { const k = r.clone(); caches.open(VERZE).then((c) => c.put(q, k)).catch(() => {}); } return r; };

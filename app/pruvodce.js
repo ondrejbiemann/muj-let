@@ -8,8 +8,8 @@ window.Pruvodce = (K) => { // K: spojení s aplikací { L(), sv(), ulozL, okenko
 
   // ================= průvodce letištěm: krok za krokem (cesta.js) a mapa terminálu (mapa.js)
   let strana = 0, LK = null, UZ = []; // u cesty s přestupem má každé letiště vlastní záložku; LK = let, ke kterému záložka patří
-  const kroky = Cesta({ ...K, L: () => LK || K.L(), el, pam, zapis, text, claude, chyba, zdroje, plan: () => karta(1) });
-  const karta = (n) => { [['tK', 'kroky'], ['tM', 'mapaW']].forEach(([b, o], j) => { $(b).setAttribute('aria-pressed', String(j === n)); $(o).hidden = j !== n; }); $('plan').scrollTop = 0; (n ? kroky.mapa : kroky.kresli)(strana); };
+  const kroky = Cesta({ ...K, L: () => LK || K.L(), el, pam, zapis, text, claude, chyba, zdroje, plan: (x) => karta(1, x) });
+  const karta = (n, x) => { [['tK', 'kroky'], ['tM', 'mapaW']].forEach(([b, o], j) => { $(b).setAttribute('aria-pressed', String(j === n)); $(o).hidden = j !== n; }); $('plan').scrollTop = 0; (n ? kroky.mapa : kroky.kresli)(strana, x); };
   const uzel = (n, k) => { const [L, i] = UZ[n]; LK = L; strana = i; [...$('uzly3').children].forEach((b, j) => b.setAttribute('aria-pressed', String(j === n))); karta(k != null ? k : $('mapaW').hidden ? 0 : 1); };
   const otevri = (i, k) => { const L = K.L(), V = K.nohy ? K.nohy() : [L], vic = V.length > 1; $('plan').hidden = false; $('uzly').hidden = vic; $('uzlyN').hidden = $('uzly3').hidden = !vic; LK = null; strana = i;
     if (vic) { UZ = [[V[0], 0], ...V.map((n) => [n, 1])]; $('uzlyN').textContent = V[0].od.mesto + '–' + V[V.length - 1].kam.mesto; $('uzly3').replaceChildren(...UZ.map(([n, j], q) => { const b = el('button', '', (j ? n.kam : n.od).mesto); b.type = 'button'; b.onclick = () => uzel(q); return b; })); return uzel(Math.max(0, V.indexOf(L)) + i, k); }
