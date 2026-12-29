@@ -69,7 +69,7 @@ Pozor: `data/db/mapy.py` přepíše celé `mapy` v `databaze.json`. Vždy po ně
 Appka běží jako soukromý artefakt „Můj let“, https://claude.ai/artifact/Jr1qrNrRFEQubRuqYYoC9N (slug `9083522d-f1dd-4600-98f0-77e4ee030af1`). Změny v této složce se do ní samy nepřenášejí.
 - Máš-li nástroje pro artefakty: nejdřív zjisti aktuální verzi, pak nahraj jen změněné soubory (režim `patch`, cesty stejné jako v `app/`). Nemáš-li je, řekni uživateli, které soubory má poslat do chatu s Claude.
 - Živá verze má navíc databázi (`letiste`, `mapy`, `spolecnost`), která má přednost před `databaze.json`, když není starší. Změnu ověřených údajů je potřeba zapsat i tam.
-- Živá verze smí mít nejvýš 512 souborů a má jich 507. Nové složky s daty proto děl do pár větších souborů (`app/zem` jich má 6). Soubory pro plochu telefonu (`sw.js`, `manifest.webmanifest`, `ikona-*.png`) v živé verzi nejsou a nenahrávej je tam, uvnitř Claude se nepoužijí.
+- Živá verze smí mít nejvýš 512 souborů a má jich přesně 512, další nový soubor se nevejde bez sloučení jiných. Nové složky s daty proto děl do pár větších souborů (`app/zem` jich má 6). Soubory pro plochu telefonu (`sw.js`, `manifest.webmanifest`, `ikona-*.png`) v živé verzi nejsou a nenahrávej je tam, uvnitř Claude se nepoužijí.
 - Mraky (`oblacnost*`, `dest*`) v živé verzi třikrát denně obnovuje naplánovaná úloha. Tyhle soubory proto nenahrávej. Místně je obnoví `bash data/mraky/oblacnost.sh app`.
 
 ## Co zbývá
