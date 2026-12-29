@@ -265,7 +265,7 @@ def vyrob(a,D,obr=None):
     stanice=[k for k in kand if k[0] in('vlak','metro')]
     for dr,k,p,t in kand:
         if not okno.contains(Point(p)): continue
-        jm=jmeno(t);ns=(t.get('local_ref') or (t.get('ref') if len(t.get('ref',''))<=3 else '') or '').strip();K=[k];cile=[];pr=0
+        jm=jmeno(t);ns=(t.get('local_ref') or (t.get('ref') if len(t.get('ref',''))<=3 else '') or '').strip();K=[k];cile=[];pr=0;pz=0
         if dr in('vlak','metro'):
             sa=oblast.get(k);bl=lambda q:min(stanice,key=lambda s:math.dist(s[2],q))[1]==k
             K+=[x for x,o in oblast.items() if sa is not None and o==sa]+[('node',i) for i,(q,tt) in N.items() if tt.get('railway')=='stop' and math.dist(q,p)<350 and bl(q)]+[('way',i) for i,r,tt in nastup if math.dist(stred(r),p)<350 and bl(stred(r))]
@@ -278,7 +278,8 @@ def vyrob(a,D,obr=None):
                 for i,r,tt in nastup:
                     if ('way',i) in K:
                         cile+=[G.id[n] for n in dict.fromkeys(r) if n in G.id and stup[G.id[n]]>(2 if r[0]!=r[-1] or n not in(r[0],) else 2) and any(G.E[e][2]&7!=5 for e in range(len(G.E)) if G.id[n] in G.E[e][:2])][:8]
-            if not cile:
+            if not cile: # ani vchod, ani cesta na nástupiště
+                if uvn(t) or (patro(t).lstrip('-').isdigit() and int(patro(t))<0) or any(patro(tt).lstrip('-').isdigit() and int(patro(tt))<0 for i,r,tt in nastup if ('way',i) in K): pz=1 # stanice pod zemí: cesta po povrchu by lhala, appka ukáže jen směr
                 n=G.pripoj(p,60,(0,2,5,3))
                 if n is not None: cile=[n]
         else:
@@ -295,13 +296,13 @@ def vyrob(a,D,obr=None):
         if dr in('vlak','metro') and L and {d for kk in K for r_,d,_,_ in clen.get(kk,[]) if r_}=={'tram'}: dr='tram'
         if dr=='metro' and ((not L and t.get('station')!='subway' and t.get('subway')!='yes') or t.get('station') in('monorail','people_mover') or t.get('monorail')=='yes'): continue # vláček mezi terminály není doprava do města
         if dr in('bus','tram') and L and all(d not in(dr,) for kk in K for _,d,_,_ in clen.get(kk,[]) ) and any(d=='tram' for kk in K for _,d,_,_ in clen.get(kk,[])): dr='tram'
-        Z.append(dict(d=dr,n=jm,l=sorted(L,key=razeni)[:14],sm={x:v[:2] for x,v in L.items() if v},c=list(dict.fromkeys(cile)),p=p,ns=ns,ven=1 if ven else 0,lv=patro(t)))
+        Z.append(dict(d=dr,n=jm,l=sorted(L,key=razeni)[:14],sm={x:v[:2] for x,v in L.items() if v},c=list(dict.fromkeys(cile)),p=p,ns=ns,ven=1 if ven else 0,lv=patro(t),pz=pz))
     # stejná zastávka vedená dvakrát (sloupek a nástupiště) jen jednou
     Z=[s for s in Z if s['d'] not in('vlak','metro') or not re.search(r'\b(dock|gates?|pier|concourse|portes?|satellite|airside|flugsteig|puertas)\b',s['n'],re.I)] # vláček mezi terminály není doprava do města
     Z.sort(key=lambda s:(-len(s['l']),-len(s['c'])));U=[]
     for s in Z:
         o=next((o for o in U if s['d'] in('vlak','metro') and o['d']==s['d'] and o['n']==s['n'] and math.dist(o['p'],s['p'])<250),None)
-        if o: o['l']=sorted(set(o['l'])|set(s['l']),key=razeni)[:14];o['sm'].update(s['sm']);o['c']=list(dict.fromkeys(o['c']+s['c']));continue
+        if o: o['l']=sorted(set(o['l'])|set(s['l']),key=razeni)[:14];o['sm'].update(s['sm']);o['c']=list(dict.fromkeys(o['c']+s['c']));o['pz']=o['pz'] and s['pz'];continue
         if any(o['d']==s['d'] and math.dist(o['p'],s['p'])<(18 if s['d'] in('bus','tram') else 60 if s['d']=='taxi' else 120) and (o['n']==s['n'] or not s['n'] or not o['n']) and (not s['l'] or set(s['l'])<=set(o['l'])) and (s['ns']==o['ns'] or not s['ns']) for o in U): continue
         U.append(s)
     Z=U
@@ -405,12 +406,12 @@ def vyrob(a,D,obr=None):
     out=dict(overeno=D.get('kdy') or str(datetime.date.today()),z=z,
         te=[[jmT(x,k),k,g(x['m'],.6)[0] if g(x['m'],.6) else []] for x,k in zip(S,kody)],bu=BU,si=SI,ko=KO,u=xy,ce=ce,
         vc=[[uz[v[0]],v[1],v[2],v[3]] for v in vch if v[0] in uz],
-        za=[[s['d'],s['n'],s['l'],[uz[c] for c in s['c'] if c in uz],round(s['p'][0]*10),round(s['p'][1]*10),s['ns'],s['sm'],s['ven']] for s in Z])
+        za=[[s['d'],s['n'],s['l'],[uz[c] for c in s['c'] if c in uz],round(s['p'][0]*10),round(s['p'][1]*10),s['ns'],s['sm'],s['ven'],s['pz']] for s in Z])
     if zadne: out['bezv']=1
     os.makedirs(HOT,exist_ok=True);t=json.dumps(out,ensure_ascii=False,separators=(',',':'));open(os.path.join(HOT,a+'.json'),'w',encoding='utf8').write(t)
     poc=collections.Counter(s['d'] for s in Z);bez=[s for s in Z if not s['m']];silL=[s for s in Z if s['m'] and max(v[1] for v in s['m'].values())>30]
     print(f"{a}: {len(t)//1024} kB, terminály {[jmT(x,k) or '?' for x,k in zip(S,kody)]}, východů {len(out['vc'])}, uzlů {len(uz)}, zastávek {dict(poc)}, bez trasy {len(bez)}, po silnici {len(silL)}")
-    for s in Z: print('   ',s['d'],(s['n'] or '-')[:30],s['ns'],','.join(s['l'][:8]),'| výstup' if s['ven'] else '','|',' '.join(f"{'od haly' if k=='hala' else 'T'+(k or '?')}:{m} m{'/sil '+str(q) if q>30 else ''}" for k,(m,q) in s['m'].items()) or 'BEZ TRASY')
+    for s in Z: print('   ',s['d'],(s['n'] or '-')[:30],s['ns'],','.join(s['l'][:8]),'| výstup' if s['ven'] else '','| POD ZEMÍ bez vchodu' if s['pz'] else '','|',' '.join(f"{'od haly' if k=='hala' else 'T'+(k or '?')}:{m} m{'/sil '+str(q) if q>30 else ''}" for k,(m,q) in s['m'].items()) or 'BEZ TRASY')
     if obr: kresli(a,out,S,trasy,obr)
     return out
 def kresli(a,o,S,trasy,slozka): # náhled pro kontrolu očima
