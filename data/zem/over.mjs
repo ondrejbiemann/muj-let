@@ -2,7 +2,7 @@
 // Použití: node data/zem/over.mjs [nejvýš letů na letiště a směr] [jen tato letiště…]
 import fs from 'fs'; import { proLet, cestaOdlet, cestaPrilet } from '../../motor/letiste3d.js';
 const KR = JSON.parse(fs.readFileSync('app/kraje.json')), N = +process.argv[2] || 12, JEN = process.argv.slice(3), R = {}, Z = {};
-for (let i = 0; i < 40; i++) { Object.assign(R, JSON.parse(fs.readFileSync(`app/real/${i}.json`))); Object.assign(Z, JSON.parse(fs.readFileSync(`app/zem/${i}.json`))); }
+for (let i = 0; i < 40; i++) Object.assign(R, JSON.parse(fs.readFileSync(`app/real/${i}.json`))); for (let i = 0; i < 6; i++) Object.assign(Z, JSON.parse(fs.readFileSync(`app/zem/${i}.json`)));
 const bunky = (t) => { const b = atob(t), M = new Set(), g = (o) => { const v = b.charCodeAt(o) | b.charCodeAt(o + 1) << 8; return v > 32767 ? v - 65536 : v; }; for (let i = 0; i + 4 < b.length; i += 5) M.add(g(i) * 65536 + g(i + 2)); return M; };
 let n = 0, sStani = 0, mStani = 0, sDraha = 0, mDraha = 0, bez = 0, bezPred = 0, chyb = 0, dP = 0, dN = 0, uP = 0, uN = 0, jina = 0; const zle = {}, typ = { pul: 18, b: 18 };
 const pouz = (Q, M, ap) => { let d = 0, u = 0; if (!Q.trasa) return [0, 0]; const I = Q.trasa.map((p) => Q.X.indexOf(p)), O = (i) => i < Q.ns ? ap.st[i] : [ap.uz[(i - Q.ns) * 2], ap.uz[(i - Q.ns) * 2 + 1]]; for (let k = 1; k < I.length; k++) { const a = O(I[k - 1]), c = O(I[k]), l = Math.hypot(a[0] - c[0], a[1] - c[1]), mx = Math.floor((a[0] + c[0]) / 50), my = Math.floor((a[1] + c[1]) / 50); let m = false; for (let x = -1; x < 2; x++) for (let y = -1; y < 2; y++) m ||= M.has((mx + x) * 65536 + my + y); d += l; if (m) u += l; } return [d, u]; };

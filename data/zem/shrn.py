@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Skutecny pohyb po zemi (vystupy zem.py za vic dnu) -> app/zem/N.json
+"""Skutecny pohyb po zemi (vystupy zem.py za vic dnu) -> app/zem/N.json (6 souboru, ziva verze v Claude ma strop 512 souboru; jen lety, ktere jsou v radu app/lety)
 U kazdeho letiste: o = odlety, p = prilety podle volaciho znaku: [x, y, kolikrat tam stal, z kolika dnu, draha, kolikrat, z kolika dnu]
 (x, y = stred stani v metrech od stredu letiste, null = stani nezname), a = stani, kde nejcasteji stoji letadla spolecnosti: [x, y, kolikrat, z kolika],
 t = kudy letadla opravdu pojizdeji: base64, po 5 bajtech ctverec 25 m (x a y jako int16) a maska osmi smeru jizdy (bit 0 = sever, dal po 45 stupnich po smeru hodin).
@@ -9,7 +9,11 @@ import numpy as np
 from scipy.spatial import cKDTree
 AP={}
 for f in glob.glob('app/real/*.json'):AP.update(json.load(open(f,encoding='utf-8')))
-NS=40;h=lambda k:sum((i*7+1)*ord(c) for i,c in enumerate(k))
+NS=6;h=lambda k:sum((i*7+1)*ord(c) for i,c in enumerate(k))
+RAD=set()
+for f in glob.glob('app/lety/*.json'):
+    for od,v in json.load(open(f,encoding='utf-8')).items():
+        for r in v[0]:RAD.add((0,od,r[1]));RAD.add((1,r[0],r[1]))
 KD={k:cKDTree(np.array([s[:2] for s in a['st']],float)) for k,a in AP.items() if a.get('st') and not a.get('sa')}
 def stani(k,p):
     t=KD.get(k)
@@ -76,7 +80,7 @@ for (j,k,C),(cs,cd) in S.items():
         for i,c in cs.items():A[(k,C[:3])][i]+=c
     if cd:
         d,c=cd.most_common(1)[0];v[4:]=[d,c,sum(cd.values())];nd+=1
-    if cs or cd:O[k]['op'[j]][C]=v
+    if (cs or cd) and (j,k,C) in RAD:O[k]['op'[j]][C]=v
 for (k,a),c in A.items():
     n=sum(c.values())
     if n>=6:i,m=c.most_common(1)[0];s=AP[k]['st'][i];O[k]['a'][a]=[s[0],s[1],m,n]
