@@ -1,0 +1,3 @@
+Písma v této složce jsou pod licencí SIL Open Font License 1.1 (https://openfontlicense.org).
+tabule*.woff2: Barlow Condensed, Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)
+text*.woff2: Hanken Grotesk, Copyright 2021 The Hanken Grotesk Project Authors (https://github.com/marcologous/hanken-grotesk)

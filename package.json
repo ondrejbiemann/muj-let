@@ -1,0 +1,18 @@
+{
+  "name": "muj-let",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Můj let: 3D let, průvodce letištěm, mapa terminálu a přestupy",
+  "scripts": {
+    "start": "node nastroje/server.mjs",
+    "motor": "esbuild motor/scena.js --bundle --minify --format=iife --outfile=app/svet3d.js --log-level=warning",
+    "kontrola": "node nastroje/kontrola.mjs"
+  },
+  "dependencies": {
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

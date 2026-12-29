@@ -1,0 +1,6 @@
+{
+  "terminal.integrated.env.windows": { "PYTHONUTF8": "1" },
+  "files.exclude": { "**/__pycache__": true },
+  "search.exclude": { "app/svet": true, "app/letiste": true, "app/teren": true, "app/real": true, "app/lety": true, "app/cisla": true, "app/svet3d.js": true, "data/osm/*.osm": true, "**/node_modules": true },
+  "files.watcherExclude": { "app/svet/**": true, "app/letiste/**": true, "app/teren/**": true }
+}

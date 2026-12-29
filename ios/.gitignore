@@ -1,0 +1,7 @@
+MujLet.xcodeproj/
+tel/
+sim/
+Payload/
+*.ipa
+App/Info.plist
+Zivot/Info.plist

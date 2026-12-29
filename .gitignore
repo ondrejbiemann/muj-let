@@ -1,0 +1,6 @@
+node_modules/
+.env
+data/mistni-db.json
+testy/vystup/
+ios/web/
+__pycache__/
