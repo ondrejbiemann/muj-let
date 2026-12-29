@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Skutecny pohyb po zemi (vystupy zem.py za vic dnu) -> app/zem/N.json
 U kazdeho letiste: o = odlety, p = prilety podle volaciho znaku: [x, y, kolikrat tam stal, z kolika dnu, draha, kolikrat, z kolika dnu]
-(x, y = stred stani v metrech od stredu letiste, null = stani nezname), a = stani, kde nejcasteji stoji letadla spolecnosti: [x, y, kolikrat, z kolika].
+(x, y = stred stani v metrech od stredu letiste, null = stani nezname), a = stani, kde nejcasteji stoji letadla spolecnosti: [x, y, kolikrat, z kolika],
+t = kudy letadla opravdu pojizdeji: base64, po 5 bajtech ctverec 25 m (x a y jako int16) a maska osmi smeru jizdy (bit 0 = sever, dal po 45 stupnich po smeru hodin).
 pouziti: python data/zem/shrn.py slozka_s_pkl"""
-import pickle,sys,json,glob,math,collections,os
+import pickle,sys,json,glob,math,collections,os,base64,struct
 import numpy as np
 from scipy.spatial import cKDTree
 AP={}
@@ -38,15 +39,27 @@ def draha(k,P,tr,odlet):
     # bez bodu na draze: jen kdyz smeru odpovida jedina draha
     M=[r[5] for r,ux,uy,l,h in R if roz(h,sm)<15]+[r[6] for r,ux,uy,l,h in R if roz(h+180,sm)<15]
     return M[0] if len(M)==1 and M[0] else None
-S=collections.defaultdict(lambda:[collections.Counter(),collections.Counter()]);dny=0;vse=0
+S=collections.defaultdict(lambda:[collections.Counter(),collections.Counter()]);dny=0;vse=0;TK=collections.defaultdict(collections.Counter);BU=25
+def toky(DEN):
+    """useky pojizdeni jednoho dne -> pocty pruchodu ctvercem v danem smeru"""
+    for k,L in DEN.items():
+        A=np.concatenate([p[:-1] for p in L]).astype(float);B=np.concatenate([p[1:] for p in L]).astype(float)
+        dx=B[:,0]-A[:,0];dy=B[:,1]-A[:,1];d=np.hypot(dx,dy);ok=(d>=12)&(d<=150)&(B[:,2]-A[:,2]<=60)&(B[:,2]>=A[:,2])&(A[:,3]>=2)&(A[:,3]<=45)&(B[:,3]>=2)&(B[:,3]<=45)
+        if not ok.any():continue
+        A=A[ok];dx=dx[ok];dy=dy[ok];sek=(np.round(np.degrees(np.arctan2(dx,dy))/45).astype(np.int64))%8;Q=[]
+        for t in(1/6,.5,5/6):
+            ix=np.floor((A[:,0]+dx*t)/BU).astype(np.int64);iy=np.floor((A[:,1]+dy*t)/BU).astype(np.int64);Q.append(((ix+20000)*40000+(iy+20000))*8+sek)
+        u,c=np.unique(np.concatenate(Q),return_counts=True);T=TK[k]
+        for a,b in zip(u.tolist(),c.tolist()):T[a]+=b
 for f in sorted(glob.glob(os.path.join(sys.argv[1],'d*.pkl'))):
-    dny+=1
+    dny+=1;DEN=collections.defaultdict(list)
     for r in pickle.load(open(f,'rb')):
         vse+=1;C=r[0]
         for j in(0,1):
             g=r[5+j]
             if not g or g[0] not in AP:continue
             k,P=g[0],g[1];q=S[(j,k,C)]
+            if len(P)>2 and AP[k].get('hr'):DEN[k].append(P)
             if j==0:
                 p=P[0];s=stani(k,p) if p[3]<3 and p[2]<-180 else None;F=P[(P[:,3]>=50)&(P[:,2]>-100)]
             else:
@@ -54,7 +67,8 @@ for f in sorted(glob.glob(os.path.join(sys.argv[1],'d*.pkl'))):
             if s is not None:q[0][s]+=1
             d=draha(k,F,g[2],j==0)
             if d:q[1][d]+=1
-O=collections.defaultdict(lambda:{'o':{},'p':{},'a':{}});A=collections.defaultdict(collections.Counter);ns=nd=0
+    toky(DEN)
+O=collections.defaultdict(lambda:{'o':{},'p':{},'a':{},'t':''});A=collections.defaultdict(collections.Counter);ns=nd=0
 for (j,k,C),(cs,cd) in S.items():
     v=[None,None,0,0,'',0,0]
     if cs:
@@ -66,11 +80,22 @@ for (j,k,C),(cs,cd) in S.items():
 for (k,a),c in A.items():
     n=sum(c.values())
     if n>=6:i,m=c.most_common(1)[0];s=AP[k]['st'][i];O[k]['a'][a]=[s[0],s[1],m,n]
+nt=0
+for k,T in TK.items():
+    C=collections.defaultdict(lambda:[0]*8)
+    for a,n in T.items():C[a//8][a%8]+=n
+    b=bytearray()
+    for c,v in sorted(C.items()):
+        n=sum(v)
+        if n<8:continue
+        m=sum(1<<i for i in range(8) if v[i]>=max(2,n*.2))
+        if m:b+=struct.pack('<hhB',c//40000-20000,c%40000-20000,m)
+    if len(b)>=5*40:O[k]['t']=base64.b64encode(bytes(b)).decode();nt+=1
 B=collections.defaultdict(dict)
 for k,v in O.items():B[h(k)%NS][k]=v
 os.makedirs('app/zem',exist_ok=True);t=0;nej=0
 for i in range(NS):
     s=json.dumps(B[i],ensure_ascii=False,separators=(',',':'));t+=len(s);nej=max(nej,len(s));open(f'app/zem/{i}.json','w',encoding='utf-8').write(s)
-print('dnu',dny,'letu',vse,'letist',len(O),'znaku se stanim',ns,'s drahou',nd,'MB',round(t/1e6,2),'nejvetsi KB',nej//1024)
+print('dnu',dny,'letu',vse,'letist',len(O),'s toky',nt,'znaku se stanim',ns,'s drahou',nd,'MB',round(t/1e6,2),'nejvetsi KB',nej//1024)
 for k in sys.argv[2:]:
-    v=O.get(k,{'o':{},'p':{},'a':{}});print(k,'odlety',len(v['o']),'se stanim',sum(x[0] is not None for x in v['o'].values()),'prilety',len(v['p']),'se stanim',sum(x[0] is not None for x in v['p'].values()),'spolecnosti',len(v['a']))
+    v=O.get(k,{'o':{},'p':{},'a':{},'t':''});print(k,'odlety',len(v['o']),'se stanim',sum(x[0] is not None for x in v['o'].values()),'prilety',len(v['p']),'se stanim',sum(x[0] is not None for x in v['p'].values()),'spolecnosti',len(v['a']),'ctvercu s provozem',len(v['t'])*3//20)
