@@ -14,6 +14,8 @@
   letiste(t, vic) { const q = bez(t); if (!q) return vic ? [] : null; const K = PO.get(q.toUpperCase()); const R = LET.filter((a) => a.b === q || (q.length > 1 && (a.b.startsWith(q) || a.b.includes(' ' + q)))); R.sort((a, b) => (b.b === q) - (a.b === q) || b.b.startsWith(q) - a.b.startsWith(q) || b.tras - a.tras); if (K && q.length === 3) { const i = R.indexOf(K); if (i >= 0) R.splice(i, 1); R.unshift(K); } return vic ? R : R[0] || null; },
   mesta(a) { return LET.filter((x) => x.mesto === a.mesto && x.zeme === a.zeme && x.tras > 0).concat(a.tras ? [] : [a]); }, // Londýn = všechna londýnská letiště
   skutecne: async (k) => (await soubor(`real/${hash(k) % NS}.json`))[k] || null,
+  // skutečný pohyb po zemi: kde let stával a ze které dráhy létal (adsb.lol)
+  zem: async (k) => { try { return (await soubor(`zem/${hash(k) % NS}.json`))[k] || null; } catch (e) { return null; } }, icao: (kod) => Object.keys(SPOL).find((k) => SPOL[k][0] === kod) || '',
   lety: async (k) => ((await soubor(`lety/${hash(k) % NS}.json`).catch(() => ({})))[k] || [[], []])[0], trasy: async (k) => ((await soubor(`lety/${hash(k) % NS}.json`).catch(() => ({})))[k] || [[], []])[1],
   spol: (znak) => SPOL[String(znak).slice(0, 3)] || ['', ''], jmeno: (iata) => JM[iata] || Object.values(SPOL).find((x) => x[0] === iata)?.[1] || '', jeSpol: (iata) => Object.values(SPOL).some((x) => x[0] === iata),
   radek: (od, r) => { const [kam, znak, cislo, vz, blok, dny, typy, hl, gs, oat, to, ti, n] = r, [kod, dop] = z.spol(znak), h = []; for (let i = 0; i < hl.length; i += 2) h.push([hl[i], hl[i + 1]]); return { od, kam, znak, cislo, kod, dop, vz, blok: Math.abs(blok), dny, typ: typy.split('/')[0], hl: h, gs, oat, to: to ?? 14, ti: ti ?? 6, n }; },

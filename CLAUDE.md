@@ -33,6 +33,8 @@ Osobní webová aplikace pro telefon: 3D let podle skutečných dat, průvodce l
 | `data/osm` | výřezy OSM a skripty na půdorysy |
 | `data/db` | podklady pro `databaze.json` |
 | `data/letiste3d` | `osm.py KÓD…` vezme 3D letiště (`app/real`) z OpenStreetMap: budovy a plochy, u letišť s vymyšlenou řadou stání i stání a pojezdové čáry; `--cele` to samé zkusí u každého letiště, `--zpet` vrátí původní stav ze složky `puvodni`. `over.mjs KÓD…` ověří, že motor najde trasu, `trasa.mjs KÓD > t.json` a `trasa.py t.json obr.png` nakreslí trasy shora a vypíší metry mimo dlažbu |
+| `app/zem/*.json` | skutečný pohyb po zemi z adsb.lol: u letiště `o` odlety a `p` přílety podle volacího znaku `[x, y, kolikrát tam stál, z kolika dnů, dráha, kolikrát, z kolika]`, `a` stání, kde společnost stojí nejčastěji. Motor podle toho postaví letadlo na skutečné stání a vybere skutečnou dráhu, appka pod letem píše, co je skutečné a co odhad (`zemT` v `app.js`) |
+| `data/zem` | `vse.sh složka dny…` přečte den záznamů adsb.lol (asi 3,5 GB, jen proudem) a uloží pohyb po zemi, `shrn.py složka` z toho udělá `app/zem`, `over.mjs` ověří, že motor trasy pořád najde. Po větší změně stání v `app/real` pusť `shrn.py` znovu |
 | `data/archiv` | skripty, kterými vznikla krajina a lety. Jen k nahlédnutí, chybí jim zdrojová data (desítky GB) |
 | `app/sw.js`, `app/manifest.webmanifest`, `app/ikona-*.png` | přidání na plochu telefonu a chod bez připojení; zapne se jen na vlastní adrese s https, uvnitř Claude ne. Ikonu kreslí `data/ikona/ikona.py` |
 | `ios/` | nedokončená aplikace pro iPhone, nikdy nesestavená, viz `ios/PRECTI.md` |
@@ -66,6 +68,7 @@ Appka běží jako soukromý artefakt „Můj let“, https://claude.ai/artifact
 - Mraky (`oblacnost*`, `dest*`) v živé verzi třikrát denně obnovuje naplánovaná úloha. Tyhle soubory proto nenahrávej. Místně je obnoví `bash data/mraky/oblacnost.sh app`.
 
 ## Co zbývá
+- Skutečné stání a dráha: data jsou jen tam, kde adsb.lol vidí letadla na zemi (Stockholm například chybí). U 47 letišť s vlastní krajinou (`app/kraje.json`) je směr dráhy daný krajinou a skutečnou dráhu použít nejde, v Praze tak letadlo startuje i přistává na 06, i když se skoro vždy létá z 24. Náprava znamená postavit krajinu i pro druhou stranu letiště. Trasa pojíždění je pořád jen vypočtená po skutečných čarách.
 - 3D letiště: pole `osm` v `app/real` říká, odkud letiště je (2 = celé z OpenStreetMap, 1 = jen budovy a plochy, chybí = odhad). AMS, LIS, BRU, MXP, STN a BRQ mají v OSM málo stání, zůstaly na 1. LGW je odhad. Další letiště podle provozu se dají přidávat dávkou, vždy s kontrolou `over.mjs`.
 - Varšava: gaty 1N až 4N jsou jen odhad polohy (appka to píše), ceny MHD chybí, tip o lince S3 platí jen do 16. 1. 2027.
 - Frankfurt má mapu jen pro Terminál 1. Terminál 3 (gaty G, H, J) chybí, appka u něj ukáže obecný postup. Gaty Z11 až Z25 a část kontrol jsou odhad.
