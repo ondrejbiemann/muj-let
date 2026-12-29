@@ -10,7 +10,7 @@ import { fileURLToPath } from 'node:url';
 const KOREN = fileURLToPath(new URL('..', import.meta.url)), APP = join(KOREN, 'app'), DB = join(KOREN, 'data', 'mistni-db.json');
 if (existsSync(join(KOREN, '.env'))) for (const r of readFileSync(join(KOREN, '.env'), 'utf8').split(/\r?\n/)) { const m = /^\s*([A-Z_]+)\s*=\s*(.*?)\s*$/.exec(r); if (m && m[2] && !process.env[m[1]]) process.env[m[1]] = m[2]; }
 const PORT = +process.env.PORT || 5173, KLIC = process.env.ANTHROPIC_API_KEY || '', MODEL = process.env.CLAUDE_MODEL || 'claude-sonnet-5-6', SIT = process.argv.includes('--sit');
-const TYPY = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.mjs': 'text/javascript; charset=utf-8', '.json': 'application/json; charset=utf-8', '.webp': 'image/webp', '.png': 'image/png', '.svg': 'image/svg+xml', '.css': 'text/css; charset=utf-8', '.woff2': 'font/woff2' };
+const TYPY = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.mjs': 'text/javascript; charset=utf-8', '.json': 'application/json; charset=utf-8', '.webp': 'image/webp', '.png': 'image/png', '.svg': 'image/svg+xml', '.css': 'text/css; charset=utf-8', '.woff2': 'font/woff2', '.webmanifest': 'application/manifest+json; charset=utf-8' };
 
 const telo = (q) => new Promise((ok, ne) => { let s = ''; q.on('data', (c) => { s += c; if (s.length > 2e6) { ne(Error('velké')); q.destroy(); } }); q.on('end', () => { try { ok(JSON.parse(s || '{}')); } catch (e) { ne(e); } }); q.on('error', ne); });
 const json = (o, x, k = 200) => { o.writeHead(k, { 'content-type': TYPY['.json'], 'cache-control': 'no-store' }); o.end(JSON.stringify(x)); };

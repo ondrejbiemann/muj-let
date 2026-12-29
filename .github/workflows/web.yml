@@ -1,0 +1,29 @@
+# Vystaví složku app/ jako webovou stránku (GitHub Pages). Z ní si appku přidáš na plochu iPhonu i Androidu.
+# Zapnutí: v nastavení repozitáře Pages zvolit zdroj „GitHub Actions“. U soukromého repozitáře to chce placený účet.
+name: Web aplikace
+on:
+  push:
+    branches: [main]
+    paths: ['app/**', '.github/workflows/web.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  nasadit:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.nasazeni.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: app
+      - id: nasazeni
+        uses: actions/deploy-pages@v4

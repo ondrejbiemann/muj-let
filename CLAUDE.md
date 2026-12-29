@@ -32,13 +32,14 @@ Osobní webová aplikace pro telefon: 3D let podle skutečných dat, průvodce l
 | `app/lety`, `cisla`, `real`, `letiste`, `svet`, `teren` | velká data: lety, stání, krajina |
 | `data/osm` | výřezy OSM a skripty na půdorysy |
 | `data/db` | podklady pro `databaze.json` |
-| `data/letiste3d` | `osm.py KÓD…` nahradí ve 3D letišti (`app/real`) odhadnuté budovy a plochy skutečnými obrysy z OpenStreetMap; `--zpet` vrátí původní stav ze složky `puvodni` |
+| `data/letiste3d` | `osm.py KÓD…` vezme 3D letiště (`app/real`) z OpenStreetMap: budovy a plochy, u letišť s vymyšlenou řadou stání i stání a pojezdové čáry; `--cele` to samé zkusí u každého letiště, `--zpet` vrátí původní stav ze složky `puvodni`. `over.mjs KÓD…` ověří, že motor najde trasu, `trasa.mjs KÓD > t.json` a `trasa.py t.json obr.png` nakreslí trasy shora a vypíší metry mimo dlažbu |
 | `data/archiv` | skripty, kterými vznikla krajina a lety. Jen k nahlédnutí, chybí jim zdrojová data (desítky GB) |
+| `app/sw.js`, `app/manifest.webmanifest`, `app/ikona-*.png` | přidání na plochu telefonu a chod bez připojení; zapne se jen na vlastní adrese s https, uvnitř Claude ne. Ikonu kreslí `data/ikona/ikona.py` |
 | `ios/` | nedokončená aplikace pro iPhone, nikdy nesestavená, viz `ios/PRECTI.md` |
 | `nastroje/server.mjs` | místní server a náhrada za prostředí Claude |
 
 ## Data letu
-`{ cislo, dop, kod, typk, od:{iata,mesto,lat,lon,tz}, kam, dep, arr (ms UTC), t1,g1,t2,g2, depP, zpoz }`. Cesta s přestupem má u každého letu navíc `cesta` (společné id), `noha` (pořadí od 0) a `nohy`. Uloženo v localStorage: `mujlet.lety`, `mujlet.aktivni`, `mujlet.cesta.*`, `mujlet.db.*`.
+`{ cislo, dop, kod, typk, od:{iata,mesto,lat,lon,tz}, kam, dep, arr (ms UTC), t1,g1,t2,g2, depP, zpoz }`. Cesta s přestupem má u každého letu navíc `cesta` (společné id), `noha` (pořadí od 0) a `nohy`. Uloženo v localStorage: `mujlet.lety`, `mujlet.aktivni`, `mujlet.cesta.*`, `mujlet.db.*`, `mujlet.uvod` (úvodní obrazovka už byla vidět).
 
 `app/lety/*.json`: `[kam, volací znak, číslo, vzlet v minutách místního času, doba letu, dny (bit 0 = pondělí), typ, hladiny, rychlost, teplota, pojíždění před, po, počet záznamů]`. ET 863 Addis Abeba–Lusaka je doplněný ručně podle řádu, protože tam chybí přijímače.
 
@@ -65,8 +66,11 @@ Appka běží jako soukromý artefakt „Můj let“, https://claude.ai/artifact
 - Mraky (`oblacnost*`, `dest*`) v živé verzi třikrát denně obnovuje naplánovaná úloha. Tyhle soubory proto nenahrávej. Místně je obnoví `bash data/mraky/oblacnost.sh app`.
 
 ## Co zbývá
-- Skutečné obrysy terminálů ve 3D má 32 letišť (seznam je ve složce `data/letiste3d/osm`). WRO, ADD, IST, ATH, SAW a BER mají jen zjednodušená stání, LGW stání nesedí k budovám, tam zůstal odhad.
-- Varšava: gaty 1N až 4N nejsou v OSM, ceny MHD chybí, tip o lince S3 platí jen do 16. 1. 2027.
+- 3D letiště: pole `osm` v `app/real` říká, odkud letiště je (2 = celé z OpenStreetMap, 1 = jen budovy a plochy, chybí = odhad). AMS, LIS, BRU, MXP, STN a BRQ mají v OSM málo stání, zůstaly na 1. LGW je odhad. Další letiště podle provozu se dají přidávat dávkou, vždy s kontrolou `over.mjs`.
+- Varšava: gaty 1N až 4N jsou jen odhad polohy (appka to píše), ceny MHD chybí, tip o lince S3 platí jen do 16. 1. 2027.
+- Frankfurt má mapu jen pro Terminál 1. Terminál 3 (gaty G, H, J) chybí, appka u něj ukáže obecný postup. Gaty Z11 až Z25 a část kontrol jsou odhad.
+- Amsterdam: místa kontrol a výdeje zavazadel jsou odhad, web letiště nejde číst strojově. Curych: odhad je jen výdej zavazadel.
+- Zálohu v gitu má projekt jen místně, na GitHub se nic neposlalo. `.github/workflows/web.yml` po nahrání vystaví `app/` jako web, ze kterého jde appka přidat na plochu telefonu.
 - Krakov, Stockholm, Vratislav, Lusaka a další letiště nemají v `databaze.json` údaje pro „Krok za krokem“, appka si je dohledá sama při prvním otevření.
 - Místa kontrol v Krakově, Stockholmu, Vratislavi a Addis Abebě jsou odhad.
 - Aplikace pro iPhone čeká na GitHub repozitář (sestavuje se tam, uživatel nemá Mac).

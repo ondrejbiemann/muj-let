@@ -5,12 +5,19 @@
 <title>Můj let</title>
 <meta name="claude:search" content="Aplikace pro sledování letu na telefonu: 3D letadlo podle skutečného typu nad mapou celého světa, odpočet do přistání, výška, rychlost a údaje o letu. Napíšeš trasu nebo číslo letu a vybereš ze skutečných letů. Letiště mají skutečné dráhy a stání, jde přepnout na pohled z okénka. Umí průvodce letištěm krok za krokem, plán s gaty, 3D prohlídku letadla a sedačkový plán. Letadlo se pak pohybuje podle hodin. Flight tracker, let v reálném čase, mapa trasy.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b1120">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="ikona-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Můj let">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <style>
 @font-face{font-family:'Hanken Grotesk';src:url(pismo/text.woff2) format('woff2');font-weight:400 600;font-display:swap;unicode-range:U+20-7E,U+A0-FF,U+131,U+152-153,U+2C6,U+2DA,U+2DC,U+2013-2014,U+2018-201A,U+201C-201E,U+2022,U+2026,U+20AC,U+2212}
 @font-face{font-family:'Hanken Grotesk';src:url(pismo/text-ext.woff2) format('woff2');font-weight:400 600;font-display:swap;unicode-range:U+100-17E,U+2C7,U+2DD}
 @font-face{font-family:'Tabule';src:url(pismo/tabule.woff2) format('woff2');font-weight:600;font-display:swap;unicode-range:U+20-7E,U+A0-FF,U+131,U+152-153,U+2C6,U+2DA,U+2DC,U+2013-2014,U+2018-201A,U+201C-201E,U+2022,U+2026,U+20AC,U+2212}
 @font-face{font-family:'Tabule';src:url(pismo/tabule-ext.woff2) format('woff2');font-weight:600;font-display:swap;unicode-range:U+100-17E,U+2C7,U+2DD}
-:root{color-scheme:dark;--bg:#0b1120;--pan:#141b2e;--ink:#fff;--soft:#d5dcea;--tlum:#93a1bd;--acc:#ffbe1a;--na:#14180f;--ok:#5fd68d;--poz:#ff8a3d;--zle:#ff5a52;--line:rgba(255,255,255,.18);--glass:rgba(11,17,32,.74);--tab:'Tabule','Hanken Grotesk',system-ui,sans-serif}
+:root{color-scheme:dark;--bg:#0b1120;--pan:#141b2e;--ink:#fff;--soft:#d5dcea;--tlum:#93a1bd;--acc:#ffbe1a;--na:#14180f;--ok:#5fd68d;--poz:#ff8a3d;--zle:#ff5a52;--line:rgba(255,255,255,.18);--glass:rgba(11,17,32,.86);--tab:'Tabule','Hanken Grotesk',system-ui,sans-serif}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%}
 body{margin:0;background:#070c1c;color:var(--ink);font:16px/24px 'Hanken Grotesk',system-ui,sans-serif;font-variant-numeric:tabular-nums;overflow:hidden}
@@ -33,7 +40,7 @@ small,.s{font-size:14px;line-height:20px;color:var(--soft)}
 #mista text{fill:#fff;font-size:12px;font-weight:500;paint-order:stroke;stroke:rgba(12,18,46,.55);stroke-width:2.6px;stroke-linejoin:round}#mista circle{fill:#fff;stroke:rgba(12,18,46,.55);stroke-width:1.2}
 #kabina{position:absolute;inset:0;overflow:hidden;pointer-events:none}
 #dira{position:absolute;left:50%;top:216px;bottom:var(--karta,300px);width:min(74%,calc((100dvh - 216px - var(--karta,300px)) * .94));transform:translateX(-50%);overflow:hidden;border-radius:42% / 40%;box-shadow:inset 0 0 0 1px rgba(10,16,34,.5),inset 0 10px 26px rgba(8,14,34,.45),0 0 0 9px #c9cfda,0 0 0 11px #7d879a,0 0 0 24px #465067,0 0 0 26px #262d3f,0 0 0 1400px #323a4d}
-.vokne .nav2,.vokne #pozn{display:none}@media(max-height:740px){.vokne .tri{display:none}.vokne .cas{margin-bottom:0}}
+.vokne .nav2,.vokne #pozn,.nav2.nav3{display:none}.vokne .nav2.nav3{display:grid}@media(max-height:740px){.vokne .tri{display:none}.vokne .cas{margin-bottom:0}}
 #dira i{position:absolute;left:0;right:0;top:0;height:8%;background:linear-gradient(#e6e9ef,#b9c0cd);box-shadow:0 2px 6px rgba(8,14,34,.45)}
 #pin path,#pin rect{fill:var(--acc)}#pin text{fill:#14203f}
 #lrad{gap:8px;margin-bottom:10px;padding-bottom:10px;border-bottom:1px solid var(--line);justify-content:flex-start;font-size:15px;line-height:20px;white-space:nowrap}#lrad b{font-weight:600}#ld{overflow:hidden;text-overflow:ellipsis}#lt{margin-left:auto;padding-left:8px;color:var(--soft);font-size:14px}#lrad svg{flex:none}
@@ -41,12 +48,12 @@ small,.s{font-size:14px;line-height:20px;color:var(--soft)}
 #tah{position:absolute;inset:0;touch-action:none}
 #tel>header,#tel>.hl,#tel>.karta,#tel>.karta{position:relative}
 header{display:flex;justify-content:space-between;gap:6px}header .pil{padding:0 13px;gap:8px;white-space:nowrap;font-size:15px}
-.pil{min-height:48px;border-radius:14px;border:1px solid var(--line);background:var(--glass);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);padding:0 18px;display:flex;align-items:center;gap:10px;font-weight:500}
+.pil{min-height:48px;border-radius:14px;border:1px solid var(--line);background:var(--glass);padding:0 18px;display:flex;align-items:center;gap:10px;font-weight:500}
 .pil i{width:9px;height:9px;border-radius:5px;background:var(--tlum);flex:none}[data-s=ok] i{background:var(--ok)}[data-s=p] i{background:var(--poz)}[data-s=z] i{background:var(--zle)}
 .hl{margin:12px 8px 0;text-shadow:0 1px 14px rgba(10,16,40,.55);pointer-events:none}
 .hl #h3{margin-top:-4px}.hl b{display:block;font-family:var(--tab);font-size:78px;line-height:66px;font-weight:600;letter-spacing:0;margin:4px 0 2px}
 .hl b span{font-size:30px;margin:0 10px 0 3px;color:var(--soft)}
-.karta{margin-top:auto;border-radius:22px;border:1px solid var(--line);background:var(--glass);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);padding:14px 20px 12px}
+.karta{margin-top:auto;border-radius:22px;border:1px solid var(--line);background:var(--glass);padding:14px 20px 12px}
 .rada{display:flex;justify-content:space-between;align-items:center;gap:8px}
 .kod{font-family:var(--tab);font-size:42px;line-height:40px;font-weight:600;letter-spacing:.01em}
 .nohy{display:flex;gap:4px;padding:3px;margin:-2px -6px 8px;border-radius:12px;background:rgba(255,255,255,.08)}.nohy[hidden]{display:none}.nohy button{flex:1;min-width:0;min-height:44px;margin:-3px 0;border:0;border-radius:9px;background:none;background-clip:content-box;padding:3px 0;font-size:14px;font-weight:500;color:var(--soft);font-variant-numeric:tabular-nums}.nohy button[aria-pressed=true]{background-color:rgba(255,255,255,.2);color:#fff;font-weight:600}
@@ -78,8 +85,15 @@ input[type=range]::-moz-range-thumb{width:12px;height:12px;border-radius:11px;ba
 <div class="rada s"><span id="o1"></span><span id="o2"></span></div>
 <div class="tri"><div><small id="n1">Rychlost</small><b id="t1">–</b></div><div><small id="n2">Výška</small><b id="t2">–</b></div><div><small id="n3">Venku</small><b id="t3">–</b></div></div>
 <div class="dva nav2"><button class="pil" id="bPlan"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.500 5 7 3l6 2.500L17.500 3.500V15L13 17l-6-2.500L2.500 16.500zM7 3v11.500M13 5.500V17"/></svg>Průvodce</button><button class="pil" id="bLet"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.500v7.500h7.500M5 11l1.500 5.500M12.500 11l1.500 5.500M12.500 11V7.500H8.500"/></svg>Letadlo</button></div>
+<div class="dva nav2 nav3"><button class="pil" id="oZpet"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4 6 10l6 6"/></svg><span id="oZpetT">Pohled zvenku</span></button><button class="pil" id="oStr">Levé okénko</button></div>
 <div class="stav" id="pozn"></div></section>
 <style>
+#uvod{position:absolute;inset:0;z-index:4;display:flex;flex-direction:column;justify-content:flex-end;gap:12px;padding:20px 20px max(22px,env(safe-area-inset-bottom));background:linear-gradient(180deg,rgba(11,17,32,.0) 22%,rgba(11,17,32,.78) 48%,var(--bg) 70%)}
+#uvod[hidden]{display:none}#tel.suvod>header,#tel.suvod>.hl,#tel.suvod>.karta,#tel.suvod #znacky{visibility:hidden}#uvod .uk{font:600 13px/1 var(--tab);letter-spacing:.16em;text-transform:uppercase;color:var(--acc)}
+#uvod h1{font:600 76px/.9 var(--tab);letter-spacing:.005em;text-transform:uppercase;margin:0 0 4px}
+#uvod ul{list-style:none;margin:0 0 10px;padding:14px 0 0;border-top:1px dashed var(--line);display:flex;flex-direction:column;gap:9px;color:var(--soft);font-size:16px;line-height:1.3}
+#uvod li{padding-left:22px;position:relative}#uvod li::before{content:"";position:absolute;left:2px;top:.5em;width:10px;height:2px;background:var(--acc)}
+#uvod .up{color:var(--tlum);font-size:13px;text-align:center;margin:0}
 #okno{position:absolute;inset:0;z-index:5;background:var(--bg);overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:20px;overscroll-behavior:contain}
 #okno h1{margin:0;font-family:var(--tab);font-size:40px;line-height:44px;font-weight:600}
 #okno h2{margin:0 0 10px;font-size:16px;font-weight:600}
@@ -106,11 +120,14 @@ summary{min-height:44px;display:flex;align-items:center;font-weight:600;cursor:p
 #zprava a{color:var(--acc);display:block;padding:6px 0}
 .mez{display:flex;flex-direction:column;gap:12px}
 </style>
+<div id="uvod" hidden role="dialog" aria-labelledby="uh"><p class="uk">Vítej na palubě</p><h1 id="uh">Můj let</h1>
+<ul><li>Sleduj svůj let nad skutečnou krajinou.</li><li>Zjisti, kdy vyrazit a kudy ke gatu.</li><li>Projdi si letiště na mapě ještě doma.</li></ul>
+<button class="hl2" id="uNajit">Najít můj let</button><button class="hl2 ved" id="uUkaz">Prohlédnout ukázku</button><p class="up">Ukázka je let z Prahy do Lisabonu.</p></div>
 <div id="okno" hidden role="dialog" aria-labelledby="oh">
 <div class="rada"><h1 id="oh">Najít let</h1><button class="pil" id="zavri">Zavřít</button></div>
 <form id="hledat" class="mez"><label>Trasa nebo číslo letu<input id="cislo" type="search" enterkeyhint="search" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="Vídeň Káhira nebo OS863"></label>
 <div class="cipy" id="nasep" hidden></div>
-<div class="dva"><label>Datum odletu<input id="datum" type="date"></label><button class="hl2" id="bhl">Hledat na webu</button></div></form>
+<div class="dva"><label>Datum odletu<input id="datum" type="date"></label><button class="hl2" id="bhl">Hledat</button></div></form>
 <div id="zprava" class="s" aria-live="polite">Piš trasu nebo číslo letu, lety se nabídnou hned.</div>
 <div id="vysl"></div>
 <div id="ulozene"><h2>Uložené lety</h2><div class="ull" id="ulo"></div></div>

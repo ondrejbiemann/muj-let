@@ -64,10 +64,69 @@ def z_waw(q,t,T,L,g):
     if y>120: return 't' if u>40 else ''
     if y<-70: return 'gS' if u<0 else 't' if u>20 else ''
     return 'gS' if u<14 else 't' if u>32 else ''
-NOVE={'ADD':z_add,'HEL':z_hel,'KRK':z_krk,'ARN':z_arn,'WRO':z_wro,'WAW':z_waw}
+def z_zrh(q,t,T,L,g):
+    # podle budovy z OSM: Airside Center a doky jsou za kontrolou, Terminal 1 a 2 před ní. Dok B/D: 1. patro gaty B, přízemí gaty D, 2. patro je vyhlídková terasa.
+    n=t.get('name') or '';x,y=q.x,q.y;v=lambda i:i in T and T[i][0].buffer(1).contains(q)
+    if t.get('amenity')=='police' or L in('-1','-2','0.5'): return ''
+    if v('10676878'): return 'E'
+    if v('29492352') or v('924402828') or v('44351977') or v('44000076'): return 'A'
+    if v('44000065'): return 'D'
+    if v('239912294'): return 'B'
+    if v('29492353'): return 'B' if L=='1' else 'D' if L=='0' else 't' if x>-130 else ''
+    if 'Aspire' in n: return 'ac'
+    if v('927813296'): return ''
+    if v('634617986') and not (v('4684660') and x<-80):
+        if L=='0': return 'pr' if y<-205 else 'zav' if t.get('shop')=='gift' or t.get('amenity')=='bureau_de_change' else ''
+        return 't'
+    if v('4684660'): return 'ac'
+    if L=='0': return 'pr' if x>35 else 'zav' if t.get('shop')=='gift' else ''
+    return 't'
+def z_ams(q,t,T,L,g):
+    # mola podle budovy z OSM; zóny za kontrolou podle polohy vůči plochám Lounge a Departures v OSM. Co nemá patro a leží u hranice, vynechávám.
+    n=t.get('name') or '';x,y=q.x,q.y;v=lambda i:i in T and T[i][0].buffer(1).contains(q);PL='t1,t2,t3,h1,h2,h3,h4'
+    if t.get('amenity')=='police' or L in('-1','-2') or (L=='3' and 'Lounge' not in n): return ''
+    if v('268641325'): return 'B'
+    if v('268641326'): return 'C'
+    if v('268641332'): return 'E'
+    if v('268641334'): return 'F'
+    if v('268641335'): return 'G'
+    if v('268641337'): return ('H' if (x+403)*(-138)-(y-170)*(-220)>0 else 'M') if x<-330 else '' # zeď uprostřed mola: H na sever, M na jih
+    if v('268641330'): return 'Ds' if L=='2' else 'Dn' if L=='1' else ''
+    if v('268641346') or v('1468985448') or v('923134614'): return 'l1' if L in('1','2') else ''
+    if y<-95 and (v('268641352') or v('268641409') or v('268641405')): return 'l1' if x>150 else ''
+    if v('749201920'): return ''
+    if v('268641362') or (y>229 and x<20): return 'l2'
+    if L=='0': return PL if x<112 and y<150 else ''
+    if x>184: return 'l1' if y<-86 or (y<-47 and x<222) else 'l2' if y>-45 else ''
+    if x>168 and y<-47: return 'l1'
+    if x>45 and y>160: return 'l2'
+    if x<100 and y<128: return PL
+    return ''
+def z_fra(q,t,T,L,g):
+    # u = napříč hlavní budovou (metry od jižní stěny s gaty A1 až A5 k silnici), w = podél ní. Plochy přepážek v OSM leží na u=68, kontrola A na u=17.
+    # Mola jsou jistě za kontrolou. V hale beru jen to, co leží zřetelně před kontrolou; pás u kontrol vynechávám. Patra v oblasti A jsou v OSM značená nejednotně, proto tam rozhoduje jen 3. patro (gaty Z).
+    n=t.get('name') or '';x,y=q.x,q.y;u=-.351*x+.936*y;w=.936*x+.351*y;v=lambda *I:any(i in T and T[i][0].buffer(1).contains(q) for i in I);po=t.get('description') or ''
+    if t.get('amenity')=='police' or L in('-1','-2','0','4') or t.get('disused:shop') or t.get('disused:amenity'): return ''
+    if 'Luxx' in n: return 'hC' # letiště ho uvádí v oblasti C ve veřejné části
+    if v('1307457494') or (v('34852264') and u<-20): return 'C'
+    if v('50084049') or (v('34851898','706128649') and u<-30): return 'A,Z' if 'both' in po else 'Z' if L=='3' else 'A'
+    if v('69086') and u<-40:
+        if y<-150 or 'Non-Schengen' in po: return 'Bn' # hvězda mola B, salonky mají v OSM v popisu Non-Schengen
+        return 'Bs' if y>-100 and L in('2','') else '' # kořen mola před uzlem pasové kontroly
+    h='A' if w<-80 else 'B' if w<120 else 'C'
+    if u>30 or (h=='B' and u>-5 and -70<w<90): return 'x'+h if L=='1' else 'h'+h if L=='2' else f'h{h},x{h}' if L=='' else ''
+    return ''
+NOVE={'ADD':z_add,'HEL':z_hel,'KRK':z_krk,'ARN':z_arn,'WRO':z_wro,'WAW':z_waw,'ZRH':z_zrh,'AMS':z_ams,'FRA':z_fra}
 ALI.update({'ADD':{'ethiopiancustomerservicedesk':'Přepážka Ethiopian','prayerroomforfemales':'Modlitebna pro ženy','prayerroomformales':'Modlitebna pro muže','dashenforex':'Směnárna Dashen','lalibelajewelery':'Lalibela Jewelry','alfaragdutyfree':'Alfarag Duty Free','alfaraqaddisababadutyfree':'Alfarag Duty Free','eskedarstraditionalclothssouvenirs':"Eskedar's Souvenirs",'wbcrealleathershop':'WBC Leather','pharesmobileaccessories':'Phares Mobile','ethiopianleatherproducts':'Ethiopian Leather','millenniumdutyfree':'Millennium Duty Free','milleniumdutyfree':'Millennium Duty Free','bewellnessandspa':'Be Wellness & Spa'},'KRK':{'boccone':'Boccone Trattoria','sandwichsnack':'Sandwich & Snack Track','subtilite':'Subtilité Wine & Bar','americanrestaurant':'Big Bite','keramiss':'Keraniss','dutyfreebybalton':'Duty Free Baltona','jewelry':'Šperky','swbarbara':'Lékárna Św. Barbara','wbarbara':'Lékárna Św. Barbara','coffeeminute':'Coffee Minute','eatfly':'Eat & Fly','iqos':''},
  'WRO':{'wrocawdutyfree':'Baltona Duty Free','polishfolk':'Polski Folk','zabkanano':'Żabka Nano','abkanano':'Żabka Nano','checkinbar':'Check-in Bar','spiritofpoland':'Spirit of Poland'},
  'WAW':{'fantazjalounge':'Fantazja Executive Lounge','preludiumlounge':'Preludium Executive Lounge','lotbusinessloungepolonez':'Polonez Business Lounge','lotpolonezloungegold':'','lotbusinessloungemazurek':'Mazurek Business Lounge','aelia':'Aelia Duty Free','baltona':'Baltona Duty Free','costa':'Costa Coffee','ameliabeauty':'Aelia Beauty','espressamente':'Espressamente illy','ice':'Směnárna ICE','internationalcurrencyexchange':'Směnárna ICE','moneyworld':'Směnárna Money World','airtourspoland':'Směnárna Air Tours','bankpekao':'Banka Pekao','superpharm':'Lékárna Superpharm','drogeria':'Drogerie','1minute':'1 Minute'},
+ 'ZRH':{'amavita':'Lékárna Amavita','travelex':'Směnárna Travelex','globalblue':'Vrácení DPH Global Blue','ubsag':'Banka UBS','creditsuisse':'','safebag':'Balení zavazadel Safe Bag','airportviplounge':'','kkiosk':'k kiosk','steinerflughafebeck':'Pekárna Steiner','steiner':'Pekárna Steiner','coffeeandfriendscafesnackbar':'Coffee and Friends','confiseriesprunglicafebar':'Sprüngli Café','confiseriesprungliisland':'Confiserie Sprüngli','aspireloungeairsidecenter':'Aspire Lounge','aspireloungee':'Aspire Lounge','aspireloungegatese':'','primeclasslounge':'','swissloungea':'SWISS Business a Senator Lounge','gebetsraum':'Modlitebna','flughafenkirche':'Kaple','suncatcher':'Sun Catcher'},
+ 'FRA':{'luxxlounge':'Luxx Lounge','aircanadamapleleaflounge':'Air Canada Lounge','lufthansabusinessloungeatgatec16':'','lufthansabusinesloungeatgatec14c15':'','cmtnaillounge':'','vipterminal':'','metropolitanpharmacythesquaire':'Lékárna Metropolitan',
+  'travelex':'Směnárna Travelex','reisebank':'Směnárna Reisebank','internationalcurrencyexchange':'Směnárna ICE','bankomatreisebankatm':'Bankomat Reisebank','reisebankatm':'Bankomat Reisebank','hubconvenience2':'Hub Convenience','hubconvenience':'Hub Convenience',
+  'gebenertraditionalbakery':'Pekárna Heberer','geberertraditionalbakery':'Pekárna Heberer','heberertraditionsbacker':'Pekárna Heberer','hebererstraditionalbakery':'Pekárna Heberer','fotofixfotoautomat':'Fotoautomat','hausmanns':"Hausmann's"},
+ 'AMS':{'schipholplaza':'','ford':'','nsinternationallounge':'','lockers':'Skříňky na zavazadla','bootsapotheekschipholplaza':'Lékárna Boots','travelex':'Směnárna Travelex','gwktravelex':'Směnárna GWK Travelex','gassan':'Gassan','vzzt':'V!zz!t',
+  'booksmagazines':'Knihy a časopisy','electronics':'Elektronika','fashion':'Móda','perfumescosmetics':'Parfémy a kosmetika','liquorchocolates':'Alkohol a čokoláda','flowersbulbs':'Květiny a cibulky','sunglasses':'Sluneční brýle','newsbooks':'Tisk a knihy','finefood':'Lahůdky',
+  'souvenirssports':'Suvenýry a sport','chocolatesliquortobacco':'Čokoláda, alkohol a tabák','liquortobaccochocolates':'Čokoláda, alkohol a tabák','fashiontravel':'Móda a cestování','thefashiongallery':'Móda The Fashion Gallery','mediterraneansandwichbar':'Mediterranean Sandwich Bar','outlet':'Outlet'},
  'ARN':{'dutyfreeexpress':'Stockholm Duty Free','eatery':'Eatery','waycup':'WayCup','corneluiscafe':'Cornelius Coffee','premiertaxfree':'','forexbank':'Směnárna Forex','forex':'Směnárna Forex','kronansapotek':'Lékárna Kronans','arlandacentralstation':'','brewedcoffeebeer':"Brew'd Beans & Hopes"},
  'HEL':{'lentoasemansivuapteekki':'Lékárna','lentoasemanapteekki':'Lékárna','apteekkiplus':'Lékárna Apteekkiplus','travelmoney':'Směnárna Travel Money','rkioski':'R-Kioski','finaviavipmeetings':'','ravintolathefirst':'','ravintolafactory':'','forex':'Bankomat Forex','otto':'Bankomat Otto','wurthcentervantaalentokentta':'','scandichelsinkiairport':'','excessbaggagecompany':'Úschovna zavazadel','oplounge':'OP Lounge'}})
 def zony(a,q,t,T,i):
@@ -141,7 +200,7 @@ def smysl(a):
     C=[];UB=U.buffer(2)
     for i,(r,t) in W.items():
         h=t.get('highway'); le=(t.get('level') or '').split(';')[-1]
-        if h in('footway','steps','corridor') and (t.get('indoor')=='yes' or (a in NOVE and (h=='corridor' or 'level' in t or a=='ARN')) ) and (a!='VIE' or le in('1','3','')) and le not in('-1','-2','-3','2') and len(L(r))>1:
+        if h in('footway','steps','corridor') and (t.get('indoor')=='yes' or (a in NOVE and (h=='corridor' or 'level' in t or a=='ARN')) ) and (a!='VIE' or le in('1','3','')) and le not in k.get('bezp',('-1','-2','-3','2')) and len(L(r))>1:
             q=LineString(L(r))
             if UB.contains(q): C.append([1 if h=='steps' else 0,le,dm(q.coords)])
     out['tr']=C
@@ -165,24 +224,32 @@ def smysl(a):
                     if a=='WRO': L_='';sk='gS,gN' if n_>=7 else 'gS'
                     elif a=='HEL': sk='gS' if n_<=36 else 'gN'
                     elif a=='KRK': sk='gS' if n_<=16 else 'gN'
-                    elif a=='ADD': sk=L_
+                    elif a=='AMS': sk=('Ds' if n_>=59 else 'Dn') if L_=='D' else L_
+                    elif a=='FRA': sk=('Bs' if n_<=19 else 'Bn') if L_=='B' else L_ # rozdělení B podle Wikipedie, neověřené
+                    elif a in('ADD','ZRH'): sk=L_
                     else:
                         if not L_ and n_==24: L_='D'
                         if not L_ and n_==30: L_='C'
                         if not L_ and n_<61: continue
                         sk='Dn' if L_=='D' and 17<=n_<=20 else L_ or 'g2'
                     kk=L_+str(n_)+(m[3] or '');G[kk]=[kk,round(x*10),round(y*10),(t.get('level') or '').split(';')[0],sk]
+    # Gaty, které v OSM chybí. Šestý prvek 1 = poloha je odhad, appka to u cesty napíše.
+    if a=='WAW': # 1N až 4N: podle plánku letiště v přízemí na severním konci mola. Místo je odhad podle občerstvení v přízemí (So Coffee, Salad Story, Bistro Okienko), kde se čeká na autobus k letadlu.
+        for n_,(x,y) in enumerate(((-184,277),(-187,283),(-190,289),(-193,295)),1): G[f'{n_}N']=[f'{n_}N',x*10,y*10,'0','gN',1]
+    if a=='FRA': # Z11 až Z25: gaty Z leží nad gaty A a sdílejí s nimi nástupní mosty (Wikipedie), u Z50 až Z69 to OSM potvrzuje. Místo je odhad podle gatu A se stejným číslem.
+        for n_ in range(11,26):
+            if f'A{n_}' in G and f'Z{n_}' not in G: G[f'Z{n_}']=[f'Z{n_}',G[f'A{n_}'][1],G[f'A{n_}'][2],'3','Z',1]
     if a=='PRG':
         for r in G.values(): r[3]=r[3] or ('1' if r[0][0]=='C' else '2' if r[0][0]=='D' else '')
     elif a=='VIE':
         for r in G.values(): r[3]={'F':'1','G':'3','D':'1','C':'1'}.get(r[0][0],'') if r[3] in('','1','3') else r[3]
     out['ga']=sorted(G.values(),key=lambda r:(r[4],int(re.search(r'\d+',r[0])[0]),r[0]))
     # vchody
-    V=[]
+    V=[];UE=U.exterior if U.geom_type=='Polygon' else U.boundary
     for la,lo,t in N.values():
         if t.get('entrance') in('yes','main','exit') or t.get('railway')=='train_station_entrance':
             x,y=P(la,lo)
-            if U.exterior.distance(Point(x,y))<5 or (a=='PRG' and U.exterior.distance(Point(x,y))<9): V.append([round(x*10),round(y*10),1 if t.get('entrance')=='exit' else 0,(t.get('level') or '')])
+            if UE.distance(Point(x,y))<5 or (a=='PRG' and UE.distance(Point(x,y))<9): V.append([round(x*10),round(y*10),1 if t.get('entrance')=='exit' else 0,(t.get('level') or '')])
     out['vc']=V
     # letadla na stáních u budovy
     S=[]
@@ -249,7 +316,10 @@ def smysl(a):
         for g_,z_,nm,po in(('C11','C','Dětský koutek','U gatu C11'),('C15','C','Dětský koutek','U gatu C15'),('D4','D','Místnost pro kojence','3. podlaží, po schodech za gatem D4'),('D6','D','Dětský koutek','Na konci chodby')): A.append([nm,z_,'sluzba','','%s.'%po,gp[g_][0]+(5 if z_=='C' else 3),gp[g_][1]+7,'',0])
     else:
         for q in[e for e in A if e[0]=='Veganista' and 'F' in e[1]][:1]: A.append(['The LaLa','F','jidlo','0200-2200','Zdravé misky, i vegansky',q[5]+7,q[6]-4,'1',0])
-    DO={'PRG':[('Autobusy do města, Terminál 2','h2',111,-203),('Autobusy do města, Terminál 1','h1',152,16),('Taxi','h2',48,-191)],'VIE':[('Vlaky S7, CAT a railjet','pr',0,146),('Autobusy, Busterminal','pr',61,42),('Taxi','pr',-26,73)]}.get(a) or [(n_,z_,*P(*c_)) for n_,z_,c_ in {'HEL':[('Vlaky I a P do centra','pr',(60.31575,24.96856))],'KRK':[('Vlak SKA1 do centra','pr',(50.07094,19.80128))],'ARN':[('Arlanda Express, Terminál 5','h5',(59.65107,17.93114)),('Vlaky SL a SJ, Arlanda C','h5,h2',(59.64943,17.92850)),('Arlanda Express, Terminál 2','h2',(59.64660,17.92829))],'WRO':[('Autobusy 106 a 129','pr',BUS)],'ADD':[],'WAW':[('Vlaky do centra','pr',(52.16963,20.97533)),('Autobusy 175, 188 a 148','pr',(52.17076,20.97374))]}[a]]
+    DO={'PRG':[('Autobusy do města, Terminál 2','h2',111,-203),('Autobusy do města, Terminál 1','h1',152,16),('Taxi','h2',48,-191)],'VIE':[('Vlaky S7, CAT a railjet','pr',0,146),('Autobusy, Busterminal','pr',61,42),('Taxi','pr',-26,73)]}.get(a) or [(n_,z_,*P(*c_)) for n_,z_,c_ in {'HEL':[('Vlaky I a P do centra','pr',(60.31575,24.96856))],'KRK':[('Vlak SKA1 do centra','pr',(50.07094,19.80128))],'ARN':[('Arlanda Express, Terminál 5','h5',(59.65107,17.93114)),('Vlaky SL a SJ, Arlanda C','h5,h2',(59.64943,17.92850)),('Arlanda Express, Terminál 2','h2',(59.64660,17.92829))],'WRO':[('Autobusy 106 a 129','pr',BUS)],'ADD':[],'WAW':[('Vlaky do centra','pr',(52.16963,20.97533)),('Autobusy 175, 188 a 148','pr',(52.17076,20.97374))],
+     'FRA':[('Regionální nádraží, vlaky S8 a S9','xA,xB,xC',(50.0513,8.57175)),('Dálkové nádraží','xA,xB,xC',(50.05293,8.56991)),('Sky Line na Terminál 3','hA,hB,hC,xA,xB,xC',(50.0515,8.57227))],
+     'AMS':[('Vlaky do Amsterdamu','h1,h2,h3,h4',(52.3096,4.76207)),('Autobus 397, zastávka B17','h1,h2,h3,h4',(52.30941,4.76105))],
+     'ZRH':[('Vlaky do centra','pr',(47.4501,8.5619)),('Tramvaje 10 a 12','pr',(47.45017,8.56411)),('Autobusy','pr',(47.4500,8.5635))]}[a]]
     for n,z,x,y in DO: A.append([n,z,'doprava','','',x,y,'',1])
     out['mista']=[[r[0],r[1],r[2],r[3],r[4],round(r[5]*10),round(r[6]*10),r[7],r[8]] for r in A]
     out['body']={n:[round(v*10) for v in P(*q)]+([1] if n in k['pr'] else []) for n,q in k['body'].items()}
