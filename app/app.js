@@ -263,7 +263,7 @@ setInterval(hlidej, 60000);
 setInterval(() => { if (!zive || chystam || document.hidden || !L.cesta || zakryto() || Date.now() < L.arr + 15 * 6e4) return; const n = ktera(nohyZ(L)); if (n !== L && n.noha > L.noha) nastav(n); }, 30000);
 // ---- tabule letišť: gate, terminál, přepážky, pás se zavazadly a zpoždění přímo od letiště (zatím Praha a Vídeň).
 // Potřebuje server s adresou /tabule (místní server ji má, jinak adresa ve window.MUJLET_SERVER). Uvnitř Claude se ven nedostaneme, tam to po třech pokusech vzdá.
-const TABULE = ['PRG', 'VIE'], SRV = String(window.MUJLET_SERVER || '').replace(/\/$/, ''), cisT = (x) => { const t = String(x || '').toUpperCase().replace(/[^A-Z0-9]/g, ''), m = /^([A-Z]{3}|[A-Z0-9]{2})0*(\d{1,4})([A-Z]?)$/.exec(t); return m ? m[1] + m[2] + m[3] : t; }; let tabNe = 0, tabBezi = false;
+const TABULE = ['PRG', 'VIE'], SRV = String(window.MUJLET_SERVER || (/\.github\.io$/.test(location.hostname) ? 'https://muj-let-tabule.muj-let.workers.dev' : '')).replace(/\/$/, ''), cisT = (x) => { const t = String(x || '').toUpperCase().replace(/[^A-Z0-9]/g, ''), m = /^([A-Z]{3}|[A-Z0-9]{2})0*(\d{1,4})([A-Z]?)$/.exec(t); return m ? m[1] + m[2] + m[3] : t; }; let tabNe = 0, tabBezi = false;
 async function tabule() {
   const n = L, p0 = n.depP || n.dep, q = n.arr - n.dep, m = (p0 - Date.now()) / 60000; if (tabBezi || n.ukazka || tabNe > 2 || Date.now() > n.arr + 2 * 36e5 || m > 20 * 60 || Date.now() - (n.tabZ || 0) < (m < 180 ? 3 : m < 720 ? 15 : 60) * 60000) return;
   const J = [[n.od.iata, 'o', n.kam.iata, p0], [n.kam.iata, 'p', n.od.iata, p0 + q]].filter((x) => TABULE.includes(x[0])); if (!J.length) return; tabBezi = true; n.tabZ = Date.now();

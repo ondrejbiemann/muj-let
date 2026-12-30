@@ -11,6 +11,8 @@ self.addEventListener('fetch', (e) => {
   if (/\/(oblacnost|dest)[^/]*$/.test(p)) return e.respondWith(zeSite().catch(() => caches.match(q)));
   // krajina, terén, písma a obrázky se nemění: stačí uložená kopie
   if (/\/(svet|teren|pismo)\/|\.webp$|\.png$/.test(p)) return e.respondWith(caches.match(q).then((r) => r || zeSite()));
+  // stránka a kód appky: nejdřív síť (nejdéle 4 s), aby byla vždy poslední verze. Bez připojení poslední uložená
+  if (q.mode === 'navigate' || /\/$|\.(html|js|webmanifest)$|\/databaze\.json$/.test(p)) return e.respondWith(new Promise((ok) => { let hot = false; const zal = () => caches.match(q, { ignoreSearch: q.mode === 'navigate' }), t = setTimeout(() => zal().then((r) => { if (r && !hot) { hot = true; ok(r); } }), 4000); fetch(q, { cache: 'no-cache' }).then((r) => { clearTimeout(t); uloz(q, r); if (!hot) { hot = true; ok(r); } }).catch(() => { clearTimeout(t); zal().then((r) => { if (!hot) { hot = true; ok(r || Response.error()); } }); }); }));
   // všechno ostatní: hned uložená kopie a na pozadí se stáhne čerstvá pro příští otevření
   e.respondWith(caches.match(q, { ignoreSearch: q.mode === 'navigate' }).then((r) => { const s = zeSite().catch(() => r); return r || s; }));
 });

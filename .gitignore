@@ -4,3 +4,4 @@ data/mistni-db.json
 testy/vystup/
 ios/web/
 __pycache__/
+.wrangler/

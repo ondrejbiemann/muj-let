@@ -1,0 +1,5 @@
+# Nasazení tabulí letišť na Cloudflare: npx wrangler deploy (ze složky server)
+name = "muj-let-tabule"
+main = "tabule.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
