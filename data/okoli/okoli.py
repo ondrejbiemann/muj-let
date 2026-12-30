@@ -260,6 +260,9 @@ def vyrob(a,D,obr=None):
         elif am=='ferry_terminal': kand.append(('lod',('way',i),stred(r),t))
         elif pt=='platform' and (t.get('bus')=='yes' or t.get('trolleybus')=='yes' or t.get('highway')=='platform') and t.get('railway')!='platform' and t.get('tram')!='yes' and t.get('train')!='yes' and t.get('subway')!='yes': kand.append(('bus',('way',i),stred(r),t))
         elif pt=='station' and t.get('building') and (t.get('train')=='yes' or t.get('railway')=='station'): kand.append(('vlak',('way',i),stred(r),t))
+        elif t.get('railway') in('station','halt') or (pt=='station' and (t.get('train')=='yes' or t.get('subway')=='yes' or t.get('light_rail')=='yes')): # stanice zakreslená jako plocha (Lisabon: metro Aeroporto)
+            dr='metro' if t.get('station') in('subway','light_rail','monorail') or t.get('subway')=='yes' or t.get('light_rail')=='yes' or t.get('monorail')=='yes' else 'vlak'
+            if not any(k[0]==dr and math.dist(k[2],stred(r))<300 for k in kand): kand.append((dr,('way',i),stred(r),t))
     vstupy=[(i,p,t) for i,(p,t) in N.items() if t.get('railway') in('subway_entrance','train_station_entrance') and not zakaz(t)]
     nastup=[(i,r,t) for i,(r,t) in W.items() if (t.get('railway')=='platform' or (t.get('public_transport')=='platform' and (t.get('train')=='yes' or t.get('subway')=='yes' or t.get('light_rail')=='yes'))) and not zakaz(t)]
     stanice=[k for k in kand if k[0] in('vlak','metro')]
@@ -334,7 +337,7 @@ def vyrob(a,D,obr=None):
     # nechám zastávky do 500 m chůze (nádraží do 900 m), od každého druhu aspoň tu nejbližší; kde se jen vystupuje, tam nevedu
     dl=lambda s:min(v[0] for v in s['m'].values()) if s['m'] else 1e9;Z=[s for s in Z if not s['ven']];nej={d:min((dl(s) for s in Z if s['d']==d),default=1e9) for d in set(DRUH_R.values())|{'taxi'}}
     Z=[s for s in Z if (s['m'] and (dl(s)<=u.get('max',500)*(1.8 if s['d'] in('vlak','metro') else 1) or (dl(s)==nej[s['d']] and dl(s)<=1100))) or (not s['m'] and TU.distance(Point(s['p']))<(400 if s['d'] in('vlak','metro') else 250))]
-    if any(s['l'] and s['m'] for s in Z if s['d'] in('vlak','metro')): Z=[s for s in Z if s['l'] or s['m'] or s['d'] not in('vlak','metro')] # stanice bez linek a bez cesty vedle opravdové stanice: služební nebo vnitřní
+    if any(s['m'] for s in Z if s['d'] in('vlak','metro')): Z=[s for s in Z if s['l'] or s['m'] or s['d'] not in('vlak','metro')] # stanice bez linek a bez cesty vedle opravdové stanice: služební nebo vnitřní
     Z=[s for s in Z if s['l'] or s['m'] or s['d'] not in('bus','tram')] # zastávka bez linek, ke které nevede cesta, nikomu nepomůže
     trasy=[t for t in trasy if any(math.dist(t[-1],G.xy[c])<.01 for s in Z for c in s['c'])]
     # graf zmenším: nechám jen to, co je do 150 m od terminálu nebo od některé z tras

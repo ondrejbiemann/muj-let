@@ -45,7 +45,7 @@ Osobní webová aplikace pro telefon: 3D let podle skutečných dat, průvodce l
 | `server/tabule.js` | čte odletové a příletové tabule letišť (zatím `PRG` a `VIE`): gate, terminál, přepážky, pás se zavazadly, zpoždění. Adresa `/tabule?letiste=&smer=o|p&druhe=&cas=`. Místní server ji má v sobě, na internet se nasadí jako Cloudflare Worker (soubor je hotový Worker). Appka ji volá v `tabule()` v `app.js`, adresu serveru bere z `window.MUJLET_SERVER`. Další letiště = další položka v `ZDROJE`. Jsou to data z webů letišť, ne oficiální rozhraní, mohou se změnit |
 
 ## Data letu
-`{ cislo, dop, kod, typk, od:{iata,mesto,lat,lon,tz}, kam, dep, arr (ms UTC), t1,g1,t2,g2, depP, zpoz }`. Cesta s přestupem má u každého letu navíc `cesta` (společné id), `noha` (pořadí od 0) a `nohy`. Uloženo v localStorage: `mujlet.lety`, `mujlet.aktivni`, `mujlet.cesta.*`, `mujlet.db.*`, `mujlet.uvod` (úvodní obrazovka už byla vidět).
+`{ cislo, dop, kod, typk, od:{iata,mesto,lat,lon,tz}, kam, dep, arr (ms UTC), t1,g1,t2,g2, depP, zpoz }`. Cesta s přestupem má u každého letu navíc `cesta` (společné id), `noha` (pořadí od 0) a `nohy`. Uloženo v localStorage: `mujlet.lety`, `mujlet.aktivni`, `mujlet.cesta.*`, `mujlet.db.*`, `mujlet.uvod` (úvodní obrazovka už byla vidět). Úvod se ukazuje při každém spuštění a nabízí poslední lety, v jedné kartě prohlížeče jen jednou (`sessionStorage mujlet.uvodS`, testy si ho nastavují).
 
 `app/lety/*.json`: `[kam, volací znak, číslo, vzlet v minutách místního času, doba letu, dny (bit 0 = pondělí), typ, hladiny, rychlost, teplota, pojíždění před, po, počet záznamů]`. ET 863 Addis Abeba–Lusaka je doplněný ručně podle řádu, protože tam chybí přijímače.
 
