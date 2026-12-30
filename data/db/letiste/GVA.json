@@ -1,0 +1,110 @@
+{
+ "overeno": "2026-12-30",
+ "predstih": 180,
+ "doprava": [
+  [
+   "Vlak",
+   "7 min na hlavní nádraží Cornavin",
+   "3 CHF",
+   "Nádraží je přímo pod terminálem, od příletů asi 5 minut chůze. Ve špičce jede až 7 vlaků za hodinu."
+  ],
+  [
+   "Autobusy tpg",
+   "",
+   "",
+   "Staví v patře odbavení před nádražím nebo vedle něj. Městské linky jezdí ve špičce každých 8 až 15 minut."
+  ],
+  [
+   "Taxi",
+   "",
+   "50 CHF pravý břeh, 60 CHF levý břeh",
+   "Oficiální taxi stojí venku u příletového patra. Ceny z letiště do centra jsou pevné."
+  ]
+ ],
+ "doprava_poznamka": "Hosté ženevských hotelů, hostelů a kempů mohou od ubytování dostat kartu na dopravu zdarma, platí i na vlak z letiště.",
+ "tam": [
+  [
+   "Vlak",
+   "7 min z hlavního nádraží Cornavin",
+   "3 CHF",
+   "Na Cornavin staví všechny vlaky na letiště, ve špičce až 7 za hodinu. Nádraží je přímo pod terminálem."
+  ],
+  [
+   "Autobusy tpg",
+   "",
+   "",
+   "Zastaví v patře odbavení u nádraží. Městské linky jezdí ve špičce každých 8 až 15 minut."
+  ],
+  [
+   "Taxi",
+   "",
+   "",
+   "Pevné ceny 50 a 60 CHF uvádí letiště pro cestu z letiště do centra."
+  ]
+ ],
+ "tam_poznamka": "Brzy ráno vozí cestující na první lety zdarma autobusy tpgAérobus, stačí letenka na ten den.",
+ "S": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "cesta"
+  ],
+  "prijezd": "Letiště radí přijet asi 3 hodiny před odletem, v zimě i dřív. Terminál 1 je od půlnoci do 4:00 zavřený.",
+  "odbaveni": "Odbavení i odevzdání kufru řeší aerolinky. Samoobslužné odevzdání je u přepážek 78 až 83, třeba pro easyJet, SWISS, Lufthansu nebo LOT.",
+  "bezpecnost": "Tekutiny jen v nádobkách do 100 ml v jednom litrovém sáčku, elektroniku dej do zvláštní přepravky. Kontrola otevírá ve 4:30, v létě ve 4:00.",
+  "cesta": "",
+  "chuze": 12
+ },
+ "N": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "pasy",
+   "cesta"
+  ],
+  "prijezd": "Letiště radí přijet asi 3 hodiny před odletem, v zimě i dřív. Terminál 1 je od půlnoci do 4:00 zavřený.",
+  "odbaveni": "Odbavení i odevzdání kufru řeší aerolinky. Samoobslužné odevzdání je u přepážek 78 až 83, třeba pro easyJet, SWISS, Lufthansu nebo LOT.",
+  "bezpecnost": "Tekutiny jen v nádobkách do 100 ml v jednom litrovém sáčku, elektroniku dej do zvláštní přepravky. Kontrola otevírá ve 4:30, v létě ve 4:00.",
+  "pasy": "Automatickou bránou projdeš při odletu od 18 let s biometrickým pasem Švýcarska nebo EU. S občanským průkazem jdi k přepážce.",
+  "cesta": "",
+  "chuze": 12
+ },
+ "prilet": {
+  "ven": "",
+  "pasy": "Z letu mimo Schengen projdeš pasovou kontrolou, ve špičce se čeká déle. Automatická brána je při příletu od 12 let, jen s biometrickým pasem.",
+  "zavazadla": "V hale s výdejem zavazadel je i automat na jízdenky na vlak.",
+  "cedule": "",
+  "kontrola": "",
+  "prestup": "Mezi přistáním a navazující dopravou si podle letiště nech aspoň 120 minut, hlavně kvůli pasové kontrole.",
+  "mesto": "Vlak jede z nádraží pod terminálem, autobusy z patra odbavení u nádraží. Taxi stojí venku u příletového patra."
+ },
+ "tipy": [
+  "Z francouzského sektoru se na lety do Francie odbavuje zvlášť, kontrola tam otevírá v 5:00."
+ ],
+ "zdroje": [
+  [
+   "Letiště Ženeva, vlak",
+   "https://www.gva.ch/en/passengers/access-and-transport/trains/train-access"
+  ],
+  [
+   "Letiště Ženeva, městská doprava",
+   "https://www.gva.ch/en/passengers/access-and-transport/buses-coaches-and-shuttles/geneva-public-transport"
+  ],
+  [
+   "Letiště Ženeva, taxi",
+   "https://www.gva.ch/en/passengers/access-and-transport/taxis"
+  ],
+  [
+   "Letiště Ženeva, odbavení",
+   "https://www.gva.ch/en/passengers/travel-preparation/at-the-airport/check-in"
+  ],
+  [
+   "Letiště Ženeva, bezpečnostní kontrola",
+   "https://www.gva.ch/en/passengers/travel-preparation/at-the-airport/security-screening"
+  ],
+  [
+   "Letiště Ženeva, pasová kontrola",
+   "https://www.gva.ch/en/passengers/travel-preparation/at-the-airport/border-control"
+  ]
+ ]
+}

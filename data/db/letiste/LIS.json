@@ -1,0 +1,90 @@
+{
+ "overeno": "2026-12-30",
+ "predstih": 120,
+ "doprava": [
+  [
+   "Metro",
+   "asi 18 min na Saldanha",
+   "1,92 €",
+   "Stanice Aeroporto je u Terminálu 1, vede k ní krátký krytý chodník. Platíš přiložením karty u turniketu."
+  ],
+  [
+   "Taxi",
+   "20 až 30 min bez zácpy",
+   "16 až 19 €",
+   "K taxi tě dovedou cedule."
+  ]
+ ],
+ "doprava_poznamka": "Metro jezdí denně od 6:30 do 1:00. Na Rossio dojedeš asi za 25 minut s přestupem na Alamedě.",
+ "tam": [
+  [
+   "Metro",
+   "asi 18 min ze Saldanhy",
+   "1,92 €",
+   "Vystup na stanici Aeroporto u Terminálu 1. Každý potřebuje vlastní kartu nebo telefon."
+  ],
+  [
+   "Taxi",
+   "20 až 30 min bez zácpy",
+   "16 až 19 €",
+   ""
+  ]
+ ],
+ "tam_poznamka": "Jízdenka na metro a autobusy Carris stojí 1,90 €, u řidiče autobusu 2,30 €.",
+ "S": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "cesta"
+  ],
+  "prijezd": "Letiště má dva terminály. Z Terminálu 2 odlétá většina nízkonákladových společností a mezi terminály jezdí zdarma autobus, cesta trvá asi 3 minuty.",
+  "odbaveni": "",
+  "bezpecnost": "Na kontrole bývají dlouhé fronty, přijď s rezervou.",
+  "cesta": "",
+  "chuze": 12
+ },
+ "N": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "pasy",
+   "cesta"
+  ],
+  "prijezd": "Letiště má dva terminály. Z Terminálu 2 odlétá většina nízkonákladových společností a mezi terminály jezdí zdarma autobus, cesta trvá asi 3 minuty.",
+  "odbaveni": "",
+  "bezpecnost": "Na kontrole bývají dlouhé fronty, přijď s rezervou.",
+  "pasy": "Lety mimo Schengen mají v Terminálu 1 ještě výstupní pasovou kontrolu. Ve špičce bývá pomalá.",
+  "cesta": "",
+  "chuze": 12
+ },
+ "prilet": {
+  "ven": "Všechny přílety jsou v Terminálu 1, i u nízkonákladových společností.",
+  "pasy": "Z letu mimo Schengen projdeš pasovou kontrolou. Fronty jsou nejdelší, když přistávají lety z Jižní Ameriky a z Afriky.",
+  "zavazadla": "",
+  "cedule": "",
+  "kontrola": "",
+  "prestup": "",
+  "mesto": "Metro je u Terminálu 1, od východu k němu vede krytý chodník."
+ },
+ "tipy": [
+  "Metro je k Terminálu 1. Na odlet z Terminálu 2 si přidej čas na autobus mezi terminály."
+ ],
+ "zdroje": [
+  [
+   "Lisabonské metro, z letiště do města",
+   "https://www.metrolisboa.pt/en/lisboa-by-metro-from-airport/"
+  ],
+  [
+   "Lisabonské metro, provozní doba",
+   "https://www.metrolisboa.pt/en/travel/timetables-and-frequency/"
+  ],
+  [
+   "Carris, ceník 2026",
+   "https://www.carris.pt/en/discover/prices-table-2026/"
+  ],
+  [
+   "Wikivoyage, letiště Lisabon",
+   "https://en.wikivoyage.org/wiki/Lisbon_Airport"
+  ]
+ ]
+}

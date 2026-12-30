@@ -1,0 +1,127 @@
+{
+ "overeno": "2026-12-30",
+ "predstih": 120,
+ "doprava": [
+  [
+   "Vlak Thameslink",
+   "28 min na London Bridge, 44 min na St Pancras",
+   "10,70 £ mimo špičku, 19,20 £ ve špičce",
+   "Nádraží je v jižním terminálu. Jede několikrát za hodinu, v noci jednou za hodinu."
+  ],
+  [
+   "Vlak Southern",
+   "asi 34 min na Victoria",
+   "10,70 £ mimo špičku, 19,20 £ ve špičce",
+   "Jede několikrát za hodinu z nádraží v jižním terminálu. Staví i v Clapham Junction."
+  ],
+  [
+   "Gatwick Express",
+   "30 min na Victoria bez zastavení",
+   "24 £",
+   "Jede dvakrát za hodinu. Lístek koupený předem na webu dopravce je o 10 % levnější."
+  ],
+  [
+   "Autobus National Express",
+   "65 až 90 min na Victoria Coach Station",
+   "5,20 až 12 £",
+   "Přes den jede každou hodinu, v noci méně často."
+  ]
+ ],
+ "doprava_poznamka": "Ceny vlaků platí pro bezkontaktní kartu nebo Oyster u turniketu. Špička z letiště je ve všední dny 6:30 až 9:30.",
+ "tam": [
+  [
+   "Vlak Thameslink",
+   "28 min z London Bridge, 44 min ze St Pancras",
+   "10,70 £ mimo špičku, 19,20 £ ve špičce",
+   "Jede několikrát za hodinu, v noci jednou za hodinu. Vystup na stanici Gatwick Airport v jižním terminálu."
+  ],
+  [
+   "Vlak Southern",
+   "asi 34 min z Victoria",
+   "10,70 £ mimo špičku, 19,20 £ ve špičce",
+   "Jede několikrát za hodinu. Do severního terminálu tě z nádraží sveze zdarma vláček."
+  ],
+  [
+   "Gatwick Express",
+   "30 min z Victoria bez zastavení",
+   "24 £",
+   "Jede dvakrát za hodinu."
+  ],
+  [
+   "Autobus National Express",
+   "65 až 90 min z Victoria Coach Station",
+   "5,20 až 12 £",
+   "Přes den jede každou hodinu, v noci méně často."
+  ]
+ ],
+ "tam_poznamka": "Špička směrem na letiště je ve všední dny 6:30 až 9:30 a 16:00 až 19:00.",
+ "S": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "cesta"
+  ],
+  "prijezd": "Letiště má severní a jižní terminál, ten svůj najdeš podle aerolinky na webu letiště. Mezi nimi jezdí zdarma vláček, cesta trvá 2 minuty.",
+  "odbaveni": "",
+  "bezpecnost": "Tekutiny smíš mít v nádobách do 2 litrů, jen ne v kovových nebo dvoustěnných. Notebook a tablet nech v tašce, obsluha tě ale může požádat o vyndání.",
+  "cesta": "",
+  "chuze": 12
+ },
+ "N": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "cesta"
+  ],
+  "prijezd": "Letiště má severní a jižní terminál, ten svůj najdeš podle aerolinky na webu letiště. Mezi nimi jezdí zdarma vláček, cesta trvá 2 minuty.",
+  "odbaveni": "",
+  "bezpecnost": "Tekutiny smíš mít v nádobách do 2 litrů, jen ne v kovových nebo dvoustěnných. Notebook a tablet nech v tašce, obsluha tě ale může požádat o vyndání.",
+  "pasy": "",
+  "cesta": "",
+  "chuze": 12
+ },
+ "prilet": {
+  "ven": "",
+  "pasy": "Automatickou bránu smíš použít od 10 let s biometrickým pasem EU. S občanským průkazem nebo s dítětem do 10 let jdi k úředníkovi.",
+  "zavazadla": "",
+  "cedule": "",
+  "kontrola": "Po příletu z ciziny projdeš pasovou kontrolou a před dalším letem znovu bezpečnostní kontrolou.",
+  "prestup": "Letiště radí aspoň 60 minut na přestup ve stejném terminálu a 90 minut mezi terminály. Když kufr nemáš odbavený až do cíle, vyzvedni si ho a odbav se znovu.",
+  "mesto": "Nádraží je v jižním terminálu, asi 5 minut chůze od příletů. Ze severního terminálu tam jede zdarma vláček."
+ },
+ "tipy": [
+  "Vysazení autem před terminálem je placené, nejméně 10 £.",
+  "Bezkontaktní karta platí jen směrem do Londýna. Do Brightonu nebo Cambridge potřebuješ jízdenku.",
+  "Vláček mezi terminály jezdí zdarma každých pár minut celý den i noc."
+ ],
+ "zdroje": [
+  [
+   "Letiště Gatwick, vlaky",
+   "https://www.gatwickairport.com/to-and-from/trains.html"
+  ],
+  [
+   "Letiště Gatwick, vlaky a placení kartou",
+   "https://www.gatwickairport.com/to-and-from/rail/?mode=b"
+  ],
+  [
+   "Letiště Gatwick, bezpečnostní kontrola",
+   "https://www.gatwickairport.com/at-the-airport/flying-out/security.html"
+  ],
+  [
+   "Letiště Gatwick, přestup",
+   "https://www.gatwickairport.com/at-the-airport/flying-in/changing-terminals/"
+  ],
+  [
+   "Letiště Gatwick, pasová kontrola",
+   "https://www.gatwickairport.com/passenger-guides/passport-visa.html"
+  ],
+  [
+   "Letiště Gatwick, doprava a vysazení autem",
+   "https://www.gatwickairport.com/to-and-from/"
+  ],
+  [
+   "Top Tip London, ceny z Gatwicku (květen 2026)",
+   "https://www.toptiplondon.com/transport/airports/gatwick"
+  ]
+ ]
+}

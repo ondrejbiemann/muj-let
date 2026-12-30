@@ -1,0 +1,118 @@
+{
+ "overeno": "2026-12-30",
+ "predstih": 120,
+ "doprava": [
+  [
+   "Vlak SKA1",
+   "asi 20 min na Kraków Główny",
+   "20 PLN",
+   "Stanice je hned u terminálu za parkovacím domem, vede k ní krytá lávka. Lístek koupíš i v automatu ve vlaku nebo u průvodčího."
+  ],
+  [
+   "Autobus 300 nebo 209",
+   "asi 45 min do centra",
+   "8 PLN",
+   "Cena je za lístek na 60 minut. Automat je v příletové hale v přízemí a na zastávce, lístek si v autobuse označ."
+  ],
+  [
+   "Noční autobus 902",
+   "",
+   "",
+   "Jezdí v noci místo denních linek. Platí na něj stejné lístky."
+  ],
+  [
+   "Taxi",
+   "asi 25 min do centra",
+   "",
+   "Letištní taxi jde objednat předem na krktaxi.pl nebo telefonem."
+  ]
+ ],
+ "doprava_poznamka": "Lístky na vlak i autobus se prodávají jen ve zlotých.",
+ "tam": [
+  [
+   "Vlak SKA1",
+   "asi 20 min z Kraków Główny",
+   "20 PLN",
+   "Jede do stanice Kraków Lotnisko, odtud jdeš krytou lávkou do terminálu. Lístek koupíš i v automatu ve vlaku nebo u průvodčího."
+  ],
+  [
+   "Autobus 300 nebo 209",
+   "asi 45 min z centra",
+   "8 PLN",
+   "Cena je za lístek na 60 minut. V autobuse si ho hned označ."
+  ],
+  [
+   "Taxi",
+   "asi 25 min z centra",
+   "",
+   "Letištní taxi jde objednat předem na krktaxi.pl nebo telefonem."
+  ]
+ ],
+ "tam_poznamka": "V noci jede místo denních autobusů linka 902.",
+ "S": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "cesta"
+  ],
+  "prijezd": "Letiště radí přijet asi 2 hodiny před odletem. Odbavení se obvykle otevírá 2 hodiny před odletem a zavírá asi 40 minut před ním.",
+  "odbaveni": "Jdi k přepážce, která patří k tvému letu, v odbavovací hale. Když máš palubní lístek a jen příruční zavazadlo, můžeš jít rovnou ke kontrole.",
+  "bezpecnost": "Tekutiny smíš mít v nádobách do 2 litrů a nemusíš je vyndávat, elektronika zůstává v tašce. Kontrola má otevřeno nonstop, pustí tě ale nejdřív 6 hodin před odletem.",
+  "pasy": "",
+  "cesta": "Číslo gatu se na obrazovkách za kontrolou ukáže 60 minut před odletem.",
+  "chuze": 12
+ },
+ "N": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "pasy",
+   "cesta"
+  ],
+  "prijezd": "Letiště radí přijet asi 2 hodiny před odletem. Po bezpečnostní kontrole tě čeká ještě pasová, nech si na ni čas.",
+  "odbaveni": "Jdi k přepážce, která patří k tvému letu, v odbavovací hale. Když máš palubní lístek a jen příruční zavazadlo, můžeš jít rovnou ke kontrole.",
+  "bezpecnost": "Tekutiny smíš mít v nádobách do 2 litrů a nemusíš je vyndávat, elektronika zůstává v tašce. Kontrola má otevřeno nonstop, pustí tě ale nejdřív 6 hodin před odletem.",
+  "pasy": "Na lety mimo Schengen projdeš po bezpečnostní kontrole ještě pasovou. Zpátky do části pro Schengen se pak už nedostaneš.",
+  "cesta": "Číslo gatu se na obrazovkách ukáže 180 minut před odletem. Gaty 19 až 24 jsou v části mimo Schengen.",
+  "chuze": 12
+ },
+ "prilet": {
+  "ven": "Z letadla jdeš mostem, pěšky nebo tě doveze autobus. Z letu ze Schengenu pokračuješ rovnou k výdeji zavazadel.",
+  "pasy": "Z letu mimo Schengen jdeš nejdřív na kontrolu dokladů. Občané EU od 18 let s biometrickým pasem můžou projít automatickou bránou.",
+  "zavazadla": "Číslo pásu ukážou obrazovky v hale výdeje. Kočárky, lyže a zvířata se vydávají u přepážky nadměrných zavazadel vedle ztrát a nálezů.",
+  "cedule": "",
+  "kontrola": "",
+  "prestup": "",
+  "mesto": "K vlaku jdi krytou lávkou za parkovací dům. Lístky na autobus koupíš v automatu v příletové hale v přízemí nebo přímo na zastávce."
+ },
+ "tipy": [
+  "Před bezpečnostní kontrolou visí obrazovka, která ukazuje, jak dlouhá je právě fronta.",
+  "Odjezdy městských autobusů uvidíš na obrazovce u informací v hlavní hale."
+ ],
+ "zdroje": [
+  [
+   "Letiště Krakov, vlak",
+   "https://www.krakowairport.pl/en/passenger/transport-en/directions/from-to-krakow-airport/train-en"
+  ],
+  [
+   "Letiště Krakov, autobusy a ceny lístků",
+   "https://www.krakowairport.pl/en/passenger/transport-en/directions/from-to-krakow-airport"
+  ],
+  [
+   "Letiště Krakov, bezpečnostní kontrola",
+   "https://www.krakowairport.pl/en/passenger/travel/pre-flight-check/security-control"
+  ],
+  [
+   "Letiště Krakov, cesta letištěm",
+   "https://krakowairport.pl/en/passenger/travel/pre-flight-check/passenger-path"
+  ],
+  [
+   "Letiště Krakov, před odletem",
+   "https://krakowairport.pl/en/passenger/travel"
+  ],
+  [
+   "Letiště Krakov, časté otázky",
+   "https://www.krakowairport.pl/en/passenger/faq-en?c=all"
+  ]
+ ]
+}

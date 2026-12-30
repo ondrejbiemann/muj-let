@@ -1,0 +1,117 @@
+{
+ "overeno": "2026-12-30",
+ "predstih": 120,
+ "doprava": [
+  [
+   "Vlak Stansted Express",
+   "asi 48 min na Liverpool Street",
+   "od 9,90 £",
+   "Jezdí každých 15 minut. Nádraží je přímo pod terminálem, asi 2 minuty chůze. Na Tottenham Hale jede asi 36 minut."
+  ],
+  [
+   "Autobus National Express",
+   "do centra Londýna",
+   "od 5 £",
+   "Jezdí nonstop z autobusového nádraží naproti vchodu, asi 2 minuty pěšky. Linky A6, A8 a A9 jedou třeba na Victoria."
+  ],
+  [
+   "Autobus Flibco",
+   "na Liverpool Street nebo do Stratfordu",
+   "",
+   "Jezdí nonstop každých 30 minut ze stejného autobusového nádraží."
+  ],
+  [
+   "Taxi",
+   "",
+   "",
+   "Přepážka letištního taxi je v příletové hale mezinárodních letů."
+  ]
+ ],
+ "doprava_poznamka": "Ceny vlaku i autobusu platí při koupi předem na webu.",
+ "tam": [
+  [
+   "Vlak Stansted Express",
+   "asi 48 min z Liverpool Street",
+   "od 9,90 £",
+   "Jezdí každých 15 minut, sedm dní v týdnu. Vystoupíš pod terminálem, nahoru vedou výtahy i eskalátory."
+  ],
+  [
+   "Autobus National Express",
+   "z centra Londýna",
+   "od 5 £",
+   "Jezdí nonstop, v centru Londýna má 15 zastávek. Vysadí tě naproti vchodu do terminálu."
+  ],
+  [
+   "Autobus Flibco",
+   "z Liverpool Street nebo ze Stratfordu",
+   "",
+   "Jezdí nonstop každých 30 minut."
+  ]
+ ],
+ "tam_poznamka": "Autobusem vyjeď z Londýna aspoň 4 hodiny před odletem, radí letiště. Letiště je od centra asi 40 mil.",
+ "S": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "cesta"
+  ],
+  "prijezd": "Letiště radí projít s palubním lístkem do kontroly nejpozději 2 hodiny před odletem. Číslo přepážky najdeš po příchodu na obrazovkách.",
+  "odbaveni": "Přepážky většinou otevírají 2 hodiny před odletem. Ryanair do zahraničí, Jet2 a TUI otevírají 3 hodiny předem, Emirates 4 hodiny.",
+  "bezpecnost": "Tekutiny smíš mít jen v nádobách do 100 ml. Tekutiny i elektronika zůstávají při kontrole v příručním zavazadle.",
+  "cesta": "",
+  "chuze": 12
+ },
+ "N": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "pasy",
+   "cesta"
+  ],
+  "prijezd": "Letiště radí projít s palubním lístkem do kontroly nejpozději 2 hodiny před odletem. Číslo přepážky najdeš po příchodu na obrazovkách.",
+  "odbaveni": "Přepážky většinou otevírají 2 hodiny před odletem. Ryanair do zahraničí, Jet2 a TUI otevírají 3 hodiny předem, Emirates 4 hodiny.",
+  "bezpecnost": "Tekutiny smíš mít jen v nádobách do 100 ml. Tekutiny i elektronika zůstávají při kontrole v příručním zavazadle.",
+  "pasy": "",
+  "cesta": "",
+  "chuze": 12
+ },
+ "prilet": {
+  "ven": "Po příletu ze zahraničí projdeš pasovou kontrolou, vyzvedneš si kufr a přes celnici vyjdeš ven.",
+  "pasy": "Pasovou kontrolou projdeš po příletu ze zahraničí vždy, i když pokračuješ dalším letem.",
+  "zavazadla": "",
+  "cedule": "",
+  "kontrola": "",
+  "prestup": "Když kufr neletí až do cíle, vyzvedni ho v příletech a znovu odbav. Nejkratší čas na přestup letiště neuvádí, zeptej se dopravce.",
+  "mesto": "Vlaky jedou z nádraží pod terminálem, autobusy z nádraží naproti vchodu. Obojí je asi 2 minuty pěšky."
+ },
+ "tipy": [
+  "Někteří dopravci berou kufry už večer před odletem. Ráno pak jdeš rovnou ke kontrole.",
+  "Když ti hrozí, že nestihneš další let, jdi po příletu k přepážce svého dopravce."
+ ],
+ "zdroje": [
+  [
+   "Letiště Stansted, bezpečnostní kontrola",
+   "https://www.stanstedairport.com/help/security/"
+  ],
+  [
+   "Letiště Stansted, vlakem",
+   "https://www.stanstedairport.com/getting-to-and-from/by-train/"
+  ],
+  [
+   "Letiště Stansted, cesta do Londýna",
+   "https://www.stanstedairport.com/getting-to-and-from/stansted-to-london/"
+  ],
+  [
+   "Letiště Stansted, autobusem",
+   "https://www.stanstedairport.com/getting-to-and-from/by-bus-and-coach/"
+  ],
+  [
+   "Letiště Stansted, odbavení",
+   "https://www.stanstedairport.com/help/checking-in/"
+  ],
+  [
+   "Letiště Stansted, přestupy",
+   "https://www.stanstedairport.com/help/connecting-flights/"
+  ]
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "overeno": "2026-12-30",
+ "predstih": 120,
+ "doprava": [
+  [
+   "Metro, linky 3 a 5",
+   "asi 20 min do centra, stanice Xàtiva nebo Colón",
+   "4,80 EUR a karta od 1,10 EUR",
+   "Stanice je v přízemí terminálu regionálních letů. Ve všední dny jede každých 15 minut, o víkendu asi každých 20 minut."
+  ],
+  [
+   "Autobus 150",
+   "do centra Valencie přes Manises a Mislatu",
+   "4,80 EUR",
+   "Lístek koupíš u řidiče. Cestou staví v Manises, Quart de Poblet a Mislatě."
+  ],
+  [
+   "Taxi",
+   "",
+   "",
+   "Stanoviště je u terminálu. Ceny letiště na webu neuvádí, jen odkazuje na úřední ceník."
+  ]
+ ],
+ "doprava_poznamka": "Poslední metro jede z letiště kolem 22:30, v pátek asi o hodinu později. V sobotu a v neděli jede pár spojů i po půlnoci.",
+ "tam": [
+  [
+   "Metro, linky 3 a 5",
+   "asi 20 min ze stanic Xàtiva nebo Colón",
+   "4,80 EUR a karta od 1,10 EUR",
+   "Jeď směrem Aeroport a vystup na konečné. Stanice je přímo v budově letiště."
+  ],
+  [
+   "Autobus 150",
+   "z centra Valencie přes Mislatu a Manises",
+   "4,80 EUR",
+   "Ve všední dny jede od 5:25 do 22:35 každých 26 minut, v sobotu každých 35 minut. V neděli a o svátcích nejede."
+  ]
+ ],
+ "tam_poznamka": "",
+ "S": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "cesta"
+  ],
+  "prijezd": "Letiště radí přijet 2 hodiny před odletem.",
+  "odbaveni": "Přepážky jsou v 1. patře terminálu. Kde odbavuje tvoje společnost, ukážou tabule v hale.",
+  "bezpecnost": "Před kontrolou ukážeš palubní lístek. Tekutiny smíš mít jen v nádobkách do 100 ml v jednom průhledném sáčku, sáček a elektroniku dáš zvlášť do přepravky.",
+  "pasy": "",
+  "cesta": "Číslo gatu sleduj na tabulích, letiště ho nehlásí rozhlasem a nehlásí ani jeho změnu.",
+  "chuze": 12
+ },
+ "N": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "pasy",
+   "cesta"
+  ],
+  "prijezd": "Na lety mimo Schengen radí letiště přijet 3 hodiny před odletem.",
+  "odbaveni": "Přepážky jsou v 1. patře terminálu. Kde odbavuje tvoje společnost, ukážou tabule v hale.",
+  "bezpecnost": "Před kontrolou ukážeš palubní lístek. Tekutiny smíš mít jen v nádobkách do 100 ml v jednom průhledném sáčku, sáček a elektroniku dáš zvlášť do přepravky.",
+  "pasy": "Pasovou kontrolou procházíš jen na lety mimo Schengen. Některé země berou i občanský průkaz, ověř si to u své společnosti.",
+  "cesta": "Číslo gatu sleduj na tabulích, letiště ho nehlásí rozhlasem a nehlásí ani jeho změnu.",
+  "chuze": 12
+ },
+ "prilet": {
+  "ven": "Po vystoupení jdi podle cedulí k hale s výdejem zavazadel přiřazené tvému letu.",
+  "pasy": "Z letu mimo Schengen projdeš cestou k zavazadlům pasovou kontrolou.",
+  "zavazadla": "Pás svého letu najdeš na obrazovkách, je jich jedenáct a jeden pro nadměrná zavazadla. Ztracený kufr řeší přepážka tvé společnosti.",
+  "cedule": "",
+  "kontrola": "",
+  "prestup": "",
+  "mesto": "Metro jede z přízemí terminálu regionálních letů. Lístek na autobus 150 koupíš u řidiče."
+ },
+ "tipy": [
+  "Na metro potřebuješ kartu, na kterou se jízda nahraje. Papírová stojí 1,10 EUR, plastová asi 2,10 EUR.",
+  "Turistická karta Valencia Tourist Card má cestu metrem z letiště i zpět v ceně."
+ ],
+ "zdroje": [
+  [
+   "Letiště Valencie, metro",
+   "https://www.aena.es/en/valencia/como-llegar/underground.html"
+  ],
+  [
+   "Letiště Valencie, autobus",
+   "https://www.aena.es/en/valencia/arriving/bus.html"
+  ],
+  [
+   "Letiště Valencie, odletová část",
+   "https://www.aena.es/en/valencia/airports-services/categories/departures-area.html"
+  ],
+  [
+   "Letiště Valencie, příletová část",
+   "https://www.aena.es/en/valencia/airports-services/categories/arrivals-area.html"
+  ],
+  [
+   "Aena, co smíš mít v příručním zavazadle",
+   "https://www.aena.es/en/passengers/baggage-controls/hand-luggage/what-is-permitted.html"
+  ],
+  [
+   "Visit València, metro a ceny",
+   "https://www.visitvalencia.com/planifica-tu-viaje-a-valencia/como-moverse/metro"
+  ]
+ ]
+}

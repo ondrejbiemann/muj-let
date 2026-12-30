@@ -1,0 +1,124 @@
+{
+ "overeno": "2026-12-30",
+ "predstih": 120,
+ "doprava": [
+  [
+   "Vlak FEX",
+   "asi 23 min na Hauptbahnhof",
+   "5,00 €",
+   "Jezdí každých 15 minut z nádraží pod Terminálem 1 v patře U2. Staví na Südkreuz a Potsdamer Platz."
+  ],
+  [
+   "S-Bahn S9",
+   "přes Alexanderplatz na Hauptbahnhof",
+   "5,00 €",
+   "Jezdí každých 20 minut ze stejného nádraží."
+  ],
+  [
+   "Autobus X7",
+   "na metro ve stanici Rudow",
+   "5,00 €",
+   "Jezdí každých 5 až 10 minut ze zastávky před Terminálem 1 v patře příletů E0."
+  ],
+  [
+   "Taxi",
+   "35 až 45 min na Alexanderplatz",
+   "asi 55 až 60 €",
+   "Záleží na provozu."
+  ]
+ ],
+ "doprava_poznamka": "Na všechno platí jedna jízdenka pro zóny ABC. Papírovou z automatu si před jízdou označ.",
+ "tam": [
+  [
+   "Vlak FEX",
+   "asi 23 min z Hauptbahnhof",
+   "5,00 €",
+   "Jezdí každých 15 minut, staví i na Potsdamer Platz a Südkreuz. Vystoupíš pod Terminálem 1."
+  ],
+  [
+   "S-Bahn S9",
+   "z Hauptbahnhof přes Alexanderplatz",
+   "5,00 €",
+   "Jezdí každých 20 minut až na nádraží pod Terminálem 1."
+  ],
+  [
+   "Autobus X7",
+   "od metra ve stanici Rudow",
+   "5,00 €",
+   "Jezdí každých 5 až 10 minut před Terminál 1."
+  ],
+  [
+   "Taxi",
+   "35 až 45 min z Alexanderplatz",
+   "asi 55 až 60 €",
+   "Záleží na provozu."
+  ]
+ ],
+ "tam_poznamka": "K Terminálu 2 jdi z nádraží do patra příletů E0 a dál podle cedulí, je to pár minut pěšky.",
+ "S": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "cesta"
+  ],
+  "prijezd": "Odlétá se z Terminálu 1 a 2, pěšky jsou od sebe pár minut. Terminál svého letu si předem ověř, nádraží je pod Terminálem 1.",
+  "odbaveni": "V Terminálu 1 je odbavovací hala v patře E1 a má deset ostrovů s přepážkami. V Terminálu 2 jsou přepážky a automaty v patře E0.",
+  "bezpecnost": "Můžeš jít kteroukoli kontrolou v T1 i T2, ke všem gatům se dostaneš z každé. Nové skenery pustí tekutiny do 2 litrů, staré jen 100 ml v sáčku, letiště proto radí balit postaru.",
+  "cesta": "Hned za kontrolou v Terminálu 1 je tržiště s obchody, odtud pokračuješ ke gatům. V Terminálu 2 je kontrola v patře E1.",
+  "chuze": 12
+ },
+ "N": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "pasy",
+   "cesta"
+  ],
+  "prijezd": "Odlétá se z Terminálu 1 a 2, pěšky jsou od sebe pár minut. Terminál svého letu si předem ověř, nádraží je pod Terminálem 1.",
+  "odbaveni": "V Terminálu 1 je odbavovací hala v patře E1 a má deset ostrovů s přepážkami. V Terminálu 2 jsou přepážky a automaty v patře E0.",
+  "bezpecnost": "Můžeš jít kteroukoli kontrolou v T1 i T2, ke všem gatům se dostaneš z každé. Nové skenery pustí tekutiny do 2 litrů, staré jen 100 ml v sáčku, letiště proto radí balit postaru.",
+  "pasy": "Doklady kontroluje spolková policie na přepážkách. S biometrickým pasem EU můžeš od 12 let použít automatické brány EasyPASS.",
+  "cesta": "Hned za kontrolou v Terminálu 1 je tržiště s obchody, odtud pokračuješ ke gatům. V Terminálu 2 je kontrola v patře E1.",
+  "chuze": 12
+ },
+ "prilet": {
+  "ven": "",
+  "pasy": "Z letu mimo Schengen projdeš kontrolou dokladů spolkové policie. S biometrickým pasem EU můžeš od 12 let použít automatické brány EasyPASS.",
+  "zavazadla": "",
+  "cedule": "",
+  "kontrola": "",
+  "prestup": "",
+  "mesto": "Nádraží je pod Terminálem 1 v patře U2. Autobusy staví před Terminálem 1 v patře příletů E0."
+ },
+ "tipy": [
+  "Od roku 2027 stojí jízdenka pro zóny ABC 5,20 €.",
+  "Od 8. února do 2. dubna 2027 jezdí FEX jen každých 30 minut kvůli stavbě na Hauptbahnhof.",
+  "Nové skenery mají v Terminálu 1 kontroly 1 a 5 a kontrola v Terminálu 2. Tam nemusíš nic vybalovat."
+ ],
+ "zdroje": [
+  [
+   "Letiště Berlín, bezpečnostní kontrola",
+   "https://ber.berlin-airport.de/en/flying/reise-vorbereiten/controls/security-control.html"
+  ],
+  [
+   "Letiště Berlín, veřejná doprava",
+   "https://ber.berlin-airport.de/en/getting-here/public-transport.html"
+  ],
+  [
+   "Letiště Berlín, terminály",
+   "https://ber.berlin-airport.de/en/am_flughafen/terminals.html"
+  ],
+  [
+   "Letiště Berlín, kontrola dokladů",
+   "https://ber.berlin-airport.de/en/flying/reise-vorbereiten/controls/id-and-passport-control.html"
+  ],
+  [
+   "DB Regio, vlak FEX na letiště",
+   "https://www.dbregio-berlin-brandenburg.de/db-regio-no/flughafenexpress/airport-express"
+  ],
+  [
+   "VBB, cesta na letiště BER",
+   "https://www.vbb.de/en/driving-information/ber-airport/all-you-need-to-know/"
+  ]
+ ]
+}

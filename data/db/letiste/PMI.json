@@ -1,0 +1,100 @@
+{
+ "overeno": "2026-12-30",
+ "predstih": 120,
+ "doprava": [
+  [
+   "Autobus A1",
+   "na Plaça d'Espanya a Passeig Mallorca",
+   "6,75 EUR",
+   "Jede od příletů v přízemí asi každých 15 minut, večer po 20 minutách. První v 5:30, poslední v 1:15, v noci ještě 2:15 a 3:10."
+  ],
+  [
+   "Taxi",
+   "",
+   "",
+   "Nastup jen na označeném stanovišti u příletů v přízemí."
+  ]
+ ],
+ "doprava_poznamka": "Cena autobusu platí od 18. 12. 2026 podle místního tisku, web dopravce nejde přečíst.",
+ "tam": [
+  [
+   "Autobus A1",
+   "z Plaça d'Espanya nebo z Passeig Mallorca",
+   "6,75 EUR",
+   "Jede asi každých 15 minut od 4:15, poslední v 0:07 a noční ve 3:30. Staví u příletů v přízemí i u odletů ve 2. patře."
+  ],
+  [
+   "Taxi",
+   "",
+   "",
+   "Na letiště tě doveze k terminálu. Cenu letiště neuvádí."
+  ]
+ ],
+ "tam_poznamka": "Časy odjezdů z centra platí pro zastávku Passeig Mallorca, Jaume III.",
+ "S": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "cesta"
+  ],
+  "prijezd": "Letiště má jednu budovu pro všechny lety. Kolik času si nechat, Aena pro Palmu neuvádí, řiď se pokyny své společnosti.",
+  "odbaveni": "Přepážky jsou ve 2. patře v několika očíslovaných řadách. Vedle nich stojí automaty na palubní lístky.",
+  "bezpecnost": "Před kontrolou ukážeš palubní lístek. Aktuální limit tekutin web letiště neuvádí.",
+  "cesta": "Nastupuje se ve čtyřech modulech A až D a vchází se do nich ze 4. patra. Číslo gatu najdeš na obrazovkách za kontrolou.",
+  "chuze": 12
+ },
+ "N": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "pasy",
+   "cesta"
+  ],
+  "prijezd": "Letiště má jednu budovu pro všechny lety. Kolik času si nechat, Aena pro Palmu neuvádí, řiď se pokyny své společnosti.",
+  "odbaveni": "Přepážky jsou ve 2. patře v několika očíslovaných řadách. Vedle nich stojí automaty na palubní lístky.",
+  "bezpecnost": "Před kontrolou ukážeš palubní lístek. Aktuální limit tekutin web letiště neuvádí.",
+  "pasy": "",
+  "cesta": "Nastupuje se ve čtyřech modulech A až D a vchází se do nich ze 4. patra. Číslo gatu najdeš na obrazovkách za kontrolou.",
+  "chuze": 12
+ },
+ "prilet": {
+  "ven": "Po vystoupení jdi podle cedulí do haly se zavazadly, která patří k tvému letu.",
+  "pasy": "Z letu ze země mimo Schengen projdeš po vystoupení pasovou kontrolou.",
+  "zavazadla": "Pásů je 19, číslo svého najdeš na obrazovkách v hale. Ztracený nebo poškozený kufr řeš u přepážky své společnosti.",
+  "cedule": "",
+  "kontrola": "",
+  "prestup": "",
+  "mesto": "Autobusy do Palmy staví před příletovou halou v přízemí a také u odletů ve 2. patře. Taxi stojí u příletů v přízemí."
+ },
+ "tipy": [
+  "Do letovisek jezdí od příletů přímé autobusy: A11 do Camp de Mar, A32 do Can Picafortu, A42 do Cala Bona a A51 do Camposu.",
+  "Na pláž S'Arenal jede z letiště městský autobus A2, k nemocnici Son Espases linka 34.",
+  "Kontrolou projdeš rychleji pruhem Fast Lane, který si můžeš koupit."
+ ],
+ "zdroje": [
+  [
+   "Aena, letiště Palma: autobusy",
+   "https://www.aena.es/en/palma-de-mallorca/getting-there/bus.html"
+  ],
+  [
+   "Aena, letiště Palma: taxi",
+   "https://www.aena.es/en/palma-de-mallorca/getting-there/taxi.html"
+  ],
+  [
+   "Aena, letiště Palma: odlety",
+   "https://www.aena.es/en/palma-de-mallorca/airport-services/categories/departures-area.html"
+  ],
+  [
+   "Aena, letiště Palma: přílety",
+   "https://www.aena.es/en/palma-de-mallorca/airport-services/categories/arrivals-area.html"
+  ],
+  [
+   "EMT Palma, jízdní řád linky A1 od 9. 11. 2026",
+   "https://nova.emtpalma.cat/maas/api/v1/web/downloadFile?fileId=285"
+  ],
+  [
+   "Mallorca Magazin, nové ceny autobusů v Palmě (18. 12. 2026)",
+   "https://www.mallorcamagazin.com/nachrichten/lokales/2026/12/18/161313/saftige-preiserhohung-viel-mehr-mussen-urlauber-jetzt-beim-busfahren-palma-mallorca-bezahlen.html"
+  ]
+ ]
+}

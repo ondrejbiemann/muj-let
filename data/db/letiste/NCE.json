@@ -1,0 +1,117 @@
+{
+ "overeno": "2026-12-30",
+ "predstih": 120,
+ "doprava": [
+  [
+   "Tramvaj 2 (směr Port Lympia)",
+   "do 30 min na Jean Médecin v centru",
+   "10 € zpáteční (Aero)",
+   "Staví u Terminálu 1 i 2, ve všední dny jede každých 7 až 8 minut. Lístek kup v automatu na zastávce."
+  ],
+  [
+   "Vlak ze stanice Nice Saint-Augustin",
+   "",
+   "",
+   "Na nádraží dojdeš z Terminálu 1 východem A0 za 7 minut. Ve všední dny jezdí vlaky na trase Cannes, Nice, Monaco každých 15 minut."
+  ],
+  [
+   "Autobus 12+",
+   "na Place Masséna a do starého města",
+   "",
+   "Zastávka Aéroport/Promenade je asi 150 m od Terminálu 1. Lístek se v autobuse koupit nedá."
+  ],
+  [
+   "Taxi",
+   "do centra Nice",
+   "32 € pevná cena",
+   "Stanoviště je u obou terminálů u vchodu A3. Cena platí pro rok 2026 bez příplatků."
+  ]
+ ],
+ "doprava_poznamka": "Mezi Terminálem 2, Terminálem 1 a zastávkou Grand Arénas jezdí tramvaj zdarma. Taxi do Cannes stojí 85 €, do Monaka 95 €.",
+ "tam": [
+  [
+   "Tramvaj 2 (směr letiště)",
+   "do 30 min ze zastávky Jean Médecin",
+   "10 € zpáteční (Aero)",
+   "Ve všední dny jede každých 7 až 8 minut. Vystup u svého terminálu, tramvaj staví u Terminálu 1 i 2."
+  ],
+  [
+   "Vlak do stanice Nice Saint-Augustin",
+   "",
+   "",
+   "Od nádraží dojdeš k Terminálu 1 pěšky za 7 minut, k Terminálu 2 tě zdarma sveze tramvaj z Grand Arénas."
+  ],
+  [
+   "Taxi",
+   "z centra Nice",
+   "",
+   "Z letiště do centra je pevná cena 32 €. Cenu opačným směrem letiště neuvádí."
+  ]
+ ],
+ "tam_poznamka": "Z hlavního nádraží Nice Ville je to na tramvaj 2 asi 800 m na zastávku Jean Médecin.",
+ "S": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "cesta"
+  ],
+  "prijezd": "Terminál záleží na společnosti, z Terminálu 1 létá třeba Lufthansa a Ryanair, z Terminálu 2 Air France a easyJet. Letiště radí přijet 2 hodiny předem.",
+  "odbaveni": "Jdi k přepážkám své společnosti ve svém terminálu. V obou terminálech jsou i samoobslužné automaty, odbavit se na nich můžeš od 5 hodin před odletem.",
+  "bezpecnost": "Před kontrolou ukážeš palubní lístek. Tekutiny do 100 ml dej do jednoho průhledného sáčku do 1 litru a ukaž zvlášť, notebook a větší elektroniku vyndej do přepravky.",
+  "pasy": "",
+  "cesta": "Kontrolou projdi nejpozději hodinu před zavřením gatu. U gatu buď 30 minut před odletem.",
+  "chuze": 12
+ },
+ "N": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "pasy",
+   "cesta"
+  ],
+  "prijezd": "Terminál záleží na společnosti, třeba British Airways létá z Terminálu 1 a Emirates z Terminálu 2. Letiště radí přijet 2 hodiny předem, na dálkový let aspoň 3 hodiny.",
+  "odbaveni": "Jdi k přepážkám své společnosti ve svém terminálu. V obou terminálech jsou i samoobslužné automaty, odbavit se na nich můžeš od 5 hodin před odletem.",
+  "bezpecnost": "Před kontrolou ukážeš palubní lístek. Tekutiny do 100 ml dej do jednoho průhledného sáčku do 1 litru a ukaž zvlášť, notebook a větší elektroniku vyndej do přepravky.",
+  "pasy": "",
+  "cesta": "Kontrolou projdi nejpozději hodinu před zavřením gatu, u letů do ciziny počítej s kontrolou dokladů navíc. U gatu buď 30 minut před odletem.",
+  "chuze": 12
+ },
+ "prilet": {
+  "ven": "",
+  "pasy": "",
+  "zavazadla": "",
+  "cedule": "",
+  "kontrola": "",
+  "prestup": "Mezi Terminálem 1 a 2 jezdí zdarma tramvaje 2 a B.",
+  "mesto": "Tramvaj 2 staví u obou terminálů. Taxi stojí u vchodu A3. Autobusy do Monaka (80), Cannes (81) a Antibes (82) jedou od Terminálu 2 z východů A1 a A3, od Terminálu 1 z východu A0."
+ },
+ "tipy": [
+  "Autobus 80 jede z letiště přímo do Monaka a Mentonu, 81 do Cannes a 82 do Antibes. Lístek u řidiče je o 0,40 € dražší."
+ ],
+ "zdroje": [
+  [
+   "Letiště Nice, tramvaje a autobusy",
+   "https://www.nice.aeroport.fr/en/directions/public-transport"
+  ],
+  [
+   "Letiště Nice, vlak",
+   "https://www.nice.aeroport.fr/en/directions/train"
+  ],
+  [
+   "Letiště Nice, taxi",
+   "https://www.nice.aeroport.fr/en/directions/taxis"
+  ],
+  [
+   "Letiště Nice, společnosti podle terminálů",
+   "https://www.nice.aeroport.fr/en/flights/airlines"
+  ],
+  [
+   "Letiště Nice, bezpečnostní kontrola",
+   "https://www.nice.aeroport.fr/en/guide/security-control"
+  ],
+  [
+   "Letiště Nice, odbavení",
+   "https://www.nice.aeroport.fr/en/guide/check-in"
+  ]
+ ]
+}

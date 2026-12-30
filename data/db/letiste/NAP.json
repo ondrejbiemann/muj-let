@@ -1,0 +1,113 @@
+{
+ "overeno": "2026-12-30",
+ "predstih": 120,
+ "doprava": [
+  [
+   "Autobus Alibus",
+   "asi 15 min na hlavní nádraží, asi 35 min do přístavu",
+   "5 EUR",
+   "Staví na Piazza Garibaldi u hlavního nádraží a v přístavu. Lístek koupíš v automatu v přízemí u příletů nebo na webu letiště."
+  ],
+  [
+   "Taxi za pevnou cenu",
+   "",
+   "21 EUR k nádraží, 24 EUR do přístavu",
+   "Stojí před příletovou halou. O pevnou cenu si řekni na začátku jízdy, platí za vůz včetně kufrů. Do starého města stojí také 21 EUR."
+  ],
+  [
+   "Sdílené taxi",
+   "na hlavní nádraží nebo do přístavu Molo Beverello",
+   "6 EUR za osobu",
+   "Stojí na parkovišti Pick-up asi 100 metrů od příletů. Vyjíždí 15 minut poté, co se sejdou první tři cestující."
+  ]
+ ],
+ "doprava_poznamka": "Letiště je v noci od 22:30 do 3:30 zavřené. V listopadu 2026 jezdil Alibus kvůli opravě dráhy jen omezeně, časy si ověř u dopravce ANM.",
+ "tam": [
+  [
+   "Autobus Alibus",
+   "asi 15 min od hlavního nádraží, asi 35 min z přístavu",
+   "5 EUR",
+   "Zastávka je na prostranství před nádražím Napoli Centrale. Z přístavu jede od Molo Beverello a Porta di Massa."
+  ],
+  [
+   "Taxi za pevnou cenu",
+   "",
+   "21 EUR od nádraží, 24 EUR z přístavu",
+   "O pevnou cenu si řekni hned na začátku jízdy. Platí za celý vůz a jsou v ní kufry i příplatek za letiště."
+  ],
+  [
+   "Sdílené taxi",
+   "od hlavního nádraží nebo z přístavu Molo Beverello",
+   "6 EUR za osobu",
+   "Cena platí za každého cestujícího včetně zavazadel."
+  ]
+ ],
+ "tam_poznamka": "Letiště je v noci od 22:30 do 3:30 zavřené.",
+ "S": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "cesta"
+  ],
+  "prijezd": "Letiště je v noci od 22:30 do 3:30 zavřené. Přepážky otevírají asi 2 hodiny před odletem, na dálkové lety 3 hodiny.",
+  "odbaveni": "Přepážky jsou v přízemí. Vchod 1 je pro British Airways, Turkish a Wizz Air, vchod 2 pro easyJet, ITA, Lufthansu a Voloteu, vchod 3 u příletů pro Ryanair, Air France a KLM.",
+  "bezpecnost": "Kontrola je v prvním patře vedle úschovny zavazadel, dovnitř tě pustí palubní lístek. Od 1. 12. 2026 jsou tu nové skenery, tekutiny smíš mít do 2 litrů v nádobě a elektroniku necháš v tašce.",
+  "pasy": "",
+  "cesta": "Gate najdeš na tabulích za kontrolou. Na lety v Itálii a do Schengenu se u gatu doklad neukazuje, přesto ho měj u sebe.",
+  "chuze": 12
+ },
+ "N": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "pasy",
+   "cesta"
+  ],
+  "prijezd": "Letiště je v noci od 22:30 do 3:30 zavřené. Přepážky otevírají asi 2 hodiny před odletem, na dálkové lety 3 hodiny.",
+  "odbaveni": "Přepážky jsou v přízemí. Vchod 1 je pro British Airways, Turkish a Wizz Air, vchod 2 pro easyJet, ITA, Lufthansu a Voloteu, vchod 3 u příletů pro Ryanair, Air France a KLM.",
+  "bezpecnost": "Kontrola je v prvním patře vedle úschovny zavazadel, dovnitř tě pustí palubní lístek. Od 1. 12. 2026 jsou tu nové skenery, tekutiny smíš mít do 2 litrů v nádobě a elektroniku necháš v tašce.",
+  "pasy": "Pasy kontroluje pohraniční policie. S elektronickým pasem můžeš od 14 let projít automatickou bránou, bez něj počítej s delší frontou.",
+  "cesta": "Gate najdeš na tabulích za kontrolou.",
+  "chuze": 12
+ },
+ "prilet": {
+  "ven": "",
+  "pasy": "Cestující ze zemí mimo EU se při vstupu registrují v novém systému, takže se může čekat déle.",
+  "zavazadla": "Když kufr nepřijede nebo je poškozený, nahlas to u přepážky Lost & Found ještě v hale s pásy, než vyjdeš ven.",
+  "cedule": "",
+  "kontrola": "Při přestupu musíš vyjít z příletové haly a projít znovu bezpečnostní kontrolou v prvním patře.",
+  "prestup": "Přestupní chodba tu není. Vyjdeš ven jako ostatní a ke gatu jdeš znovu přes odletovou část.",
+  "mesto": "Taxi stojí před příletovou halou, sdílené taxi na parkovišti Pick-up asi 100 metrů od ní. Lístky na Alibus jsou v automatech v přízemí u příletů."
+ },
+ "tipy": [
+  "Wi-Fi je zdarma až 4 hodiny, síť se jmenuje NAPLES_AIRPORT_FREE.",
+  "Ze Sorrenta jezdí na letiště přímý autobus. Letiště radí vyrazit z pobřeží aspoň 5 hodin před odletem.",
+  "Tekutiny do 2 litrů platí jen tady. Letiště radí ověřit si pravidla na letišti, kde přestupuješ nebo odkud poletíš zpátky."
+ ],
+ "zdroje": [
+  [
+   "Letiště Neapol, odlet: odbavení, kontrola, pasy",
+   "https://www.aeroportodinapoli.it/en/departure"
+  ],
+  [
+   "Letiště Neapol, autobusy a Alibus",
+   "https://www.aeroportodinapoli.it/en/by-bus"
+  ],
+  [
+   "Letiště Neapol, taxi a sdílené taxi",
+   "https://www.aeroportodinapoli.it/en/by-taxi"
+  ],
+  [
+   "Letiště Neapol, časté otázky",
+   "https://www.aeroportodinapoli.it/en/faq"
+  ],
+  [
+   "Trenitalia, Alibus z nádraží Napoli Centrale",
+   "https://www.trenitalia.com/it/regionale/collegamenti-regionale/napoli-air-port-link.html"
+  ],
+  [
+   "Napolike, omezený provoz Alibusu (listopad 2026)",
+   "https://www.napolike.it/alibus-orari-sperimentali-aeroporto-capodichino"
+  ]
+ ]
+}

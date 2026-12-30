@@ -1,0 +1,123 @@
+{
+ "overeno": "2026-12-30",
+ "predstih": 120,
+ "doprava": [
+  [
+   "S-Bahn S11",
+   "na hlavní nádraží (Hbf)",
+   "",
+   "Stanice Düsseldorf Flughafen Terminal je v podzemí přímo pod terminálem."
+  ],
+  [
+   "Městská dráha U80",
+   "na hlavní nádraží (Hbf) bez přestupu",
+   "",
+   "Stanice Airport Terminal je u terminálu C. Ve všední den jede každých 20 minut, večer a v neděli každých 30 minut."
+  ],
+  [
+   "Regionální a dálkové vlaky",
+   "",
+   "",
+   "Staví na nádraží na východním kraji letiště. Od terminálu tam jede SkyTrain asi 7 minut, každých 5 až 7 minut."
+  ],
+  [
+   "Taxi",
+   "asi 15 min do centra, 20 min na nádraží",
+   "32 € do centra, 34 € na nádraží",
+   "Stojí ve dne v noci u příletového i odletového patra. Ceny jsou orientační."
+  ]
+ ],
+ "doprava_poznamka": "SkyTrain mezi terminálem a nádražím nejezdí od 0:45 do 3:45.",
+ "tam": [
+  [
+   "S-Bahn S11",
+   "z hlavního nádraží (Hbf)",
+   "",
+   "Vystup na stanici Düsseldorf Flughafen Terminal, je v podzemí přímo pod terminálem."
+  ],
+  [
+   "Městská dráha U80",
+   "z hlavního nádraží (Hbf) bez přestupu",
+   "",
+   "Vystup na konečné Airport Terminal u terminálu C. Ve všední den jede každých 20 minut, večer a v neděli každých 30 minut."
+  ],
+  [
+   "Regionální a dálkové vlaky",
+   "",
+   "",
+   "Vystup na nádraží Düsseldorf Flughafen a přesedni na SkyTrain. K terminálu jede asi 7 minut, každých 5 až 7 minut."
+  ],
+  [
+   "Taxi",
+   "",
+   "",
+   "Ceny 32 a 34 € uvádí letiště pro cestu z letiště."
+  ]
+ ],
+ "tam_poznamka": "SkyTrain mezi nádražím a terminálem nejezdí od 0:45 do 3:45.",
+ "S": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "cesta"
+  ],
+  "prijezd": "Terminál je jeden, odbavení je v odletovém patře a odtud se jde do mol A, B a C. Kontroly otevírají ve 4:00.",
+  "odbaveni": "Přepážky, automaty i samoobslužné odevzdání kufru jsou ve veřejné části odletového patra.",
+  "bezpecnost": "Kontrola je u vstupu do mol a z každé se dostaneš ke všem gatům. Kde je nový skener, necháš tekutiny i elektroniku v tašce, jinde platí 100 ml v litrovém sáčku.",
+  "cesta": "Mola A, B a C jsou za kontrolou propojená chodbami.",
+  "chuze": 12
+ },
+ "N": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "pasy",
+   "cesta"
+  ],
+  "prijezd": "Terminál je jeden, odbavení je v odletovém patře a odtud se jde do mol A, B a C. Kontroly otevírají ve 4:00.",
+  "odbaveni": "Přepážky, automaty i samoobslužné odevzdání kufru jsou ve veřejné části odletového patra.",
+  "bezpecnost": "Kontrola je u vstupu do mol a z každé se dostaneš ke všem gatům. Kde je nový skener, necháš tekutiny i elektroniku v tašce, jinde platí 100 ml v litrovém sáčku.",
+  "pasy": "Pasová kontrola je až za bezpečnostní kontrolou v molech. Automatickou bránou EasyPASS projdeš od 12 let s biometrickým pasem EU.",
+  "cesta": "Mola A, B a C jsou za kontrolou propojená chodbami.",
+  "chuze": 12
+ },
+ "prilet": {
+  "ven": "",
+  "pasy": "S biometrickým pasem EU můžeš od 12 let použít automatickou bránu EasyPASS. Jinak jdi podle cedulí k přepážkám.",
+  "zavazadla": "Výdej zavazadel i celnice jsou v příletovém patře.",
+  "cedule": "Gate dalšího letu najdeš po příletu na obrazovkách.",
+  "kontrola": "Při přestupu nejspíš projdeš znovu bezpečnostní kontrolou.",
+  "prestup": "Mola jsou propojená přestupními chodbami a podle trasy tě může čekat i pasová kontrola. Nejkratší čas na přestup letiště neuvádí, poradí ti u přestupních přepážek.",
+  "mesto": "S11 jede z podzemí terminálu, U80 od terminálu C a autobusy stojí před příletovou halou. Taxi čeká u příletového patra."
+ },
+ "tipy": [
+  "Čas na bezpečnostní kontrolu si můžeš zdarma zamluvit předem přes službu DUSgateway.",
+  "Přednostní pruh při bezpečnostní kontrole je u vstupu Gates B."
+ ],
+ "zdroje": [
+  [
+   "Letiště Düsseldorf, autobus a vlak",
+   "https://www.dus.com/en/anreisen/bus-und-bahn"
+  ],
+  [
+   "Letiště Düsseldorf, taxi",
+   "https://www.dus.com/en/to-and-from/taxi"
+  ],
+  [
+   "Letiště Düsseldorf, bezpečnostní kontrola",
+   "https://www.dus.com/en/inform/security-control"
+  ],
+  [
+   "Letiště Düsseldorf, plán terminálu",
+   "https://www.dus.com/de-de/informieren/lageplan"
+  ],
+  [
+   "Letiště Düsseldorf, pasová kontrola",
+   "https://www.dus.com/en/inform/airport-a-z/border-control"
+  ],
+  [
+   "Letiště Düsseldorf, přestup",
+   "https://www.dus.com/en/flights/transferring"
+  ]
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "overeno": "2026-12-30",
+ "predstih": 120,
+ "doprava": [
+  [
+   "Vlak Arlanda Express",
+   "asi 18 min na Stockholm C",
+   "349 SEK",
+   "Jede bez zastávky. Stanice Arlanda South je u terminálů 2 a 4, Arlanda North u Terminálu 5."
+  ],
+  [
+   "Autobus Vy flygbussarna",
+   "asi 40 min na Cityterminalen",
+   "od 129 SEK",
+   "Jezdí až každých 15 minut od Terminálu 5 i 2. Nejlevnější je lístek z webu nebo z aplikace."
+  ],
+  [
+   "Příměstský vlak SL",
+   "asi 38 min na Stockholm C",
+   "",
+   "Jede ze stanice Arlanda Central v SkyCity mezi terminály 4 a 5. K jízdence se platí 157 SEK za průchod stanicí."
+  ],
+  [
+   "Taxi",
+   "",
+   "",
+   "Ber jen schválené taxi před příletovou halou T2 nebo T5 a na cenu se zeptej předem. V označené zóně stojí nejvýš 825 SEK."
+  ]
+ ],
+ "doprava_poznamka": "V noci si taxi raději objednej předem, bývá jich málo.",
+ "tam": [
+  [
+   "Vlak Arlanda Express",
+   "asi 18 min ze Stockholm C",
+   "349 SEK",
+   "Jede bez zastávky. Na Terminál 2 vystup ve stanici Arlanda South, na Terminál 5 v Arlanda North."
+  ],
+  [
+   "Autobus Vy flygbussarna",
+   "asi 40 min ze Stockholm C",
+   "od 129 SEK",
+   "Jezdí až každých 15 minut od brzkého rána do pozdního večera. Staví u Terminálu 5 i 2."
+  ],
+  [
+   "Příměstský vlak SL",
+   "asi 38 min ze Stockholm C",
+   "",
+   "Vystoupíš ve stanici Arlanda Central v SkyCity. Při výstupu se platí 157 SEK za průchod stanicí."
+  ]
+ ],
+ "tam_poznamka": "",
+ "S": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "cesta"
+  ],
+  "prijezd": "Na let po Evropě přijeď 2 až 2,5 hodiny předem, mimo Evropu 3 až 3,5 hodiny. Terminál svého letu najdeš v odletech na webu letiště.",
+  "odbaveni": "",
+  "bezpecnost": "Kontroly jsou v Terminálu 2 a 5. V T5 zůstávají tekutiny i elektronika v tašce, v T2 je vyndáváš a tekutiny dáš do litrového sáčku, nádoby smí mít všude nejvýš 100 ml.",
+  "cesta": "",
+  "chuze": 12
+ },
+ "N": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "pasy",
+   "cesta"
+  ],
+  "prijezd": "Na let po Evropě přijeď 2 až 2,5 hodiny předem, mimo Evropu 3 až 3,5 hodiny. Terminál svého letu najdeš v odletech na webu letiště.",
+  "odbaveni": "",
+  "bezpecnost": "Kontroly jsou v Terminálu 2 a 5. V T5 zůstávají tekutiny i elektronika v tašce, v T2 je vyndáváš a tekutiny dáš do litrového sáčku, nádoby smí mít všude nejvýš 100 ml.",
+  "pasy": "",
+  "cesta": "",
+  "chuze": 12
+ },
+ "prilet": {
+  "ven": "",
+  "pasy": "",
+  "zavazadla": "",
+  "cedule": "",
+  "kontrola": "",
+  "prestup": "Mezi terminály 2 a 5 se před kontrolou svezeš zdarma vlakem Arlanda Express, cesta trvá asi minutu.",
+  "mesto": "Arlanda Express jede ze stanic u terminálů 2 a 5, ostatní vlaky ze SkyCity. Taxi stojí před příletovou halou terminálů 2 a 5."
+ },
+ "tipy": [
+  "Lístek na Arlanda Express koupený aspoň 5 dní předem stojí 199 SEK. Nejde ale vrátit ani změnit.",
+  "Dva dospělí zaplatí za Arlanda Express dohromady 498 SEK.",
+  "Kontrola v Terminálu 2 má otevřeno od 4:30 do 21:00, v Terminálu 5 od 3:45 do 22:00."
+ ],
+ "zdroje": [
+  [
+   "Letiště Arlanda, bezpečnostní kontrola",
+   "https://www.swedavia.com/arlanda/security-control/"
+  ],
+  [
+   "Letiště Arlanda, vlaky",
+   "https://www.swedavia.com/arlanda/trains/"
+  ],
+  [
+   "Letiště Arlanda, kdy přijet",
+   "https://www.swedavia.com/arlanda/when-should-i-be-at-the-airport/"
+  ],
+  [
+   "Letiště Arlanda, taxi",
+   "https://www.swedavia.com/arlanda/taxi/"
+  ],
+  [
+   "Arlanda Express, ceny",
+   "https://www.arlandaexpress.com/tickets/tickets-prices"
+  ],
+  [
+   "Vy flygbussarna, autobus na Arlandu",
+   "https://www.flygbussarna.se/en/arlanda"
+  ]
+ ]
+}

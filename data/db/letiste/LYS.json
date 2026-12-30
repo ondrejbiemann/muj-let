@@ -1,0 +1,100 @@
+{
+ "overeno": "2026-12-30",
+ "predstih": 150,
+ "doprava": [
+  [
+   "Rhônexpress",
+   "asi 30 min na nádraží Lyon Part-Dieu",
+   "16,30 €",
+   "Jede od nádraží TGV, 2 minuty od terminálu. Od 6:00 do 21:00 každých 15 minut, od 5:00 a do půlnoci každých 30."
+  ],
+  [
+   "Taxi",
+   "do centra Lyonu",
+   "asi 70 € ve dne, 95 € v noci",
+   "Stojí před Terminálem 1 a u nádraží TGV. Noční cena platí od 19:00 do 7:00, v neděli a o svátcích."
+  ]
+ ],
+ "doprava_poznamka": "Zpáteční lístek na Rhônexpress stojí 28,50 €, od 12 do 25 let je jedna cesta za 10,70 €. Na Part-Dieu navazuje metro B.",
+ "tam": [
+  [
+   "Rhônexpress",
+   "asi 30 min z nádraží Lyon Part-Dieu",
+   "16,30 €",
+   "Od 6:00 do 21:00 každých 15 minut, od 4:25 a do půlnoci každých 30. Vystup na konečné u nádraží TGV, k terminálu jsou to 2 minuty."
+  ],
+  [
+   "Taxi",
+   "z centra Lyonu",
+   "",
+   "Z letiště do centra stojí taxi asi 70 € ve dne a 95 € v noci. Cenu opačným směrem letiště neuvádí."
+  ]
+ ],
+ "tam_poznamka": "Rhônexpress staví cestou ve Vaulx-en-Velin La Soie a Meyzieu Z.I.",
+ "S": {
+  "term": "1",
+  "poradi": [
+   "bezpecnost",
+   "cesta"
+  ],
+  "prijezd": "Terminál 2 je teď zavřený, všechno se odbavuje v Terminálu 1. Na lety po Francii a Evropě radí letiště přijet 2,5 hodiny předem.",
+  "odbaveni": "Číslo přepážky najdeš na obrazovkách v hale nebo v aplikaci letiště. S palubním lístkem a bez kufru jdi rovnou ke kontrole.",
+  "bezpecnost": "Kontrola je v Terminálu 1 a část elektroniky se dává do přepravky. Čas na ni si můžeš zdarma zamluvit ve službě ZenLine, od 7 dnů do 4 hodin před odletem.",
+  "pasy": "",
+  "cesta": "Po kontrole si na obrazovkách najdi svůj gate.",
+  "chuze": 12
+ },
+ "N": {
+  "term": "1",
+  "poradi": [
+   "bezpecnost",
+   "pasy",
+   "cesta"
+  ],
+  "prijezd": "Terminál 2 je teď zavřený, všechno se odbavuje v Terminálu 1. Na lety mimo Evropu radí letiště přijet 3 hodiny předem, jinak 2,5 hodiny.",
+  "odbaveni": "Číslo přepážky najdeš na obrazovkách v hale nebo v aplikaci letiště. S palubním lístkem a bez kufru jdi rovnou ke kontrole.",
+  "bezpecnost": "Kontrola je v Terminálu 1. Zdarma si na ni můžeš zamluvit čas ve službě ZenLine, od 7 dnů do 4 hodin před odletem, na pasovou kontrolu ale rezervace neplatí.",
+  "pasy": "Po bezpečnostní kontrole ukážeš doklady pohraniční policii. S biometrickým pasem to jde rychleji automatickou bránou PARAFE.",
+  "cesta": "Po pasové kontrole si na obrazovkách najdi svůj gate.",
+  "chuze": 12
+ },
+ "prilet": {
+  "ven": "Po přistání projdeš halou s výdejem zavazadel a teprve z ní vyjdeš do veřejné části letiště.",
+  "pasy": "",
+  "zavazadla": "Kufry se vydávají v hale, kterou procházíš cestou ven. Když kufr chybí, obrať se na zákaznický servis letiště přímo na místě.",
+  "cedule": "",
+  "kontrola": "",
+  "prestup": "",
+  "mesto": "Rhônexpress jede od nádraží TGV, 2 minuty od terminálu. Taxi stojí před Terminálem 1 a u nádraží TGV."
+ },
+ "tipy": [
+  "Čas na bezpečnostní kontrolu přes ZenLine platí 15 minut před a 15 minut po zvolené době. Na jednu rezervaci může jít až 10 lidí.",
+  "Z parkoviště P5 jezdí k terminálu zdarma autobus každých 10 až 20 minut, cesta trvá asi 10 minut."
+ ],
+ "zdroje": [
+  [
+   "Letiště Lyon, cesta mezi letištěm a centrem",
+   "https://www.lyonaeroports.com/en/node/1270"
+  ],
+  [
+   "Letiště Lyon, lístky na Rhônexpress",
+   "https://store.lyonaeroports.com/en/access-transports/rhonexpress"
+  ],
+  [
+   "Letiště Lyon, taxi",
+   "https://www.lyonaeroports.com/en/services/taxi"
+  ],
+  [
+   "Letiště Lyon, průvodce příjezdem na letiště",
+   "https://www.lyonaeroports.com/en/practical-informations/welcome-aiport"
+  ],
+  [
+   "Letiště Lyon, ZenLine",
+   "https://www.lyonaeroports.com/en/services/zenline"
+  ],
+  [
+   "Letiště Lyon, časté dotazy: Terminál 2 je zavřený",
+   "https://www.lyonaeroports.com/informations-pratiques/faq/article/salons-lounges-je-ne-connais-pas-mon-lieu-dembarquement-terminal"
+  ]
+ ]
+}

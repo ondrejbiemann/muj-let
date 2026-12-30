@@ -1,0 +1,150 @@
+{
+ "overeno": "2026-12-30",
+ "predstih": 120,
+ "doprava": [
+  [
+   "Metro, linka 8",
+   "asi 20 min z T4 na Nuevos Ministerios",
+   "1,50 až 2 € a příplatek 3 €",
+   "Stanice jsou v T2 (pro T1, T2 a T3) a v T4 v patře -1. Jezdí od 6:05, poslední vlak odjíždí v 1:33."
+  ],
+  [
+   "Autobus 203 Exprés Aeropuerto",
+   "asi 40 min na nádraží Atocha",
+   "5 €",
+   "Jede nonstop z T4, T2 a T1 každých 15 až 20 minut, v noci po 35 minutách. V noci končí na Plaza de Cibeles."
+  ],
+  [
+   "Vlak Cercanías C1",
+   "na Chamartín, Atocha a Príncipe Pío",
+   "1,70 až 2,60 € podle zón",
+   "Jede jen z T4, z patra -1, asi každých 20 minut. S lístkem na rychlovlak AVE je zdarma."
+  ],
+  [
+   "Taxi",
+   "",
+   "33 € pevná cena",
+   "Platí do centra uvnitř okruhu M-30 ve dne i v noci. Stanoviště jsou u příletů T1, T2 a T4."
+  ],
+  [
+   "Autobus 200",
+   "na Avenida de América",
+   "1,50 €",
+   "Jezdí od 5:50 do 23:30 a staví u všech terminálů."
+  ]
+ ],
+ "doprava_poznamka": "Na metro a na autobus 200 potřebuješ kartu Multi za 2,50 €. V noci jede z T4 autobus N32 na Avenida de América.",
+ "tam": [
+  [
+   "Metro, linka 8",
+   "do 12 min k T1 až T3, asi 20 min k T4",
+   "1,50 až 2 € a příplatek 3 €",
+   "Jede z Nuevos Ministerios. Pro T1, T2 a T3 vystup na první letištní stanici, pro T4 na konečné."
+  ],
+  [
+   "Autobus 203 Exprés Aeropuerto",
+   "asi 30 min k T1, 40 min k T4",
+   "5 €",
+   "Od 6:00 do 23:30 jede z nádraží Atocha, v noci z Plaza de Cibeles. Staví u T1, T2 a T4."
+  ],
+  [
+   "Vlak Cercanías C1",
+   "z Príncipe Pío, Atochy a Chamartínu",
+   "1,70 až 2,60 € podle zón",
+   "Jede asi každých 20 minut a končí v T4. K ostatním terminálům odtud jede autobus zdarma."
+  ],
+  [
+   "Taxi",
+   "",
+   "33 € pevná cena",
+   "Platí z centra uvnitř okruhu M-30 ve dne i v noci."
+  ]
+ ],
+ "tam_poznamka": "Od 8:00 může cesta autobusem 203 trvat 45 až 50 minut.",
+ "S": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "cesta"
+  ],
+  "prijezd": "Letiště má terminály T1, T2, T3 a T4, ten svůj najdeš podle aerolinky. Mezi nimi jezdí zdarma autobus každých 5 minut, v noci po 20 minutách.",
+  "odbaveni": "Přepážky jsou v T1 v prvním patře, v T2 a v T4 ve druhém patře.",
+  "bezpecnost": "Kontrola je v každém terminálu, v T4 o patro níž než odbavení. Podle obecných pravidel Aeny smíš mít tekutiny do 100 ml v litrovém sáčku a elektronika jde ven z tašky.",
+  "cesta": "Gate sleduj na tabulích, letiště ho nehlásí. Ke gatům M v budově T4S jede z patra -2 vláček asi 5 minut.",
+  "chuze": 12
+ },
+ "N": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "pasy",
+   "cesta"
+  ],
+  "prijezd": "Letiště má terminály T1, T2, T3 a T4, ten svůj najdeš podle aerolinky. Mezi nimi jezdí zdarma autobus každých 5 minut, v noci po 20 minutách.",
+  "odbaveni": "Přepážky jsou v T1 v prvním patře, v T2 a v T4 ve druhém patře.",
+  "bezpecnost": "Kontrola je v každém terminálu, v T4 o patro níž než odbavení. Podle obecných pravidel Aeny smíš mít tekutiny do 100 ml v litrovém sáčku a elektronika jde ven z tašky.",
+  "pasy": "Pasová kontrola je jen u letů mimo Schengen. V T1 je u gatů C34 až C38, v budově T4S v patře -1 cestou ke gatům S.",
+  "cesta": "Gate sleduj na tabulích, letiště ho nehlásí. Ke gatům S v budově T4S jede z patra -2 terminálu T4 vláček asi 5 minut, pasová kontrola je až po něm.",
+  "chuze": 12
+ },
+ "prilet": {
+  "ven": "",
+  "pasy": "Z letu mimo Schengen projdeš pasovou kontrolou. Automatické brány jsou pro občany EU od 18 let s biometrickým pasem nebo elektronickým průkazem.",
+  "zavazadla": "V T1 je hala 1 pro lety mimo Schengen a hala 2 pro Schengen, v T2 hala 6 a v T4 hala 10. Všechny jsou v přízemí.",
+  "cedule": "Jdi podle modrých cedulí pro přestup.",
+  "kontrola": "Po příletu z letu mimo Schengen jdeš před dalším letem znovu přes bezpečnostní kontrolu.",
+  "prestup": "Mezi T4 a T4S jede vláček, mezi T1, T2, T3 a T4 autobus zdarma. Nejkratší čas na přestup letiště neuvádí.",
+  "mesto": "Metro je v T2 v prvním patře a v T4 v patře -1, vlak jen v T4. Autobus 203 a taxi stojí před příletovými halami v přízemí."
+ },
+ "tipy": [
+  "Čekání na kontrole ukazují obrazovky v T1, T2 a T4, obnovují se každé 3 minuty.",
+  "V autobusu 203 zaplatíš kartou i hotově, řidič vrací nejvýš z 20 €.",
+  "Vláček mezi T4 a T4S jede ve špičce každé 4 minuty, jindy až po 12 minutách."
+ ],
+ "zdroje": [
+  [
+   "Letiště Madrid, metro",
+   "https://www.aena.es/en/adolfo-suarez-madrid-barajas/getting-there/underground.html"
+  ],
+  [
+   "Letiště Madrid, autobusy",
+   "https://www.aena.es/en/adolfo-suarez-madrid-barajas/getting-there/bus.html"
+  ],
+  [
+   "Letiště Madrid, vlak",
+   "https://www.aena.es/en/adolfo-suarez-madrid-barajas/getting-there/trains.html"
+  ],
+  [
+   "Letiště Madrid, taxi",
+   "https://www.aena.es/en/adolfo-suarez-madrid-barajas/getting-there/taxi.html"
+  ],
+  [
+   "Letiště Madrid, doprava mezi terminály",
+   "https://www.aena.es/en/adolfo-suarez-madrid-barajas/airport-services/transport-between-terminals.html"
+  ],
+  [
+   "Letiště Madrid, přestup",
+   "https://www.aena.es/en/adolfo-suarez-madrid-barajas/airport-services/connecting-flights.html"
+  ],
+  [
+   "Letiště Madrid, odlety",
+   "https://www.aena.es/en/adolfo-suarez-madrid-barajas/airport-services/categories-and-terminals/departures-area.html"
+  ],
+  [
+   "Letiště Madrid, přílety",
+   "https://www.aena.es/en/adolfo-suarez-madrid-barajas/airport-services/categories-and-terminals/arrivals-area.html"
+  ],
+  [
+   "Aena, příruční zavazadlo",
+   "https://www.aena.es/es/pasajeros/equipajes-controles/equipaje-mano.html"
+  ],
+  [
+   "Turistický web Madridu, letištní autobus",
+   "https://www.madridcitytourism.com/en/editorial/airport-express-shuttle"
+  ],
+  [
+   "Turistický web Madridu, cesta z letiště",
+   "https://www.madridcitytourism.com/en/editorial/getting-madrid-plane"
+  ]
+ ]
+}

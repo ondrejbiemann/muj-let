@@ -1,0 +1,111 @@
+{
+ "overeno": "2026-12-30",
+ "predstih": 120,
+ "doprava": [
+  [
+   "Elizabeth line",
+   "do 40 min do centra, třeba na Paddington",
+   "od 13,90 £",
+   "Staví u terminálů 2 a 3, 4 i 5. Z terminálů 2 a 3 jede 6 vlaků za hodinu. Platíš kartou nebo Oyster u turniketu."
+  ],
+  [
+   "Metro, linka Piccadilly",
+   "asi 50 min do centra",
+   "od 5,90 £ mimo špičku",
+   "Stanice jsou u všech terminálů. Na vlak nečekáš déle než 10 minut."
+  ],
+  [
+   "Heathrow Express",
+   "asi 15 min na Paddington",
+   "26 £",
+   "Jede každých 15 minut. Děti do 15 let jedou s platícím dospělým zdarma."
+  ]
+ ],
+ "doprava_poznamka": "V pátek a v sobotu v noci jezdí metro Piccadilly šestkrát za hodinu, k terminálu 4 ale nejede.",
+ "tam": [
+  [
+   "Elizabeth line",
+   "do 40 min z centra",
+   "od 13,90 £",
+   "Jede z Paddingtonu, Bond Street, Farringdonu nebo Liverpool Street. Ve všední dny první vlak z Paddingtonu v 4:36."
+  ],
+  [
+   "Metro, linka Piccadilly",
+   "asi 50 min z centra",
+   "od 5,90 £ mimo špičku",
+   "Jede třeba z King's Cross, Leicester Square nebo Piccadilly Circus. Staví u všech terminálů."
+  ],
+  [
+   "Heathrow Express",
+   "asi 15 min z Paddingtonu",
+   "26 £",
+   "Jede každých 15 minut. První vlak v 4:34, v neděli v 4:55."
+  ]
+ ],
+ "tam_poznamka": "Zpáteční lístek na Heathrow Express stojí 42 £.",
+ "S": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "cesta"
+  ],
+  "prijezd": "Terminál najdeš podle aerolinky na webu letiště nebo na palubním lístku. Na krátký let buď na místě 2 hodiny předem, na dálkový 3 hodiny.",
+  "odbaveni": "",
+  "bezpecnost": "Ve všech terminálech smíš mít tekutiny v nádobách do 2 litrů a nic nevybaluješ, ani notebook nebo tablet. Kovovou nebo dvoustěnnou láhev před kontrolou vylij.",
+  "cesta": "Číslo gatu se na tabulích ukáže až za bezpečnostní kontrolou.",
+  "chuze": 12
+ },
+ "N": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "cesta"
+  ],
+  "prijezd": "Terminál najdeš podle aerolinky na webu letiště nebo na palubním lístku. Na krátký let buď na místě 2 hodiny předem, na dálkový 3 hodiny.",
+  "odbaveni": "",
+  "bezpecnost": "Ve všech terminálech smíš mít tekutiny v nádobách do 2 litrů a nic nevybaluješ, ani notebook nebo tablet. Kovovou nebo dvoustěnnou láhev před kontrolou vylij.",
+  "pasy": "",
+  "cesta": "Číslo gatu se na tabulích ukáže až za bezpečnostní kontrolou.",
+  "chuze": 12
+ },
+ "prilet": {
+  "ven": "",
+  "pasy": "",
+  "zavazadla": "",
+  "cedule": "Jdi podle fialových cedulí Flight Connections. Dovedou tě k odletům nebo k autobusu do jiného terminálu.",
+  "kontrola": "Při přestupu jdeš vždy znovu přes bezpečnostní kontrolu. Tekutiny do 2 litrů a velká elektronika zůstávají v tašce.",
+  "prestup": "Mezi terminály jezdí zdarma autobus každých 10 minut, nejkratší čas na přestup určuje aerolinka. Se dvěma samostatnými letenkami si vyzvedni kufr a odbav se znovu.",
+  "mesto": "Stanice vlaku a metra je mezi terminály 2 a 3, pod příletovou halou terminálu 4 a v podzemí terminálu 5."
+ },
+ "tipy": [
+  "Lístek na Heathrow Express koupený aspoň 30 dní předem stojí od 10 £, je jich ale málo.",
+  "Při přestupu z ciziny na let po Británii nebo do Irska tě u kontroly vyfotí.",
+  "Když při přestupu vyjdeš z letiště, vrať se 2 hodiny před krátkým a 3 hodiny před dálkovým letem."
+ ],
+ "zdroje": [
+  [
+   "Letiště Heathrow, vlaky a metro",
+   "https://www.heathrow.com/transport-and-directions/by-rail-or-train"
+  ],
+  [
+   "Letiště Heathrow, Heathrow Express",
+   "https://www.heathrow.com/transport-and-directions/by-rail-or-train/heathrow-express"
+  ],
+  [
+   "Letiště Heathrow, Elizabeth line",
+   "https://www.heathrow.com/transport-and-directions/by-rail-or-train/elizabeth-line"
+  ],
+  [
+   "Letiště Heathrow, metro",
+   "https://www.heathrow.com/transport-and-directions/by-rail-or-train/london-underground"
+  ],
+  [
+   "Letiště Heathrow, otázky k bezpečnostní kontrole",
+   "https://www.heathrow.com/customer-support/faq/faq-security"
+  ],
+  [
+   "Letiště Heathrow, přestup",
+   "https://www.heathrow.com/connecting-flights"
+  ]
+ ]
+}

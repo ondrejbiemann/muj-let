@@ -1,0 +1,110 @@
+{
+ "overeno": "2026-12-30",
+ "predstih": 120,
+ "doprava": [
+  [
+   "Vlak",
+   "asi 18 min na Brussels-Central",
+   "",
+   "Nádraží je v patře -1 přímo pod halami. Do centra jede šest přímých vlaků za hodinu, od rána asi do půlnoci."
+  ],
+  [
+   "Autobus Airport Line",
+   "do evropské čtvrti",
+   "",
+   "Staví Schuman, Maelbeek a Luxembourg. Autobusové nádraží je v patře 0, asi 100 metrů od příletové haly."
+  ],
+  [
+   "Taxi",
+   "",
+   "",
+   "Oficiální taxi stojí hned před příletovou halou a objednávat ho nemusíš."
+  ]
+ ],
+ "doprava_poznamka": "K vlaku projdeš turniketem s kódem z jízdenky nebo s kartou MOBIB. Letištní příplatek 6,90 € bývá už v ceně jízdenky.",
+ "tam": [
+  [
+   "Vlak",
+   "18 min z Brussels-Central, 23 min z Brussels-South",
+   "",
+   "Z nádraží Brussels-North je to asi 11 minut. Jede šest přímých vlaků za hodinu, vystoupíš pod terminálem."
+  ],
+  [
+   "Autobus Airport Line",
+   "z evropské čtvrti",
+   "",
+   "Nastoupíš na zastávkách Luxembourg, Maelbeek nebo Schuman. Lístek koupíš předem na webu."
+  ],
+  [
+   "Taxi",
+   "",
+   "",
+   ""
+  ]
+ ],
+ "tam_poznamka": "Letištní příplatek 6,90 € bývá už v ceně jízdenky na vlak.",
+ "S": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "cesta"
+  ],
+  "prijezd": "Letiště radí přijet 2 hodiny před odletem do Schengenu. S online odbavením a jen s příručním zavazadlem stačí o 30 minut později.",
+  "odbaveni": "",
+  "bezpecnost": "Tekutiny jen v nádobkách do 100 ml v jednom průhledném litrovém sáčku. Sáček, telefon, tablet i notebook dej zvlášť do přepravky.",
+  "cesta": "Lety po Schengenu odlétají od gatů A, po kontrole jdeš rovnou k nim.",
+  "chuze": 12
+ },
+ "N": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "pasy",
+   "cesta"
+  ],
+  "prijezd": "Na let mimo Schengen radí letiště přijet 3 hodiny předem. S online odbavením a jen s příručním zavazadlem stačí o 30 minut později.",
+  "odbaveni": "",
+  "bezpecnost": "Tekutiny jen v nádobkách do 100 ml v jednom průhledném litrovém sáčku. Sáček, telefon, tablet i notebook dej zvlášť do přepravky.",
+  "pasy": "Cestou ke gatům B nebo T projdeš pasovou kontrolou.",
+  "cesta": "Lety mimo Schengen odlétají od gatů B nebo T.",
+  "chuze": 12
+ },
+ "prilet": {
+  "ven": "Po vystoupení jdi podle cedulí Baggage Hall. Číslo pásu ukážou obrazovky nebo aplikace letiště.",
+  "pasy": "Z letu mimo Schengen projdeš pasovou kontrolou ještě před halou se zavazadly. S pasem EU s čipem bývají rychlejší automatické brány.",
+  "zavazadla": "Chybí ti kufr? Nahlas to přes stránku ztrát a nálezů a zajdi k přepážce firmy, která zavazadla vykládá.",
+  "cedule": "Gate dalšího letu najdeš v aplikaci letiště nebo na obrazovkách, pak jdi podle žlutých cedulí.",
+  "kontrola": "Mezi dvěma lety v Schengenu žádná kontrola není. Po příletu ze země mimo Schengen jdeš znovu bezpečnostní kontrolou, kromě letů z USA, Kanady, Británie a Černé Hory.",
+  "prestup": "Mezi gaty A a gaty B nebo T projdeš pasovou kontrolou. Nejkratší čas na přestup letiště neuvádí, jen radí nechat si dost času.",
+  "mesto": "Vlak jede z patra -1 pod terminálem, autobusy z nádraží v patře 0 asi 100 metrů od příletové haly. Taxi stojí před halou."
+ },
+ "tipy": [
+  "Asi 4 dny před odletem ti web letiště ukáže doporučený čas příjezdu přesně pro tvůj let."
+ ],
+ "zdroje": [
+  [
+   "Letiště Brusel, vlak",
+   "https://www.brusselsairport.be/en/passengers/access-parking/train"
+  ],
+  [
+   "Letiště Brusel, autobus",
+   "https://www.brusselsairport.be/en/passengers/access-parking/bus"
+  ],
+  [
+   "Letiště Brusel, bezpečnostní kontrola",
+   "https://www.brusselsairport.be/en/passengers/your-travel-planner/access-security-control"
+  ],
+  [
+   "Letiště Brusel, kdy být na letišti",
+   "https://www.brusselsairport.be/en/passenger/travel-planner/slot-advice/"
+  ],
+  [
+   "Letiště Brusel, navazující lety",
+   "https://www.brusselsairport.be/en/passenger/travel-planner/connections/"
+  ],
+  [
+   "Letiště Brusel, přílet",
+   "https://www.brusselsairport.be/en/passenger/travel-planner/arrivals/"
+  ]
+ ]
+}

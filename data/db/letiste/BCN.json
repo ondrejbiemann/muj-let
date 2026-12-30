@@ -1,0 +1,145 @@
+{
+ "overeno": "2026-12-30",
+ "predstih": 120,
+ "doprava": [
+  [
+   "Aerobús A1 (z T1) a A2 (z T2)",
+   "asi 35 min na Plaça de Catalunya",
+   "od 7,75 €",
+   "Jede nonstop, A1 každých 8 minut, A2 každých 15 minut. Zastávky jsou u příletů."
+  ],
+  [
+   "Vlak R2 Nord",
+   "asi 20 min na Barcelona-Sants",
+   "",
+   "Jede jen od T2 asi každých 30 minut od 5:40 do 23:40. Pokračuje na Passeig de Gràcia."
+  ],
+  [
+   "Metro L9 Sud",
+   "asi 32 min do města",
+   "6,15 € (cena od 1. 1. 2027)",
+   "Jede každých 7 minut z T1 i T2. Do centra přestup na Torrassa (L1), Collblanc (L5) nebo Zona Universitària (L3)."
+  ],
+  [
+   "Taxi",
+   "",
+   "",
+   "Oficiální taxi je černožluté. Stanoviště jsou před přílety T1, T2A, T2B a T2C."
+  ],
+  [
+   "Autobus 46",
+   "na Plaça Espanya",
+   "",
+   "Staví u T1 i T2. V noci jezdí na Plaça de Catalunya linky N17 z T1 a N18 z T1 i T2."
+  ]
+ ],
+ "doprava_poznamka": "Na metro z letiště neplatí běžná jízdenka ani T-casual, kup si letištní lístek. Mezi T1 a T2 jezdí zdarma autobus.",
+ "tam": [
+  [
+   "Aerobús A1 (do T1) a A2 (do T2)",
+   "asi 35 min z Plaça de Catalunya",
+   "od 7,75 €",
+   "Jede nonstop, A1 každých 8 minut, A2 každých 15 minut. Hlídej si, která linka jede k tvému terminálu."
+  ],
+  [
+   "Vlak R2 Nord",
+   "asi 20 min z Barcelona-Sants",
+   "",
+   "Jede asi každých 30 minut z Passeig de Gràcia a ze Sants. Končí u T2, k T1 odtud jede zdarma autobus."
+  ],
+  [
+   "Metro L9 Sud",
+   "asi 32 min z města",
+   "6,15 € (cena od 1. 1. 2027)",
+   "Na L9 Sud přestup na Torrassa (L1), Collblanc (L5) nebo Zona Universitària (L3). Stanice jsou Aeroport T2 a Aeroport T1."
+  ],
+  [
+   "Taxi",
+   "",
+   "",
+   "Oficiální taxi je černožluté."
+  ]
+ ],
+ "tam_poznamka": "S běžnou jízdenkou nebo T-casual tě turniket na letišti nepustí ven, musel bys tam dokoupit letištní lístek.",
+ "S": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "cesta"
+  ],
+  "prijezd": "Letiště má terminály T1 a T2, ten svůj najdeš podle aerolinky. Na lety do Schengenu radí letiště přijet 2 hodiny předem.",
+  "odbaveni": "V Terminálu 2 se easyJet, Norwegian a Pegasus odbavují v části T2C, ostatní v T2B.",
+  "bezpecnost": "Kontrolou projdeš hned po odbavení. Podle obecných pravidel Aeny smíš mít tekutiny do 100 ml v litrovém sáčku a elektronika jde ven z tašky.",
+  "cesta": "Do Schengenu se v T1 létá od gatů A, B a C, v T2 od gatů R, S a U. Gate sleduj na tabulích, letiště ho nehlásí.",
+  "chuze": 12
+ },
+ "N": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "pasy",
+   "cesta"
+  ],
+  "prijezd": "Letiště má terminály T1 a T2, ten svůj najdeš podle aerolinky. Na lety mimo Schengen radí letiště přijet 3 hodiny předem.",
+  "odbaveni": "V Terminálu 2 se easyJet, Norwegian a Pegasus odbavují v části T2C, ostatní v T2B.",
+  "bezpecnost": "Kontrolou projdeš hned po odbavení. Podle obecných pravidel Aeny smíš mít tekutiny do 100 ml v litrovém sáčku a elektronika jde ven z tašky.",
+  "pasy": "Pasová kontrola je cestou ke gatům D a E v T1 a ke gatům W, Y a M v T2.",
+  "cesta": "Mimo Schengen se v T1 létá od gatů D a E, v T2 od gatů W, Y a M. Gate sleduj na tabulích, letiště ho nehlásí.",
+  "chuze": 12
+ },
+ "prilet": {
+  "ven": "",
+  "pasy": "Z letu mimo Schengen projdeš pasovou kontrolou ještě před výdejem zavazadel.",
+  "zavazadla": "V T2 je hala A pro lety mimo Schengen, hala B pro Schengen a hala C pro easyJet, Norwegian a Pegasus. V T1 je jedna společná hala.",
+  "cedule": "Jdi podle cedulí Connecting Flights. Při změně terminálu sleduj Free Bus Shuttle.",
+  "kontrola": "Po příletu z letu mimo Schengen jdeš přes zvláštní kontrolu pro přestupující, v T1 ve druhém patře, v T2 v prvním patře.",
+  "prestup": "Mezi T1 a T2 musíš ven a autobusem zdarma, jede 10 až 14 minut. Nejkratší čas na přestup letiště neuvádí.",
+  "mesto": "Aerobús a taxi stojí před příletovými halami, metro má stanici v přízemí T1 i T2. Vlak jede jen od T2."
+ },
+ "tipy": [
+  "Autobus mezi T1 a T2 jezdí zdarma celý den i noc, přes den každých 5 minut, v noci po 10 minutách.",
+  "Aerobús jezdí i v noci, 24 hodin denně."
+ ],
+ "zdroje": [
+  [
+   "Letiště Barcelona, autobusy",
+   "https://www.aena.es/en/josep-tarradellas-barcelona-el-prat/getting-there/bus.html"
+  ],
+  [
+   "Letiště Barcelona, taxi",
+   "https://www.aena.es/en/josep-tarradellas-barcelona-el-prat/getting-there/taxi.html"
+  ],
+  [
+   "Letiště Barcelona, přestup",
+   "https://www.aena.es/en/josep-tarradellas-barcelona-el-prat/airport-services/connecting-flights.html"
+  ],
+  [
+   "Letiště Barcelona, autobus mezi terminály",
+   "https://www.aena.es/en/josep-tarradellas-barcelona-el-prat/airport-services/free-transport-between-terminals.html"
+  ],
+  [
+   "Letiště Barcelona, odlety",
+   "https://www.aena.es/en/josep-tarradellas-barcelona-el-prat/airport-services/categories-and-terminals/departures-area.html"
+  ],
+  [
+   "Letiště Barcelona, přílety",
+   "https://www.aena.es/en/josep-tarradellas-barcelona-el-prat/airport-services/categories-and-terminals/arrivals-area.html"
+  ],
+  [
+   "Aena, příruční zavazadlo",
+   "https://www.aena.es/es/pasajeros/equipajes-controles/equipaje-mano.html"
+  ],
+  [
+   "TMB, metrem z letiště",
+   "https://www.tmb.cat/en/visit-barcelona/public-transport/metro-airport"
+  ],
+  [
+   "TMB, ceny jízdenek 2027",
+   "https://www.tmb.cat/en/barcelona-fares-metro-bus/transport-ticket-fares"
+  ],
+  [
+   "Turistický web Barcelony, cesta z letiště",
+   "https://thisisbarcelona.com/getting-to-barcelona"
+  ]
+ ]
+}

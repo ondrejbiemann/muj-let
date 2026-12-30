@@ -1,0 +1,100 @@
+{
+ "overeno": "2026-12-30",
+ "predstih": 120,
+ "doprava": [
+  [
+   "Vlak RER B",
+   "asi 35 min na Gare du Nord",
+   "14 €",
+   "Jede asi každých 8 minut. Stanice jsou u Terminálu 2 a u Terminálu 3 (Roissypôle)."
+  ],
+  [
+   "Taxi",
+   "",
+   "56 € pravý břeh, 65 € levý břeh",
+   "Pevná cena do Paříže, řidič k ní nesmí nic připočítat."
+  ],
+  [
+   "Autobus 350",
+   "asi 45 min na Porte de la Chapelle",
+   "2,05 €",
+   "Na Porte de la Chapelle navazuje metro 12."
+  ],
+  [
+   "Noční autobusy N140 a N143",
+   "na Gare de l'Est a Gare du Nord",
+   "",
+   "Jezdí asi každých 30 minut od půlnoci do 5:00."
+  ]
+ ],
+ "doprava_poznamka": "Mezi terminály, stanicemi RER a parkovišti jezdí zdarma vláček CDGVAL každé 4 minuty.",
+ "tam": [
+  [
+   "Vlak RER B",
+   "asi 35 min z Gare du Nord",
+   "14 €",
+   "Jede asi každých 8 minut. Staví nejdřív u Terminálu 3 (pro Terminál 1 a 3), pak u Terminálu 2."
+  ],
+  [
+   "Taxi",
+   "",
+   "56 € pravý břeh, 65 € levý břeh",
+   "Pevná cena z Paříže, řidič k ní nesmí nic připočítat."
+  ],
+  [
+   "Autobus 350",
+   "asi 45 min z Porte de la Chapelle",
+   "2,05 €",
+   ""
+  ]
+ ],
+ "tam_poznamka": "",
+ "S": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "cesta"
+  ],
+  "prijezd": "Letiště má terminály 1, 2 (části 2A až 2G) a 3, ten svůj najdeš na letence. Terminál 2G stojí zvlášť a jede k němu autobus 10 až 20 minut.",
+  "odbaveni": "",
+  "bezpecnost": "",
+  "cesta": "",
+  "chuze": 12
+ },
+ "N": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "pasy",
+   "cesta"
+  ],
+  "prijezd": "Letiště má terminály 1, 2 (části 2A až 2G) a 3, ten svůj najdeš na letence. Terminál 2G stojí zvlášť a jede k němu autobus 10 až 20 minut.",
+  "odbaveni": "",
+  "bezpecnost": "",
+  "pasy": "",
+  "cesta": "",
+  "chuze": 12
+ },
+ "prilet": {
+  "ven": "",
+  "pasy": "",
+  "zavazadla": "",
+  "cedule": "",
+  "kontrola": "",
+  "prestup": "",
+  "mesto": "RER B jede ze stanice u Terminálu 2 a ze stanice Roissypôle u Terminálu 3. Z Terminálu 1 tě k ní sveze zdarma vláček CDGVAL."
+ },
+ "tipy": [
+  "Vláček CDGVAL je zdarma a mezi zastávkami jede asi 2 minuty. Ve špičce bývá plný."
+ ],
+ "zdroje": [
+  [
+   "Francouzská státní správa, ceny taxi 2026",
+   "https://www.service-public.gouv.fr/particuliers/vosdroits/F22127?lang=en"
+  ],
+  [
+   "Wikivoyage, letiště Paříž Charles de Gaulle",
+   "https://en.wikivoyage.org/wiki/Paris_Charles_de_Gaulle_Airport"
+  ]
+ ]
+}

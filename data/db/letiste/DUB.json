@@ -1,0 +1,116 @@
+{
+ "overeno": "2026-12-30",
+ "predstih": 120,
+ "doprava": [
+  [
+   "Autobus Dublin Express",
+   "do centra, třeba O'Connell Street",
+   "",
+   "Odjíždí ze zón 1 a 21. V centru staví na víc než 15 místech včetně Temple Bar a nádraží Heuston."
+  ],
+  [
+   "Autobus Aircoach",
+   "do centra Dublinu",
+   "",
+   "Odjíždí ze zón 2 a 20."
+  ],
+  [
+   "Městské autobusy, třeba 16 a 41",
+   "",
+   "",
+   "Odjíždějí ze zón 11, 13 a 15. Nejlevněji vyjde jízda s kartou Leap."
+  ],
+  [
+   "Taxi",
+   "",
+   "30 až 45 €",
+   "Stojí před oběma terminály v kteroukoli dobu. Cena záleží na dni a hodině."
+  ]
+ ],
+ "doprava_poznamka": "Zónu svého autobusu najdeš na mapě letiště.",
+ "tam": [
+  [
+   "Autobus Dublin Express",
+   "z centra, třeba z O'Connell Street",
+   "",
+   "Na letišti staví v zóně 1 a v zóně 21."
+  ],
+  [
+   "Autobus Aircoach",
+   "z centra Dublinu",
+   "",
+   "Na letišti staví v zóně 2 a v zóně 20."
+  ],
+  [
+   "Taxi",
+   "",
+   "30 až 45 €",
+   "Vysadí tě u chodníku před T1 nebo T2, blízko přepážek."
+  ]
+ ],
+ "tam_poznamka": "",
+ "S": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "cesta"
+  ],
+  "prijezd": "Na krátký let přijeď 2 hodiny předem, na dálkový 3 hodiny. Terminály T1 a T2 jsou od sebe 5 minut pěšky, Aer Lingus a British Airways létají z T2, většina ostatních z T1.",
+  "odbaveni": "Přepážky většinou otevírají 2 až 3 hodiny před odletem. Aer Lingus bere kufry i večer před odletem.",
+  "bezpecnost": "Limit 100 ml už neplatí, tekutiny smíš mít v nádobách do 2 litrů. Tekutiny i elektronika zůstávají v zavazadle, kontrola otevírá v T1 ve 2:30 a v T2 ve 3:30.",
+  "cesta": "Číslo gatu najdeš podle čísla letu na obrazovkách v terminálu.",
+  "chuze": 12
+ },
+ "N": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "pasy",
+   "cesta"
+  ],
+  "prijezd": "Na krátký let přijeď 2 hodiny předem, na dálkový 3 hodiny. Terminály T1 a T2 jsou od sebe 5 minut pěšky, Aer Lingus a British Airways létají z T2, většina ostatních z T1.",
+  "odbaveni": "Přepážky většinou otevírají 2 až 3 hodiny před odletem. Aer Lingus bere kufry i večer před odletem.",
+  "bezpecnost": "Limit 100 ml už neplatí, tekutiny smíš mít v nádobách do 2 litrů. Tekutiny i elektronika zůstávají v zavazadle, kontrola otevírá v T1 ve 2:30 a v T2 ve 3:30.",
+  "pasy": "Před letem do USA projdeš v Terminálu 2 americkou pasovou a celní kontrolou už v Dublinu. Na obrazovkách sleduj čas, kdy máš přijít.",
+  "cesta": "Číslo gatu najdeš podle čísla letu na obrazovkách v terminálu.",
+  "chuze": 12
+ },
+ "prilet": {
+  "ven": "Po přistání měj připravené doklady ke kontrole. Pak si vyzvedneš kufr a projdeš celnicí.",
+  "pasy": "",
+  "zavazadla": "",
+  "cedule": "Jdi podle cedulí Flight Connections.",
+  "kontrola": "V Terminálu 1 mimo dobu od 6:00 do 13:00 vyjdeš s příručním zavazadlem přes výdej zavazadel a jdeš znovu přes bezpečnostní kontrolu.",
+  "prestup": "Všechny gaty pro přestup jsou pod jednou střechou a T1 je od T2 pět minut pěšky. Když kufr neletí až do cíle, vyzvedni ho a po celnici se znovu odbav.",
+  "mesto": "Autobusy odjíždějí z očíslovaných zón, taxi stojí před oběma terminály."
+ },
+ "tipy": [
+  "V Terminálu 2 bývá rušno hlavně mezi 5:00 a 12:00. Na let do USA si nech víc času."
+ ],
+ "zdroje": [
+  [
+   "Letiště Dublin, bezpečnostní kontrola",
+   "https://www.dublinairport.com/at-the-airport/security"
+  ],
+  [
+   "Letiště Dublin, autobusy do města",
+   "https://www.dublinairport.com/to-from-the-airport/by-bus/dublin-buses"
+  ],
+  [
+   "Letiště Dublin, taxi",
+   "https://www.dublinairport.com/to-from-the-airport/by-taxi"
+  ],
+  [
+   "Letiště Dublin, přestupy",
+   "https://www.dublinairport.com/flight-information/connections"
+  ],
+  [
+   "Letiště Dublin, americká kontrola před odletem",
+   "https://www.dublinairport.com/flight-information/travelling-to-usa/usa-preclearance"
+  ],
+  [
+   "Letiště Dublin, společnosti a terminály",
+   "https://www.dublinairport.com/flight-information/airlines"
+  ]
+ ]
+}

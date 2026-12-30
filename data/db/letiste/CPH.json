@@ -1,0 +1,110 @@
+{
+ "overeno": "2026-12-30",
+ "predstih": 120,
+ "doprava": [
+  [
+   "Metro M2",
+   "asi 15 min na Nørreport",
+   "30 DKK",
+   "Jede z Terminálu 3 každých 4 až 6 minut, v noci po 15 až 20 minutách. Staví i na Christianshavn a Kongens Nytorv."
+  ],
+  [
+   "Vlak",
+   "asi 15 min na hlavní nádraží",
+   "30 DKK",
+   "Nádraží je v Terminálu 3, koleje 1 a 2. Lístky prodává pokladna DSB a automaty."
+  ],
+  [
+   "Autobus",
+   "podle linky",
+   "30 DKK",
+   "Zastávky jsou venku u Terminálu 2. Spojení najdeš v plánovači Rejseplanen."
+  ],
+  [
+   "Taxi",
+   "",
+   "asi 250 až 400 DKK",
+   "Stojí před Terminálem 3. Spropitné je v ceně a většinou jde platit kartou."
+  ]
+ ],
+ "doprava_poznamka": "Od 17. 1. 2027 platí dospělí k jízdence z letiště příplatek 20 DKK. Lístek na 3 zóny platí hodinu a půl.",
+ "tam": [
+  [
+   "Metro M2",
+   "asi 15 min z Nørreportu",
+   "30 DKK",
+   "Jede každých 4 až 6 minut, v noci méně často. Vystup na konečné Lufthavnen, je přímo v Terminálu 3."
+  ],
+  [
+   "Vlak",
+   "asi 15 min z hlavního nádraží",
+   "30 DKK",
+   "Nádraží je přímo v Terminálu 3."
+  ],
+  [
+   "Taxi",
+   "",
+   "asi 250 až 400 DKK",
+   "Může tě vysadit před Terminálem 2 i 3."
+  ]
+ ],
+ "tam_poznamka": "Od 17. 1. 2027 platí dospělí k jízdence na letiště příplatek 20 DKK. Potřebuješ lístek na 3 zóny.",
+ "S": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "cesta"
+  ],
+  "prijezd": "Terminály 2 a 3 jsou propojené a mají společnou bezpečnostní kontrolu. Od vlaku a metra vejdeš do Terminálu 3, Terminál 2 je odtud vpravo.",
+  "odbaveni": "SAS a další aerolinky Star Alliance se odbavují v Terminálu 3. Norwegian a aerolinky SkyTeam a oneworld v Terminálu 2.",
+  "bezpecnost": "Kontrola je jedna pro oba terminály, v prvním patře. Od května 2026 přibývají pruhy s novými skenery, u kterých elektronika zůstává v tašce.",
+  "cesta": "Za kontrolou je jedna společná hala. Do Schengenu se létá hlavně od gatů A, B a D1 až D4 a žádný gate není od kontroly dál než 20 minut chůze.",
+  "chuze": 12
+ },
+ "N": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "pasy",
+   "cesta"
+  ],
+  "prijezd": "Terminály 2 a 3 jsou propojené a mají společnou bezpečnostní kontrolu. Od vlaku a metra vejdeš do Terminálu 3, Terminál 2 je odtud vpravo.",
+  "odbaveni": "SAS a další aerolinky Star Alliance se odbavují v Terminálu 3. Norwegian a aerolinky SkyTeam a oneworld v Terminálu 2.",
+  "bezpecnost": "Kontrola je jedna pro oba terminály, v prvním patře. Od května 2026 přibývají pruhy s novými skenery, u kterých elektronika zůstává v tašce.",
+  "pasy": "",
+  "cesta": "Za kontrolou je jedna společná hala. Mimo Schengen se létá od gatů C15 až C40, D101 až D104 a F1 až F6.",
+  "chuze": 12
+ },
+ "prilet": {
+  "ven": "Po příletu vyjdeš ven Terminálem 3.",
+  "pasy": "",
+  "zavazadla": "",
+  "cedule": "",
+  "kontrola": "",
+  "prestup": "",
+  "mesto": "Metro i vlak mají stanici přímo v Terminálu 3 a taxi stojí před ním. Autobusy staví venku u Terminálu 2."
+ },
+ "tipy": [
+  "Jízda bez platného lístku stojí 750 DKK.",
+  "Denní City Pass pro zóny 1 až 4 stojí 100 DKK a platí i na cestu z letiště.",
+  "Mezi terminály a parkovišti jezdí zdarma autobus."
+ ],
+ "zdroje": [
+  [
+   "Visit Copenhagen, z letiště do centra (říjen 2026)",
+   "https://www.visitcopenhagen.com/copenhagen/planning/transportation/copenhagen-airport-to-city-center-all-your-options"
+  ],
+  [
+   "Kodaňské metro, cesta z letiště a jízdenky",
+   "https://m.dk/en/travel-with-the-metro/city-express-the-easiest-ways-to-travel/"
+  ],
+  [
+   "Wikivoyage, letiště Kodaň",
+   "https://en.wikivoyage.org/wiki/Copenhagen_Airport"
+  ],
+  [
+   "Rus Tourism News, nové skenery v Kodani (květen 2026)",
+   "https://www.rustourismnews.com/2026/05/19/copenhagen-airport-rolls-out-new-scanners-to-speed-up-security/"
+  ]
+ ]
+}

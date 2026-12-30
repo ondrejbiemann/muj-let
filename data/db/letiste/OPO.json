@@ -1,0 +1,94 @@
+{
+ "overeno": "2026-12-30",
+ "predstih": 120,
+ "doprava": [
+  [
+   "Metro, linka E",
+   "25 až 30 min do centra",
+   "2,30 € a karta 0,60 €",
+   "Jede asi každých 20 minut od 6:00 do 1:00. Potřebuješ lístek Z4, platí hodinu a čtvrt i s přestupy."
+  ],
+  [
+   "Autobusy STCP 601, 602 a 604",
+   "",
+   "",
+   "Jedou například na Cordoaria a k nemocnici São João. Jezdí i noční spoje."
+  ],
+  [
+   "Taxi nebo Uber",
+   "15 až 20 min do centra",
+   "asi 20 až 30 €",
+   "Stojí před příletovou halou."
+  ]
+ ],
+ "doprava_poznamka": "Na letišti můžeš v metru místo lístku přiložit bezkontaktní platební kartu. Jízda stojí 2,30 €, za den nejvýš 7,75 €.",
+ "tam": [
+  [
+   "Metro, linka E",
+   "25 až 30 min z centra",
+   "2,30 € a karta 0,60 €",
+   "Jeď do stanice Aeroporto. Platební kartou zaplatíš jen při nástupu na Trindade, Casa da Música, Aliados, São Bento a pár dalších."
+  ],
+  [
+   "Taxi nebo Uber",
+   "15 až 20 min z centra",
+   "asi 20 až 30 €",
+   ""
+  ]
+ ],
+ "tam_poznamka": "",
+ "S": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "cesta"
+  ],
+  "prijezd": "",
+  "odbaveni": "Letiště má jeden terminál se třemi podlažími. Odlety a 60 přepážek jsou ve třetím.",
+  "bezpecnost": "Elektroniku musíš z tašky vyndat. V létě a o víkendových ránech se čeká až 45 minut.",
+  "cesta": "Po kontrole sejdeš do druhého podlaží, kde je všech 22 gatů a obchody.",
+  "chuze": 12
+ },
+ "N": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "pasy",
+   "cesta"
+  ],
+  "prijezd": "",
+  "odbaveni": "Letiště má jeden terminál se třemi podlažími. Odlety a 60 přepážek jsou ve třetím.",
+  "bezpecnost": "Elektroniku musíš z tašky vyndat. V létě a o víkendových ránech se čeká až 45 minut.",
+  "pasy": "Když odlétá víc letů mimo Schengen najednou, pasová kontrola se zdrží. Nech si rezervu.",
+  "cesta": "Po kontrole sejdeš do druhého podlaží, kde je všech 22 gatů a obchody.",
+  "chuze": 12
+ },
+ "prilet": {
+  "ven": "",
+  "pasy": "",
+  "zavazadla": "Výdej zavazadel a příletová hala jsou v přízemí.",
+  "cedule": "",
+  "kontrola": "",
+  "prestup": "Na jednu letenku ti kufr obvykle přeloží sami. TAP počítá s přestupem nejméně 60 minut v Schengenu a 90 minut mimo něj.",
+  "mesto": "Taxi a Uber stojí před příletovou halou."
+ },
+ "tipy": [
+  "Úschovna zavazadel u příletů má otevřeno 6:00 až 23:00 a stojí 5 až 10 € za kus.",
+  "Jízdenka Andante Tour 1 stojí 7,75 € a platí 24 hodin na celou síť, Tour 3 stojí 16,55 € na 72 hodin.",
+  "Přednostní průchod kontrolou Fast Track stojí 9 €."
+ ],
+ "zdroje": [
+  [
+   "Metro do Porto, ceny jízdenek Andante",
+   "https://www.metrodoporto.pt/pages/287"
+  ],
+  [
+   "Andante, placení bezkontaktní kartou",
+   "https://andante.pt/en/purchase/visa-mastercard/"
+  ],
+  [
+   "Travel Extra, průvodce letištěm Porto (září 2025)",
+   "https://www.travelextra.ie/?p=88883"
+  ]
+ ]
+}

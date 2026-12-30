@@ -1,0 +1,118 @@
+{
+ "overeno": "2026-12-30",
+ "predstih": 180,
+ "doprava": [
+  [
+   "Metro M11",
+   "asi 30 min na Gayrettepe",
+   "65 TL",
+   "Jezdí asi od 6:00 do půlnoci. Na Gayrettepe přestup na metro M2. Potřebuješ kartu Istanbulkart, bankovní karta neplatí."
+  ],
+  [
+   "Autobus Havaist",
+   "asi 90 min na Taksim nebo Aksaray",
+   "426 TL",
+   "Jezdí z dopravního patra -2 každých 30 až 90 minut podle linky."
+  ],
+  [
+   "Taxi",
+   "",
+   "",
+   "Stojí před příletovým východem 9. Oranžové je nejlevnější, tyrkysové pohodlnější, černé největší. Trvej na taxametru."
+  ],
+  [
+   "Městský autobus IETT",
+   "na Mecidiyeköy (H-2) nebo Halkalı (H-3)",
+   "",
+   "Jezdí z dopravního patra -2."
+  ]
+ ],
+ "doprava_poznamka": "Metro M11 jede i opačným směrem přes Arnavutköy do Halkalı.",
+ "tam": [
+  [
+   "Metro M11",
+   "asi 30 min z Gayrettepe",
+   "65 TL",
+   "Na Gayrettepe se přestupuje z metra M2. Vystup na stanici Istanbul Airport, do terminálu je to asi 300 m po lávkách."
+  ],
+  [
+   "Autobus Havaist",
+   "asi 90 min z Taksimu nebo Aksaraye",
+   "426 TL",
+   "Jede každých 30 až 90 minut podle linky. Vystupuje se u vchodů 1 až 4 odletové haly."
+  ],
+  [
+   "Taxi",
+   "",
+   "",
+   "Trvej na taxametru. Při platbě kartou bývá malý příplatek."
+  ]
+ ],
+ "tam_poznamka": "",
+ "S": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "cesta"
+  ],
+  "prijezd": "Na vnitrostátní let přijeď aspoň 2 hodiny předem. Hned u vchodu do terminálu projdeš první kontrolou.",
+  "odbaveni": "",
+  "bezpecnost": "První kontrola je už u vchodu do terminálu, tekutiny tam neřeší. U druhé kontroly před gaty smíš mít nádoby do 100 ml v litrovém sáčku a notebook jde ven z tašky.",
+  "cesta": "Nejvzdálenější gaty jsou 15 až 20 minut chůze od středu terminálu.",
+  "chuze": 15
+ },
+ "N": {
+  "term": "",
+  "poradi": [
+   "pasy",
+   "bezpecnost",
+   "cesta"
+  ],
+  "prijezd": "Na mezinárodní let přijeď aspoň 3 hodiny předem. Hned u vchodu do terminálu projdeš první kontrolou.",
+  "odbaveni": "",
+  "bezpecnost": "První kontrola je už u vchodu do terminálu, tekutiny tam neřeší. U druhé kontroly před gaty smíš mít nádoby do 100 ml v litrovém sáčku a notebook jde ven z tašky.",
+  "pasy": "V pasové kontrole je i 30 přepážek s biometrickým ověřením.",
+  "cesta": "Nejvzdálenější gaty jsou 15 až 20 minut chůze od středu terminálu.",
+  "chuze": 15
+ },
+ "prilet": {
+  "ven": "",
+  "pasy": "",
+  "zavazadla": "Výdej je v příletové hale, pomohou ti i nosiči. Chybějící kufr nahlas v kanceláři ztrát a nálezů, vedou k ní cedule.",
+  "cedule": "",
+  "kontrola": "Při přestupu jdeš před odletovým patrem znovu přes bezpečnostní kontrolu.",
+  "prestup": "Když si musíš vyzvednout kufr nebo jít ven, projdeš pasovou kontrolou a potřebuješ doklady pro vstup do Turecka.",
+  "mesto": "Autobusy jezdí z dopravního patra -2, sjedeš tam výtahem podle cedulí Transport Floor. Metro je asi 300 m od terminálu po lávkách s pohyblivými chodníky."
+ },
+ "tipy": [
+  "Wi-Fi je hodinu zdarma. Přihlásíš se přes SMS nebo číslem pasu v kiosku.",
+  "Kartu Istanbulkart koupíš ve žlutém automatu za 165 TL a může na ni jet až 5 lidí.",
+  "Vodu z láhve před kontrolou vylij, za pasovou kontrolou jsou zdarma automaty na pitnou vodu."
+ ],
+ "zdroje": [
+  [
+   "Letiště Istanbul, doprava",
+   "https://www.istairport.com/en/airport/airport-transportation/?locale=en"
+  ],
+  [
+   "Letiště Istanbul, veřejná doprava",
+   "https://www.istairport.com/en/airport/airport-transportation/intercity-transportation/public-transportation/?locale=en"
+  ],
+  [
+   "Letiště Istanbul, bezpečnost a zavazadla",
+   "https://www.istairport.com/en/flights/airport-guides/departing-passenger-guide/services/complimentary-services/security-and-baggage-restrictions?locale=en"
+  ],
+  [
+   "Letiště Istanbul, časté otázky",
+   "https://www.istairport.com/en/contact-us/faq"
+  ],
+  [
+   "IETT, spojení na letiště",
+   "https://iett.istanbul/icerik/Access-to-Airports"
+  ],
+  [
+   "Wikivoyage, letiště Istanbul",
+   "https://en.wikivoyage.org/wiki/Istanbul_Airport"
+  ]
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "overeno": "2026-12-30",
+ "predstih": 120,
+ "doprava": [
+  [
+   "Metro 3 (modrá linka)",
+   "asi 40 min na Syntagma",
+   "9 €",
+   "Jede každých 30 minut od 6:30 do 23:30. Zpáteční lístek stojí 16 €."
+  ],
+  [
+   "Autobus X95",
+   "asi 60 min na náměstí Syntagma",
+   "5,50 €",
+   "Jezdí nonstop z příletového patra. Lístky prodává stánek venku mezi východy 4 a 5, platit jde i kartou v autobuse."
+  ],
+  [
+   "Autobus X96",
+   "asi 90 min do přístavu Pireus",
+   "5,50 €",
+   "Jezdí nonstop z příletového patra."
+  ],
+  [
+   "Příměstský vlak",
+   "asi 45 min na nádraží Larissis",
+   "",
+   "Jede každých 15 až 25 minut. Ve stanici Doukissis Plakentias se dá se stejným lístkem přestoupit na metro."
+  ],
+  [
+   "Taxi",
+   "",
+   "40 € ve dne, 55 € v noci",
+   "Stojí venku u východu 3 v příletovém patře. Cena do centra je pevná, noční platí od půlnoci do 5:00."
+  ]
+ ],
+ "doprava_poznamka": "Od neděle do čtvrtka se večer opravuje část metra 3, z letiště pak po 21:00 jedou jen spoje asi po 36 minutách.",
+ "tam": [
+  [
+   "Metro 3 (modrá linka)",
+   "asi 40 min ze Syntagma",
+   "9 €",
+   "Jede každých 30 minut. Běžný městský lístek za 1,20 € na letiště neplatí."
+  ],
+  [
+   "Autobus X95",
+   "asi 60 min z náměstí Syntagma",
+   "5,50 €",
+   "Jezdí nonstop a na letišti zastaví v odletovém patře. Platit jde i kartou v autobuse."
+  ],
+  [
+   "Autobus X96",
+   "asi 90 min z přístavu Pireus",
+   "5,50 €",
+   "Jezdí nonstop a na letišti zastaví v odletovém patře."
+  ],
+  [
+   "Taxi",
+   "",
+   "",
+   "Pevnou cenu 40 € ve dne a 55 € v noci uvádí město pro cestu z letiště do centra."
+  ]
+ ],
+ "tam_poznamka": "Od neděle do čtvrtka se večer opravuje část metra 3 a po 21:40 jede na letiště jen pár spojů.",
+ "S": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "cesta"
+  ],
+  "prijezd": "",
+  "odbaveni": "",
+  "bezpecnost": "",
+  "cesta": "",
+  "chuze": 12
+ },
+ "N": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "pasy",
+   "cesta"
+  ],
+  "prijezd": "",
+  "odbaveni": "",
+  "bezpecnost": "",
+  "pasy": "",
+  "cesta": "",
+  "chuze": 12
+ },
+ "prilet": {
+  "ven": "",
+  "pasy": "",
+  "zavazadla": "",
+  "cedule": "",
+  "kontrola": "",
+  "prestup": "",
+  "mesto": "Autobusy odjíždějí z příletového patra, taxi od východu 3."
+ },
+ "tipy": [
+  "V autobusech X95 a X96 můžeš zaplatit přiložením platební karty u modrého strojku při nástupu."
+ ],
+ "zdroje": [
+  [
+   "OASA, ceny jízdenek",
+   "https://www.oasa.gr/en/tickets/prices-of-products/"
+  ],
+  [
+   "OASA, letištní autobusy",
+   "https://www.oasa.gr/en/visit-athens/airport-express-bus-lines/"
+  ],
+  [
+   "Město Atény, cesta z letiště",
+   "https://www.thisisathens.org/getting-around/airport-transportation-metro-bus-taxi"
+  ],
+  [
+   "Město Atény, městská doprava",
+   "https://www.thisisathens.org/getting-around/public-transportation-metro-bus-tram"
+  ]
+ ]
+}

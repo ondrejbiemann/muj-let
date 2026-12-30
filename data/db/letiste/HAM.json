@@ -1,0 +1,118 @@
+{
+ "overeno": "2026-12-30",
+ "predstih": 120,
+ "doprava": [
+  [
+   "S-Bahn S1",
+   "25 min na Hauptbahnhof",
+   "4,10 EUR",
+   "Jede každých 10 minut. Do stanice sjedeš od příletů obou terminálů výtahem nebo po eskalátoru."
+  ],
+  [
+   "Taxi",
+   "",
+   "",
+   "Stanoviště jsou před oběma terminály v úrovni příletů. Platit jde hotově i kartou."
+  ],
+  [
+   "Noční autobus 606",
+   "na Rathausmarkt a Hauptbahnhof/ZOB",
+   "",
+   "Jede ze stanoviště A před Terminálem 1 v úrovni příletů."
+  ],
+  [
+   "Sdílená jízda MOIA",
+   "",
+   "",
+   "Objednává se jen v aplikaci."
+  ]
+ ],
+ "doprava_poznamka": "Jízdenka na S1 je jednotlivá jízdenka pro pásmo Hamburg AB. O stanici dřív, v Ohlsdorfu, se dá přestoupit na metro U1.",
+ "tam": [
+  [
+   "S-Bahn S1",
+   "25 min z Hauptbahnhofu",
+   "4,10 EUR",
+   "Jede každých 10 minut. Vystup na stanici Hamburg Airport (Flughafen), nahoru k terminálům vede výtah i eskalátor."
+  ],
+  [
+   "Taxi",
+   "",
+   "",
+   "Letiště radí objednat si taxi předem, pevnou cenu si můžeš domluvit dopředu."
+  ],
+  [
+   "Noční autobus 606",
+   "z Rathausmarktu a od Hauptbahnhof/ZOB",
+   "",
+   "Zastavuje před Terminálem 1 v úrovni příletů."
+  ]
+ ],
+ "tam_poznamka": "",
+ "S": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "cesta"
+  ],
+  "prijezd": "Letiště radí přijet asi 2 hodiny před odletem. Má dva terminály, správný zjistíš u své společnosti.",
+  "odbaveni": "Přepážky otevírají obvykle 2 až 3 hodiny před odletem. Kufr můžeš odevzdat i sám u automatů, v Terminálu 1 jich je 20 a v Terminálu 2 deset.",
+  "bezpecnost": "Kontrola je jedna společná pro oba terminály, v 1. patře haly Plaza mezi nimi. Tekutiny smíš mít jen do 100 ml v sáčku a elektroniku měj v tašce nahoře.",
+  "cesta": "",
+  "chuze": 12
+ },
+ "N": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "pasy",
+   "cesta"
+  ],
+  "prijezd": "Letiště radí přijet asi 2 hodiny před odletem. Má dva terminály, správný zjistíš u své společnosti.",
+  "odbaveni": "Přepážky otevírají obvykle 2 až 3 hodiny před odletem. Kufr můžeš odevzdat i sám u automatů, v Terminálu 1 jich je 20 a v Terminálu 2 deset.",
+  "bezpecnost": "Kontrola je jedna společná pro oba terminály, v 1. patře haly Plaza mezi nimi. Tekutiny smíš mít jen do 100 ml v sáčku a elektroniku měj v tašce nahoře.",
+  "pasy": "Po bezpečnostní kontrole jdi rovnou k pasové, letiště radí nechat si na ni čas navíc. Automatické brány EasyPASS můžeš použít od 12 let s pasem EU.",
+  "cesta": "",
+  "chuze": 12
+ },
+ "prilet": {
+  "ven": "",
+  "pasy": "Cizinci mimo EU se při vstupu registrují u automatu: sken pasu, fotka obličeje a otisky prstů. Pak jdou k přepážce.",
+  "zavazadla": "",
+  "cedule": "",
+  "kontrola": "",
+  "prestup": "",
+  "mesto": "S-Bahn S1 jede ze stanice přímo u terminálů, dolů vede výtah i eskalátor od příletů. Autobusy staví před Terminálem 1 a taxi před oběma terminály."
+ },
+ "tipy": [
+  "Čas na bezpečnostní kontrolu si můžeš zdarma zamluvit předem ve službě Slot&Fly.",
+  "Bezpečnostní kontrola otevírá ve 4:00 a zavírá podle dne mezi 21:00 a 22:00.",
+  "Některé společnosti berou kufry už večer před odletem, přepážky jsou tehdy otevřené jen pár hodin."
+ ],
+ "zdroje": [
+  [
+   "Letiště Hamburk, vlak, autobus a taxi",
+   "https://www.hamburg-airport.de/en/transport-parking/bus-train-taxi-37006"
+  ],
+  [
+   "Letiště Hamburk, bezpečnostní kontrola",
+   "https://www.hamburg-airport.de/en/-security-check-36446"
+  ],
+  [
+   "Letiště Hamburk, pasová kontrola",
+   "https://hamburg-airport.de/en/depart-arrive/passport-control-36464"
+  ],
+  [
+   "Letiště Hamburk, odbavení",
+   "https://hamburg-airport.de/en/depart-arrive/check-in-35956"
+  ],
+  [
+   "Letiště Hamburk, samoobslužné odevzdání kufru",
+   "https://www.hamburg-airport.de/en/depart-arrive/check-in-metanavi-en/self-bag-drop"
+  ],
+  [
+   "Hamburg.de, ceny jízdenek hvv 2026",
+   "https://www.hamburg.de/verkehr/hvv/hvv-preiserhoehung-410930"
+  ]
+ ]
+}

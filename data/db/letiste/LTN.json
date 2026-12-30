@@ -1,0 +1,130 @@
+{
+ "overeno": "2026-12-30",
+ "predstih": 120,
+ "doprava": [
+  [
+   "Vlak Luton Airport Express a kyvadlo DART",
+   "asi 32 min na London St Pancras",
+   "od 10 £",
+   "Kyvadlo DART tě za 4 minuty sveze od terminálu na nádraží Luton Airport Parkway. Vlak jede každých 30 minut."
+  ],
+  [
+   "Vlak Thameslink a kyvadlo DART",
+   "24 až 45 min na London St Pancras",
+   "od 6,50 £ plus DART 4,90 £",
+   "Až 8 vlaků za hodinu, jezdí i v noci. Pokračuje na Farringdon, Blackfriars a London Bridge."
+  ],
+  [
+   "Autobusy National Express A1, A2 a A31",
+   "od 50 min na Victoria nebo Paddington",
+   "",
+   "Jezdí nonstop, přes den třikrát za hodinu, v noci po 30 minutách. Staví přímo před terminálem."
+  ],
+  [
+   "Autobus Green Line 757",
+   "na London Victoria",
+   "",
+   "Přes den každých 30 minut, v noci po hodině. Jede přes Brent Cross, Baker Street a Marble Arch."
+  ],
+  [
+   "Taxi",
+   "",
+   "",
+   "Černé taxíky čekají hned za autobusovým stáním A. Objednávat je nemusíš."
+  ]
+ ],
+ "doprava_poznamka": "DART jezdí nonstop, ve špičce každých 5 minut, v noci po 15 minutách. Samotná jízda stojí 4,90 £.",
+ "tam": [
+  [
+   "Vlak Luton Airport Express a kyvadlo DART",
+   "asi 32 min ze St Pancras",
+   "od 10 £",
+   "Kup lístek do stanice Luton Airport, ne Luton Airport Parkway. Jízda kyvadlem DART k terminálu je pak v ceně."
+  ],
+  [
+   "Vlak Thameslink a kyvadlo DART",
+   "24 až 45 min ze St Pancras",
+   "od 6,50 £ plus DART 4,90 £",
+   "Jede i z London Bridge, Blackfriars a Farringdonu. Na Luton Airport Parkway přestup na DART."
+  ],
+  [
+   "Autobusy National Express A1, A2 a A31",
+   "60 až 90 min z centra Londýna",
+   "",
+   "Jedou z Victoria Coach Station, z Paddingtonu, od Marble Arch a z Baker Street. Vystoupíš před terminálem."
+  ],
+  [
+   "Autobus Green Line 757",
+   "60 až 90 min z centra Londýna",
+   "",
+   "Jede z Victorie přes Marble Arch a Baker Street. Vystoupíš na autobusovém nádraží u terminálu."
+  ]
+ ],
+ "tam_poznamka": "Autobusům nech rezervu, doba jízdy závisí na provozu. Ne každý vlak Thameslink staví ve všech stanicích.",
+ "S": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "cesta"
+  ],
+  "prijezd": "",
+  "odbaveni": "",
+  "bezpecnost": "Tekutiny i elektronika zůstávají v tašce a sáček nepotřebuješ. Každá nádoba ale smí mít nejvýš 100 ml.",
+  "cesta": "",
+  "chuze": 12
+ },
+ "N": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "pasy",
+   "cesta"
+  ],
+  "prijezd": "",
+  "odbaveni": "",
+  "bezpecnost": "Tekutiny i elektronika zůstávají v tašce a sáček nepotřebuješ. Každá nádoba ale smí mít nejvýš 100 ml.",
+  "pasy": "",
+  "cesta": "",
+  "chuze": 12
+ },
+ "prilet": {
+  "ven": "",
+  "pasy": "S biometrickým pasem EU můžeš automatickou bránou, děti od 8 let a 120 cm jen s dospělým. Na občanský průkaz se do Británie dostaneš jen výjimečně.",
+  "zavazadla": "",
+  "cedule": "",
+  "kontrola": "",
+  "prestup": "",
+  "mesto": "Autobusy staví přímo před terminálem. Na vlak tě od vchodu do terminálu sveze kyvadlo DART."
+ },
+ "tipy": [
+  "Čas na bezpečnostní kontrole si můžeš zdarma zarezervovat až 4 dny předem, na dobu mezi 3:00 a 15:00.",
+  "Před cestou do Británie si vyřiď elektronické povolení ETA, potřebují ho i děti. Bez něj tě aerolinka nemusí vzít na palubu.",
+  "Pěšky je to z nádraží Luton Airport Parkway k terminálu asi 30 minut do prudkého kopce. Jeď raději kyvadlem DART."
+ ],
+ "zdroje": [
+  [
+   "Letiště Luton, vlak Luton Airport Express",
+   "https://www.london-luton.co.uk/to-and-from-lla/luton-airport-express"
+  ],
+  [
+   "Letiště Luton, vlaky z Londýna a z jihu",
+   "https://www.london-luton.co.uk/to-and-from-lla/travelling-from-london-or-the-south"
+  ],
+  [
+   "Letiště Luton, kyvadlo DART",
+   "https://www.london-luton.co.uk/to-and-from-lla/luton-dart"
+  ],
+  [
+   "Letiště Luton, autobusy do Londýna a taxi",
+   "https://www.london-luton.co.uk/to-and-from-lla/bus-and-coach/to-from-london"
+  ],
+  [
+   "Letiště Luton, bezpečnostní kontrola",
+   "https://www.london-luton.co.uk/inside-lla/security"
+  ],
+  [
+   "Letiště Luton, pasová kontrola",
+   "https://www.london-luton.co.uk/inside-lla/passport-control"
+  ]
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "overeno": "2026-12-30",
+ "predstih": 120,
+ "doprava": [
+  [
+   "Vlak Malpensa Express na Cadornu",
+   "asi 37 min z T1 na Milano Cadorna",
+   "15 €",
+   "Jezdí každých 30 minut. Nádraží T1 je v patře -1, nádraží T2 je v podzemí před příletovou halou."
+  ],
+  [
+   "Vlak Malpensa Express na Centrale",
+   "asi 51 min z T1 na Milano Centrale",
+   "15 €",
+   "Jezdí každých 30 minut přes Porta Garibaldi. Jízdenku nemusíš označovat."
+  ],
+  [
+   "Autobus na Milano Centrale",
+   "",
+   "",
+   "Jezdí čtyři dopravci, dohromady asi každých 20 minut. V Terminálu 1 odjíždějí z patra -1 u nádraží."
+  ]
+ ],
+ "doprava_poznamka": "Z Terminálu 2 jede vlak o pár minut déle, poslední odjíždí na Cadornu v 0:20 a na Centrale ve 22:37.",
+ "tam": [
+  [
+   "Vlak Malpensa Express z Cadorny",
+   "asi 37 min na T1, asi 43 min na T2",
+   "15 €",
+   "Jezdí každých 30 minut z nástupiště 1, první v 4:57 a poslední ve 23:27."
+  ],
+  [
+   "Vlak Malpensa Express z Centrale",
+   "asi 51 min na T1, asi 57 min na T2",
+   "15 €",
+   "Jezdí každých 30 minut, první v 5:25 a poslední ve 23:25."
+  ],
+  [
+   "Autobus z Milano Centrale",
+   "",
+   "",
+   "Odjíždí z ulice Sammartini vedle nádraží, dohromady asi každých 20 minut."
+  ]
+ ],
+ "tam_poznamka": "Vlak staví nejdřív u Terminálu 1 a pak u Terminálu 2.",
+ "S": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "cesta"
+  ],
+  "prijezd": "Letiště má Terminál 1 a Terminál 2, ten slouží letům easyJet. Mezi terminály jezdí zdarma autobus, vlakem to stojí 2 €.",
+  "odbaveni": "",
+  "bezpecnost": "V Terminálu 1 smíš mít tekutiny v nádobách do 2 litrů a nevyndáváš je. V Terminálu 2 platí nádoby do 100 ml v průhledném sáčku, který ukážeš zvlášť.",
+  "cesta": "",
+  "chuze": 12
+ },
+ "N": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "pasy",
+   "cesta"
+  ],
+  "prijezd": "Letiště má Terminál 1 a Terminál 2, ten slouží letům easyJet. Mezi terminály jezdí zdarma autobus, vlakem to stojí 2 €.",
+  "odbaveni": "",
+  "bezpecnost": "V Terminálu 1 smíš mít tekutiny v nádobách do 2 litrů a nevyndáváš je. V Terminálu 2 platí nádoby do 100 ml v průhledném sáčku, který ukážeš zvlášť.",
+  "pasy": "",
+  "cesta": "",
+  "chuze": 12
+ },
+ "prilet": {
+  "ven": "",
+  "pasy": "",
+  "zavazadla": "",
+  "cedule": "",
+  "kontrola": "",
+  "prestup": "",
+  "mesto": "Vlak jede z patra -1 v Terminálu 1 a z podzemního nádraží před příletovou halou Terminálu 2. Autobusy stojí v Terminálu 1 v patře -1 u nádraží."
+ },
+ "tipy": [
+  "Pokladny vlaku na letišti mají otevřeno od 7:00 do 21:00. Lístek koupíš i na webu.",
+  "V Terminálu 2 si rychlejší průchod kontrolou koupíš platební kartou přímo u bran."
+ ],
+ "zdroje": [
+  [
+   "Malpensa Express, cesta na Terminál 1",
+   "https://www.malpensaexpress.it/en/lines-and-timetable/how-to-reach-malpensa/reaching-terminal-1/"
+  ],
+  [
+   "Malpensa Express, cesta na Terminál 2",
+   "https://www.malpensaexpress.it/en/lines-and-timetable/how-to-reach-malpensa/reaching-terminal-2/"
+  ],
+  [
+   "Letiště Malpensa, autobusem",
+   "https://www.milanomalpensa-airport.com/en/from-to/by-bus"
+  ],
+  [
+   "Letiště Malpensa, pravidla pro zavazadla",
+   "https://www.milanomalpensa-airport.com/en/assistance/baggage-rules"
+  ],
+  [
+   "Letiště Malpensa, spojení mezi terminály",
+   "https://www.milanomalpensa-airport.com/en/from-to/connections-with-terminals"
+  ],
+  [
+   "Letiště Malpensa, rychlý průchod kontrolou",
+   "https://www.milanomalpensa-airport.com/en/airport/fast-track"
+  ]
+ ]
+}

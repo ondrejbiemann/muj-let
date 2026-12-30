@@ -1,0 +1,112 @@
+{
+ "overeno": "2026-12-30",
+ "predstih": 120,
+ "doprava": [
+  [
+   "Vlak",
+   "asi 20 min na Manchester Piccadilly",
+   "od 3 £",
+   "Jezdí každých 10 minut z nádraží mezi terminály 2 a 3. K T3 je to asi 5 minut pěšky, k T2 asi 10."
+  ],
+  [
+   "Tramvaj",
+   "na zastávku Victoria v centru",
+   "",
+   "Jezdí každých 12 minut ze zastávky v budově nádraží. Platíš kartou přiložením, v aplikaci nebo v automatu."
+  ],
+  [
+   "Dálkový autobus",
+   "asi 25 min do centra",
+   "od 4 £",
+   ""
+  ]
+ ],
+ "doprava_poznamka": "Nádraží je mezi terminály 2 a 3, pěšky je to k terminálům 5 až 15 minut.",
+ "tam": [
+  [
+   "Vlak",
+   "asi 20 min z Manchester Piccadilly",
+   "od 3 £",
+   "Jezdí každých 10 minut, sedm dní v týdnu. Z nádraží na letišti je to k T3 asi 5 minut pěšky, k T2 asi 10."
+  ],
+  [
+   "Tramvaj",
+   "ze zastávky Victoria v centru",
+   "",
+   "Jezdí každých 12 minut až do budovy nádraží na letišti. O svátcích může jezdit jinak."
+  ],
+  [
+   "Dálkový autobus",
+   "asi 25 min z centra",
+   "od 4 £",
+   "Vysadí tě venku před letištěm."
+  ]
+ ],
+ "tam_poznamka": "",
+ "S": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "cesta"
+  ],
+  "prijezd": "Letiště má terminály 2 a 3, pěšky jsou od sebe 5 až 15 minut. Z Terminálu 3 létá jen Ryanair, terminál svého letu si ověř na webu letiště.",
+  "odbaveni": "Číslo přepážky najdeš po příchodu na obrazovkách. V Terminálu 2 jsou přepážky v horním patře, odbavit se můžeš i u samoobslužných automatů.",
+  "bezpecnost": "Tekutiny smíš mít jen v nádobách do 100 ml, sáček už není potřeba. Tekutiny i elektronika zůstávají při kontrole v příručním zavazadle.",
+  "cesta": "Po kontrole přijdeš do odletové haly s obchody a restauracemi.",
+  "chuze": 12
+ },
+ "N": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "pasy",
+   "cesta"
+  ],
+  "prijezd": "Letiště má terminály 2 a 3, pěšky jsou od sebe 5 až 15 minut. Z Terminálu 3 létá jen Ryanair, terminál svého letu si ověř na webu letiště.",
+  "odbaveni": "Číslo přepážky najdeš po příchodu na obrazovkách. V Terminálu 2 jsou přepážky v horním patře, odbavit se můžeš i u samoobslužných automatů.",
+  "bezpecnost": "Tekutiny smíš mít jen v nádobách do 100 ml, sáček už není potřeba. Tekutiny i elektronika zůstávají při kontrole v příručním zavazadle.",
+  "pasy": "",
+  "cesta": "Po kontrole přijdeš do odletové haly s obchody a restauracemi.",
+  "chuze": 12
+ },
+ "prilet": {
+  "ven": "Po příletu ze zahraničí projdeš hraniční kontrolou a pak si vyzvedneš kufr.",
+  "pasy": "",
+  "zavazadla": "",
+  "cedule": "V Terminálu 2 jdi podle cedulí Flight Transfer Centre.",
+  "kontrola": "",
+  "prestup": "Bez výstupu z letiště přestoupíš jen v Terminálu 2 a jen s jednou letenkou. Mezi terminály 2 a 3 musíš přes hraniční kontrolu, pro kufr a znovu přes odbavení i kontrolu.",
+  "mesto": "Vlaky i tramvaje jedou z nádraží mezi terminály 2 a 3, pěšky je to 5 až 15 minut."
+ },
+ "tipy": [
+  "Zrychlený průchod kontrolou má otevřeno od 3:00 do 22:00 a míst je omezeně.",
+  "Někteří dopravci berou kufry už večer před odletem. Ráno pak jdeš rovnou ke kontrole.",
+  "Ryanair přestupy nezajišťuje. Při vlastním přestupu si kufr vyzvedni a znovu se odbav."
+ ],
+ "zdroje": [
+  [
+   "Letiště Manchester, bezpečnostní kontrola",
+   "https://www.manchesterairport.co.uk/help/security/"
+  ],
+  [
+   "Letiště Manchester, vlakem",
+   "https://www.manchesterairport.co.uk/getting-to-and-from/by-train/"
+  ],
+  [
+   "Letiště Manchester, tramvají",
+   "https://www.manchesterairport.co.uk/getting-to-and-from/by-tram/"
+  ],
+  [
+   "Letiště Manchester, cesta do města",
+   "https://www.manchesterairport.co.uk/getting-to-and-from/manchester/"
+  ],
+  [
+   "Letiště Manchester, přestupy",
+   "https://www.manchesterairport.co.uk/help/connecting-flights/"
+  ],
+  [
+   "Letiště Manchester, odbavení",
+   "https://www.manchesterairport.co.uk/help/checking-in/"
+  ]
+ ]
+}

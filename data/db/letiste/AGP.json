@@ -1,0 +1,108 @@
+{
+ "overeno": "2026-12-30",
+ "predstih": 120,
+ "doprava": [
+  [
+   "Vlak C1",
+   "12 min do centra, 8 min na María Zambrano",
+   "",
+   "Jede ze stanice u letiště směrem Málaga Centro Alameda. Na María Zambrano přestoupíš na rychlovlaky."
+  ],
+  [
+   "Autobus Express",
+   "do centra na Paseo del Parque",
+   "4 €",
+   "Staví v přízemí u příletů a ve špičce jede každých 20 až 25 minut. Platíš kartou nebo hotově v autobuse."
+  ],
+  [
+   "Taxi",
+   "",
+   "nejméně 17,37 €",
+   "Stojí u příletů. Nejnižší cena z letiště je ve všední den 17,37 €, o víkendových nocích 24,93 €. Za kufr se platí 0,56 €."
+  ]
+ ],
+ "doprava_poznamka": "Z přízemí u příletů jezdí i dálkové autobusy do Marbelly, Estepony, Nerjy, Granady nebo Sevilly.",
+ "tam": [
+  [
+   "Vlak C1",
+   "12 min z centra, 8 min z María Zambrano",
+   "",
+   "Jeď linkou C1 směrem Fuengirola a vystup na stanici u letiště."
+  ],
+  [
+   "Autobus Express",
+   "z centra od Paseo del Parque",
+   "4 €",
+   "Staví i u autobusového nádraží, ve špičce jede každých 20 až 25 minut. Platíš kartou nebo hotově v autobuse."
+  ],
+  [
+   "Taxi",
+   "",
+   "",
+   "K ceně na taxametru se u jízdy na letiště připočítá 6,27 €."
+  ]
+ ],
+ "tam_poznamka": "",
+ "S": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "cesta"
+  ],
+  "prijezd": "Na lety po Španělsku a do Schengenu radí letiště přijet 2 hodiny před odletem.",
+  "odbaveni": "Číslo své přepážky najdeš na tabulích v odletové hale. Norwegian a Vueling tu mají i automaty na odbavení.",
+  "bezpecnost": "Kontrola je v odletové hale a vede ke všem gatům B, C i D. Před ní ukážeš palubní lístek, tekutiny a elektroniku vyndej z tašky.",
+  "cesta": "Gate svého letu najdeš za kontrolou na obrazovkách.",
+  "chuze": 12
+ },
+ "N": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "pasy",
+   "cesta"
+  ],
+  "prijezd": "Na lety mimo Schengen radí letiště přijet 3 hodiny před odletem.",
+  "odbaveni": "Číslo své přepážky najdeš na tabulích v odletové hale. Norwegian a Vueling tu mají i automaty na odbavení.",
+  "bezpecnost": "Kontrola je v odletové hale a vede ke všem gatům B, C i D. Před ní ukážeš palubní lístek, tekutiny a elektroniku vyndej z tašky.",
+  "pasy": "",
+  "cesta": "Gate svého letu najdeš za kontrolou na obrazovkách.",
+  "chuze": 12
+ },
+ "prilet": {
+  "ven": "Po vystoupení jdi podle cedulí do haly s výdejem zavazadel. Celnice je přímo v ní.",
+  "pasy": "Z letu mimo Schengen projdeš po vystoupení pasovou kontrolou.",
+  "zavazadla": "Číslo pásu ukážou obrazovky v hale. Kufry odbavené mimo Evropskou unii jezdí na pásech 31 až 34.",
+  "cedule": "",
+  "kontrola": "",
+  "prestup": "",
+  "mesto": "Autobus do centra, dálkové autobusy i taxi najdeš v přízemí u příletů. Vlak C1 jede ze stanice u letiště."
+ },
+ "tipy": [],
+ "zdroje": [
+  [
+   "Letiště Málaga, vlak",
+   "https://www.aena.es/en/malaga-costa-del-sol/getting-there/trains.html"
+  ],
+  [
+   "Letiště Málaga, autobusy",
+   "https://www.aena.es/en/malaga-costa-del-sol/getting-there/bus.html"
+  ],
+  [
+   "Letiště Málaga, taxi",
+   "https://www.aena.es/en/malaga-costa-del-sol/getting-there/taxi.html"
+  ],
+  [
+   "Letiště Málaga, odlety",
+   "https://www.aena.es/en/malaga-costa-del-sol/airport-services/categories/departures-area.html"
+  ],
+  [
+   "Letiště Málaga, přílety",
+   "https://www.aena.es/en/malaga-costa-del-sol/airport-services/categories/arrivals-area.html"
+  ],
+  [
+   "Dopravní podnik Málaga, linka Express na letiště",
+   "https://www.emtmalaga.es/linea-express-aeropuerto"
+  ]
+ ]
+}

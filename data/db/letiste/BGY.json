@@ -1,0 +1,114 @@
+{
+ "overeno": "2026-12-30",
+ "predstih": 120,
+ "doprava": [
+  [
+   "Autobus ATB Airport Bus do Bergama",
+   "asi 15 min na nádraží v Bergamu",
+   "2,40 € předem, 3 € ve voze",
+   "Jede každých 20 minut, pokračuje do centra a do Città Alta. Kartou ve voze stojí 2,80 €."
+  ],
+  [
+   "Autobus Terravision do Milána",
+   "asi 50 min na Milano Centrale",
+   "od 5 €",
+   "Jede každých 30 minut, nonstop a bez zastávek. Na zastávce buď 15 minut před odjezdem."
+  ],
+  [
+   "Autobus Orio Shuttle do Milána",
+   "asi 50 min na Milano Centrale",
+   "od 8 €",
+   "Jezdí denně včetně svátků. Autobusy do Milána odjíždějí z příletové části."
+  ],
+  [
+   "Taxi",
+   "",
+   "do Bergama asi 17 až 20 €",
+   "Stojí nonstop u východu z příletů, dveře 1. Do centra Milána vyjde asi na 110 až 120 €."
+  ]
+ ],
+ "doprava_poznamka": "Do Milána jezdí z letiště také autobusy Autostradale a Flibco.",
+ "tam": [
+  [
+   "Autobus ATB Airport Bus z Bergama",
+   "asi 15 min od nádraží v Bergamu",
+   "2,40 € předem, 3 € ve voze",
+   "Jede každých 20 minut z Città Alta přes Porta Nuova a nádraží. Platí na něj lístek pro tři zóny."
+  ],
+  [
+   "Autobus Terravision z Milána",
+   "asi 50 min z Milano Centrale",
+   "od 5 €",
+   "Jede každých 30 minut přímo bez zastávek."
+  ],
+  [
+   "Autobus Orio Shuttle z Milána",
+   "asi 50 min z Milano Centrale",
+   "od 8 €",
+   "Jezdí denně včetně svátků."
+  ]
+ ],
+ "tam_poznamka": "",
+ "S": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "cesta"
+  ],
+  "prijezd": "",
+  "odbaveni": "Letiště má jeden terminál. Odlety a 35 přepážek jsou v prvním patře.",
+  "bezpecnost": "Kontrola je v prvním patře, od listopadu 2025 v nové hale se 14 linkami. Tekutiny smíš mít do 2 litrů a elektroniku necháváš v tašce.",
+  "cesta": "Do Schengenu se létá od gatů A1 až A15. K většině letadel tě od gatu odveze autobus.",
+  "chuze": 12
+ },
+ "N": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "pasy",
+   "cesta"
+  ],
+  "prijezd": "",
+  "odbaveni": "Letiště má jeden terminál. Odlety a 35 přepážek jsou v prvním patře.",
+  "bezpecnost": "Kontrola je v prvním patře, od listopadu 2025 v nové hale se 14 linkami. Tekutiny smíš mít do 2 litrů a elektroniku necháváš v tašce.",
+  "pasy": "Pasová kontrola je u gatů B, odkud se létá mimo Schengen.",
+  "cesta": "Mimo Schengen se létá od gatů B1 až B5. K většině letadel tě od gatu odveze autobus.",
+  "chuze": 12
+ },
+ "prilet": {
+  "ven": "",
+  "pasy": "",
+  "zavazadla": "Přílety jsou v přízemí. Ztracená zavazadla řeší kancelář v příletové části, otevřeno má ve všední dny 9 až 12 a 14 až 17 hodin.",
+  "cedule": "",
+  "kontrola": "",
+  "prestup": "",
+  "mesto": "Autobusy do Milána odjíždějí z příletové části. Taxi stojí u východu z příletů, dveře 1."
+ },
+ "tipy": [
+  "Úschovna zavazadel je v příletech, otevřeno má 8:00 až 23:45 a stojí 5 € za kus na den.",
+  "Turistický lístek ATB na 24 nebo 72 hodin platí i na autobus na letiště, zavazadlo je v ceně.",
+  "Přednostní průchod kontrolou Fast Track se dá koupit od 6 €."
+ ],
+ "zdroje": [
+  [
+   "ATB Bergamo, Airport Bus",
+   "https://www.atb.bergamo.it/en/atb-network/tourism-in-bergamo/airport-bus"
+  ],
+  [
+   "Terravision, autobus letiště Bergamo–Milán",
+   "https://www.terravision.eu/airport_transfer/bus-bergamo-airport-milan/"
+  ],
+  [
+   "Orio Shuttle",
+   "https://www.orioshuttle.com/en/"
+  ],
+  [
+   "Aeroporto.net (neoficiální), spojení z letiště Bergamo",
+   "https://www.aeroporto.net/aeroporto-bergamo-orio-al-serio/collegamenti-aeroporto-bergamo-orio-al-serio/"
+  ],
+  [
+   "Aeroporto.net (neoficiální), terminál letiště Bergamo",
+   "https://www.aeroporto.net/aeroporto-bergamo-orio-al-serio/terminal-aeroporto-bergamo-orio-al-serio/"
+  ]
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "overeno": "2026-12-30",
+ "predstih": 120,
+ "doprava": [
+  [
+   "Autobus C-6",
+   "do centra Alicante a k nádraží",
+   "",
+   "Jede nonstop ze zastávky u odletů, v noci každých 30 minut. Staví i u tramvaje na Plaza de los Luceros."
+  ],
+  [
+   "Taxi",
+   "",
+   "",
+   "Stojí u příletů. K ceně se na letišti připočítává příplatek 4,25 €."
+  ],
+  [
+   "Autobusy Alsa",
+   "do Benidormu přímo, dál Calpe, Dénia a Jávea",
+   "",
+   "Odjíždějí ze stejné zastávky u odletů. Do Murcie jede přímý spoj asi 55 minut, do Torreviejy asi 40 minut."
+  ]
+ ],
+ "doprava_poznamka": "Cenu jízdenky na C-6 letiště neuvádí a ostatní zdroje se liší, proto tu chybí.",
+ "tam": [
+  [
+   "Autobus C-6",
+   "z centra Alicante",
+   "",
+   "Jede nonstop, v noci každých 30 minut. Nastoupit můžeš u nádraží nebo u tramvaje na Plaza de los Luceros."
+  ],
+  [
+   "Taxi",
+   "",
+   "",
+   "U jízd na letiště a z něj se k ceně připočítává příplatek 4,25 €."
+  ]
+ ],
+ "tam_poznamka": "Autobus C-6 tě vysadí u odletů.",
+ "S": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "cesta"
+  ],
+  "prijezd": "Na vnitrostátní lety a lety do Schengenu přijeď dvě hodiny předem.",
+  "odbaveni": "Přepážky jsou v patře P2. Číslo té své najdeš na obrazovkách.",
+  "bezpecnost": "Před kontrolou ti zkontrolují palubní lístek. Tekutiny jen do 100 ml v litrovém průhledném sáčku, sáček i elektroniku dej zvlášť do přepravky.",
+  "cesta": "Gate najdeš na obrazovkách, rozhlasem ho letiště nehlásí.",
+  "chuze": 12
+ },
+ "N": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "pasy",
+   "cesta"
+  ],
+  "prijezd": "Na lety mimo Schengen přijeď tři hodiny předem.",
+  "odbaveni": "Přepážky jsou v patře P2. Číslo té své najdeš na obrazovkách.",
+  "bezpecnost": "Před kontrolou ti zkontrolují palubní lístek. Tekutiny jen do 100 ml v litrovém průhledném sáčku, sáček i elektroniku dej zvlášť do přepravky.",
+  "pasy": "Pasovou kontrolou projdeš jen při letu mimo Schengen. Stačí pas, do některých zemí i občanský průkaz.",
+  "cesta": "Gate najdeš na obrazovkách, rozhlasem ho letiště nehlásí.",
+  "chuze": 12
+ },
+ "prilet": {
+  "ven": "Po vystoupení jdi podle cedulí k výdeji zavazadel, který patří k tvému letu.",
+  "pasy": "Z letu mimo Schengen jdeš po vystoupení nejdřív přes pasovou kontrolu.",
+  "zavazadla": "Letiště má 14 pásů a dva pro nadměrná zavazadla. Číslo pásu ukážou obrazovky.",
+  "cedule": "",
+  "kontrola": "",
+  "prestup": "",
+  "mesto": "Autobusy jezdí ze zastávky u odletové silnice. Taxi stojí u příletové silnice."
+ },
+ "tipy": [
+  "Oficiální taxi poznáš podle zeleného pruhu a znaku města Elche na předních dveřích.",
+  "Přednostní průchod kontrolou Fast Lane si může koupit kdokoli.",
+  "Když se odbavíš předem, vytiskni si palubní lístek. Některé aerolinky si za nové vystavení na letišti účtují poplatek."
+ ],
+ "zdroje": [
+  [
+   "Aena, letiště Alicante: autobusy",
+   "https://www.aena.es/en/alicante-elche-miguel-hernandez/how-to-get-there/bus.html"
+  ],
+  [
+   "Aena, letiště Alicante: taxi",
+   "https://www.aena.es/en/alicante-elche-miguel-hernandez/how-to-get-there/taxi.html"
+  ],
+  [
+   "Aena, letiště Alicante: odlety",
+   "https://www.aena.es/en/alicante-elche-miguel-hernandez/airport-services/categories/departures-area.html"
+  ],
+  [
+   "Aena, letiště Alicante: přílety",
+   "https://www.aena.es/en/alicante-elche-miguel-hernandez/airport-services/categories/arrivals-area.html"
+  ],
+  [
+   "Aena, příruční zavazadlo a tekutiny",
+   "https://www.aena.es/en/passengers/baggage-controls/hand-luggage.html"
+  ],
+  [
+   "The Olive Press, posílení autobusu C-6 (květen 2026)",
+   "https://www.theolivepress.es/spain-news/2026/05/27/alicantes-airport-bus-route-is-being-upgraded-from-june-with-more-buses-and-shorter-waits-all-you-need-to-know/"
+  ]
+ ]
+}

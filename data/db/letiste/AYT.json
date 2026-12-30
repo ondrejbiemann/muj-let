@@ -1,0 +1,107 @@
+{
+ "overeno": "2026-12-30",
+ "predstih": 120,
+ "doprava": [
+  [
+   "Tramvaj AntRay",
+   "asi 45 až 50 min do centra",
+   "",
+   "Jede přes centrum (Meydan) a autobusové nádraží až na Fatih. První jede asi v 6:00, poslední kolem 23:30."
+  ],
+  [
+   "Městský autobus",
+   "na autobusové nádraží nebo do centra",
+   "",
+   "Odjezdy najdeš v aplikaci Antalyakart."
+  ],
+  [
+   "Taxi",
+   "asi 20 min autem do centra",
+   "",
+   "Stanoviště jsou před východy z příletů u všech terminálů. Ceník visí u stanoviště."
+  ]
+ ],
+ "doprava_poznamka": "Mezi terminály jezdí každých 20 minut zdarma autobus, staví před odlety. Terminál 2 je od Terminálu 1 asi 2,5 km.",
+ "tam": [
+  [
+   "Tramvaj AntRay",
+   "asi 45 až 50 min z centra",
+   "",
+   "Jede z konečné Fatih přes autobusové nádraží a centrum (Meydan) na letiště."
+  ],
+  [
+   "Městský autobus",
+   "z autobusového nádraží nebo z centra",
+   "",
+   "Odjezdy najdeš v aplikaci Antalyakart."
+  ],
+  [
+   "Taxi",
+   "asi 20 min autem z centra",
+   "",
+   "Vysadí tě v patře odletů u tvého terminálu. Stát se tam smí nejvýš 2 minuty."
+  ]
+ ],
+ "tam_poznamka": "Předem si ověř, ze kterého terminálu letíš. Terminál 2 je od ostatních asi 2,5 km.",
+ "S": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "cesta"
+  ],
+  "prijezd": "Letiště radí být u odbavení 2 až 3 hodiny před odletem. Vnitrostátní terminál je propojený s Terminálem 1 a dojdeš mezi nimi pěšky.",
+  "odbaveni": "Přepážky jsou v přízemí. Tu svou najdeš na obrazovkách podle čísla letu.",
+  "bezpecnost": "Kontrola je jedna společná, projdeš jí před vstupem k gatům.",
+  "cesta": "Gaty jsou blízko sebe. Od obchodů a restaurací k nim dojdeš nejvýš za 5 minut.",
+  "chuze": 5
+ },
+ "N": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "pasy",
+   "cesta"
+  ],
+  "prijezd": "Letiště radí být u odbavení 2 až 3 hodiny před odletem. Mezinárodní terminály jsou dva, ten svůj najdeš podle aerolinky na webu letiště.",
+  "odbaveni": "Přepážky jsou v přízemí. Tu svou najdeš na obrazovkách podle čísla letu.",
+  "bezpecnost": "Kontrola je jedna společná, projdeš jí před vstupem k gatům.",
+  "pasy": "U pasové přepážky ukážeš platný pas nebo občanský průkaz. Doklad musí platit nejméně do návratu.",
+  "cesta": "Gaty jsou blízko sebe. Od obchodů a restaurací k nim dojdeš nejvýš za 5 minut.",
+  "chuze": 5
+ },
+ "prilet": {
+  "ven": "",
+  "pasy": "Kdo potřebuje vízum, vyřídí ho u přepážek v příletové hale ještě před pasovou kontrolou.",
+  "zavazadla": "Za pasovou kontrolou je hala s výdejem zavazadel, vozíky jsou zdarma. Pak projdeš celnicí, bez zboží k proclení zeleným pruhem.",
+  "cedule": "",
+  "kontrola": "",
+  "prestup": "",
+  "mesto": "K tramvaji jdi podle cedulí AntRay. Taxi stojí před východy z příletů."
+ },
+ "tipy": [
+  "Autobusy cestovních kanceláří čekají venku před terminálem. Hledej přepážku své kanceláře.",
+  "Mezi Terminálem 1 a 2 jezdí zdarma autobus každých 20 minut, zastávku má před odlety."
+ ],
+ "zdroje": [
+  [
+   "Letiště Antalya, doprava",
+   "https://www.antalya-airport.aero/en-EN/transportation"
+  ],
+  [
+   "Letiště Antalya, autobusy a tramvaj",
+   "https://www.antalya-airport.aero/passengers-visitors/transportation/buses-and-mass-transport"
+  ],
+  [
+   "Letiště Antalya, odlet",
+   "https://www.antalya-airport.aero/passengers-visitors/passenger-guide/departing-from-ayt"
+  ],
+  [
+   "Letiště Antalya, přílet",
+   "https://www.antalya-airport.aero/passengers-visitors/passenger-guide/arrival-in-antalya"
+  ],
+  [
+   "Ulasimtransfer (neoficiální), tramvaj z letiště (květen 2026)",
+   "https://ulasimtransfer.com/en/blogs/what-time-does-the-tram-from-antalya-airport-run"
+  ]
+ ]
+}

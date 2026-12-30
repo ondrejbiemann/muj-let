@@ -1,0 +1,84 @@
+{
+ "overeno": "2026-12-30",
+ "predstih": 120,
+ "doprava": [
+  [
+   "Autobus Havabus na Taksim",
+   "asi 1,5 hodiny na náměstí Taksim",
+   "485 TL",
+   "Jede každých 30 minut od 6:30 do 1:30. Odjíždí od východu 1 stanice metra u letiště."
+  ],
+  [
+   "Autobus Havabus do Kadıköy",
+   "asi 60 min na nábřeží v Kadıköy",
+   "300 TL",
+   "Jede zhruba každých 45 minut od 5:45 do 1:30. Odjíždí od východu 1 stanice metra u letiště."
+  ]
+ ],
+ "doprava_poznamka": "Pro zpožděné lety jezdí Havabus i mezi 1:00 a 4:00. Doba jízdy autobusem hodně záleží na provozu.",
+ "tam": [
+  [
+   "Autobus Havabus z Taksimu",
+   "asi 1,5 hodiny z náměstí Taksim",
+   "485 TL",
+   "Jede každých 30 minut od 3:00 do 22:00. Odjíždí od východu z metra u parku Gezi."
+  ],
+  [
+   "Autobus Havabus z Kadıköy",
+   "asi 60 min z nábřeží v Kadıköy",
+   "300 TL",
+   "Jede od 3:15 do 23:15, přes den každých 45 minut. Odjíždí ze zastávek autobusů na nábřeží."
+  ]
+ ],
+ "tam_poznamka": "Doba jízdy autobusem hodně záleží na provozu, nech si rezervu.",
+ "S": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "cesta"
+  ],
+  "prijezd": "",
+  "odbaveni": "",
+  "bezpecnost": "",
+  "cesta": "",
+  "chuze": 12
+ },
+ "N": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "pasy",
+   "cesta"
+  ],
+  "prijezd": "",
+  "odbaveni": "",
+  "bezpecnost": "",
+  "pasy": "",
+  "cesta": "",
+  "chuze": 12
+ },
+ "prilet": {
+  "ven": "",
+  "pasy": "",
+  "zavazadla": "",
+  "cedule": "",
+  "kontrola": "",
+  "prestup": "",
+  "mesto": "Havabus odjíždí od východu 1 stanice metra Sabiha Gökçen."
+ },
+ "tipy": [],
+ "zdroje": [
+  [
+   "Havabus, linka Taksim a letiště",
+   "https://www.havabus.com/yolcuservisi/taksim-sabihagokcenhavalimani.aspx"
+  ],
+  [
+   "Havabus, linka Kadıköy a letiště",
+   "https://www.havabus.com/yolcuservisi/kadikoy-sabihagokcenhavalimani.aspx"
+  ],
+  [
+   "Havabus, jízdní řády",
+   "https://www.havabus.com/"
+  ]
+ ]
+}

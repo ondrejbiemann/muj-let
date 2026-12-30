@@ -1,0 +1,112 @@
+{
+ "overeno": "2026-12-30",
+ "predstih": 120,
+ "doprava": [
+  [
+   "Tramvaj",
+   "do 35 min do centra",
+   "7,90 £",
+   "Zastávka je hned u terminálu, vede k ní krytý chodník. Jede každých 7 minut. Zpáteční lístek stojí 9,50 £."
+  ],
+  [
+   "Autobus Airlink 100",
+   "asi 30 min na Waverley Bridge",
+   "6 £",
+   "Jezdí nonstop, přes den až každých 10 minut, v noci po 20 minutách. Zpáteční lístek stojí 8,50 £."
+  ],
+  [
+   "Autobusy 17 a 18",
+   "linka 17 asi 50 min na Ocean Terminal",
+   "2,40 £",
+   "Běžné městské linky za městské jízdné. Jedou okrajem města, do středu ne."
+  ]
+ ],
+ "doprava_poznamka": "Lístek kup před nástupem, ve voze stojí 10 £.",
+ "tam": [
+  [
+   "Tramvaj",
+   "do 35 min z centra",
+   "7,90 £",
+   "Potřebuješ lístek pro letištní zónu, městský nestačí. Vystup na konečné Edinburgh Airport."
+  ],
+  [
+   "Autobus Airlink 100",
+   "asi 30 min z Waverley Bridge",
+   "6 £",
+   "Jezdí nonstop, přes den až každých 10 minut, v noci po 20 minutách."
+  ],
+  [
+   "Autobus 17",
+   "asi 50 min z Ocean Terminal",
+   "2,40 £",
+   "Jede přes Newhaven, Granton a Ingliston Park and Ride."
+  ]
+ ],
+ "tam_poznamka": "",
+ "S": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "cesta"
+  ],
+  "prijezd": "",
+  "odbaveni": "",
+  "bezpecnost": "Díky novým skenerům necháš tekutiny i velkou elektroniku v tašce. Každá nádoba smí mít až 2 litry.",
+  "cesta": "",
+  "chuze": 12
+ },
+ "N": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "pasy",
+   "cesta"
+  ],
+  "prijezd": "",
+  "odbaveni": "",
+  "bezpecnost": "Díky novým skenerům necháš tekutiny i velkou elektroniku v tašce. Každá nádoba smí mít až 2 litry.",
+  "pasy": "",
+  "cesta": "",
+  "chuze": 12
+ },
+ "prilet": {
+  "ven": "",
+  "pasy": "",
+  "zavazadla": "",
+  "cedule": "",
+  "kontrola": "",
+  "prestup": "",
+  "mesto": "Tramvaj jede ze zastávky hned vedle terminálu, dojdeš k ní krytým chodníkem."
+ },
+ "tipy": [
+  "Lístek na tramvaj kup v automatu na zastávce nebo v aplikaci a nastup do 30 minut. Bez lístku zaplatíš ve voze 10 £.",
+  "Když platíš tramvaj přiložením karty, přilož ji i při výstupu. Jinak ti naúčtují plné letištní jízdné.",
+  "Při návratu si ověř pravidla na letišti, odkud poletíš zpět. Limit 100 ml na tekutiny jinde často pořád platí."
+ ],
+ "zdroje": [
+  [
+   "Edinburgh Trams, jízdenky a ceny",
+   "https://edinburghtrams.com/tickets"
+  ],
+  [
+   "Edinburgh Trams, zastávka Edinburgh Airport",
+   "https://edinburghtrams.com/stop/edinburgh-airport"
+  ],
+  [
+   "Lothian Buses, autobusy na letiště",
+   "https://www.lothianbuses.com/our-services/airport-buses/"
+  ],
+  [
+   "Lothian Buses, uzavírka Princes Street a linky 17 a 18",
+   "https://www.lothianbuses.com/news/2026/07/partial-closure-of-princes-street/"
+  ],
+  [
+   "Edinburgh.org, veřejná doprava",
+   "https://edinburgh.org/planning/getting-around/public-transport/"
+  ],
+  [
+   "STV News, Edinburgh zrušil limit 100 ml (červenec 2025)",
+   "https://news.stv.tv/east-central/edinburgh-first-airport-in-scotland-to-lift-100ml-liquids-security-rule-as-new-scanners-installed-at-security"
+  ]
+ ]
+}

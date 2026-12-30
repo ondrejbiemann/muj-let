@@ -1,0 +1,114 @@
+{
+ "overeno": "2026-12-30",
+ "predstih": 120,
+ "doprava": [
+  [
+   "Vlak",
+   "20 až 25 min na Gara de Nord",
+   "7 lei",
+   "Jede zhruba každých 40 minut, i v noci. Lístek kup předem v pokladně, automatu nebo aplikaci, u průvodčího stojí 14 lei."
+  ],
+  [
+   "Autobus 100",
+   "necelá hodina na Piața Unirii",
+   "3 lei",
+   "Jede nonstop, ve dne po 15 minutách, v noci po 30. Platíš přiložením karty v autobuse, lístek platí 90 minut."
+  ],
+  [
+   "Taxi",
+   "",
+   "2,29 až 3,50 lei za km",
+   "Objednej ho na dotykové obrazovce v příletové hale nebo jdi na oficiální stanoviště u východu. Lístek s číslem vozu si nech."
+  ],
+  [
+   "Uber nebo Bolt",
+   "",
+   "",
+   "Místo, kde nastoupíš, ti ukáže aplikace. Ve špičce bývá dražší než taxi."
+  ]
+ ],
+ "doprava_poznamka": "Kvůli stavbě u příletů staví autobus 100 jen u odletové haly. Zastávka se jmenuje Aeroport Henri Coandă.",
+ "tam": [
+  [
+   "Vlak",
+   "20 až 25 min z Gara de Nord",
+   "7 lei",
+   "Jede zhruba každých 40 minut, i v noci, vystup na stanici Aeroport Henri Coandă T1. U průvodčího stojí lístek 14 lei."
+  ],
+  [
+   "Autobus 100",
+   "necelá hodina z Piața Unirii",
+   "3 lei",
+   "Jede nonstop, ve dne po 15 minutách, v noci po 30. Platíš kartou v autobuse, vystup na zastávce Aeroport Henri Coandă."
+  ],
+  [
+   "Taxi, Uber nebo Bolt",
+   "",
+   "2,29 až 3,50 lei za km",
+   "Cena za kilometr platí pro licencované taxi. V aplikacích se cena mění podle poptávky."
+  ]
+ ],
+ "tam_poznamka": "",
+ "S": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "cesta"
+  ],
+  "prijezd": "Odlety a přílety jsou ve dvou propojených halách. Autobus 100 tě vysadí přímo u odletů.",
+  "odbaveni": "",
+  "bezpecnost": "Od 11. března 2026 smíš mít tekutiny v nádobách do 2 litrů. Platí to jen pro ty, kdo tady cestu začínají.",
+  "pasy": "",
+  "cesta": "",
+  "chuze": 12
+ },
+ "N": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "pasy",
+   "cesta"
+  ],
+  "prijezd": "Odlety a přílety jsou ve dvou propojených halách. Autobus 100 tě vysadí přímo u odletů.",
+  "odbaveni": "",
+  "bezpecnost": "Od 11. března 2026 smíš mít tekutiny v nádobách do 2 litrů. Platí to jen pro ty, kdo tady cestu začínají.",
+  "pasy": "",
+  "cesta": "",
+  "chuze": 12
+ },
+ "prilet": {
+  "ven": "",
+  "pasy": "",
+  "zavazadla": "",
+  "cedule": "",
+  "kontrola": "Při přestupu pro tebe volnější pravidlo neplatí. Tekutiny měj dál v nádobách nejvýš po 100 ml.",
+  "prestup": "",
+  "mesto": "Na autobus 100 jdi podle cedulí k odletům, k vlaku vedou cedule z terminálu. Taxi si objednáš na obrazovkách hned za pásy se zavazadly."
+ },
+ "tipy": [
+  "Lístek z autobusu 100 platí 90 minut i na další linky městské dopravy.",
+  "Ve vlaku můžeš zaplatit i přiložením karty ke čtečce uvnitř vozu. Vyjde to levněji než u průvodčího."
+ ],
+ "zdroje": [
+  [
+   "CFR Călători, vlak na letiště a ceny",
+   "https://cfrcalatori.ro/en/?p=4332"
+  ],
+  [
+   "In Your Pocket, doprava z letiště (prosinec 2026)",
+   "https://www.inyourpocket.com/romania/bucharest/articles/getting-around-bucharest-airport-trains-and-metro"
+  ],
+  [
+   "In Your Pocket, letiště Otopeni",
+   "https://www.inyourpocket.com/romania/bucharest/venues/otopeni-henri-coanda-airport-otp"
+  ],
+  [
+   "Economedia, zastávka autobusu 100 (duben 2026)",
+   "https://economedia.ro/?p=333873"
+  ],
+  [
+   "Agerpres, tekutiny do 2 litrů (březen 2026)",
+   "https://agerpres.ro/english/2026/03/11/passengers-departing-from-bucharest-airports-can-carry-up-to-2-litres-lags-in-cabin-baggage--1536082"
+  ]
+ ]
+}

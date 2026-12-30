@@ -1,0 +1,129 @@
+{
+ "overeno": "2026-12-30",
+ "predstih": 120,
+ "doprava": [
+  [
+   "Vlak Leonardo Express",
+   "32 min na Roma Termini bez zastavení",
+   "14 €",
+   "Jede každých 15 minut od 5:38 do 23:27. Nádraží je hned u terminálů."
+  ],
+  [
+   "Regionální vlak FL1",
+   "27 min na Trastevere, 48 min na Tiburtina",
+   "8 €",
+   "Jede každých 15 minut, o víkendu po 30 minutách. Na Termini nejede. Papírový lístek si označ na nástupišti."
+  ],
+  [
+   "Autobus na Roma Termini",
+   "",
+   "",
+   "Jezdí víc dopravců celý den i v noci, třeba SIT, T.A.M. a Terravision. Autobusové nádraží je u příletů Terminálu 3."
+  ],
+  [
+   "Taxi",
+   "",
+   "55 € pevná cena",
+   "Platí do centra uvnitř Aureliánských hradeb včetně všech příplatků. Stojí před přílety Terminálu 1 a 3."
+  ]
+ ],
+ "doprava_poznamka": "Ceny autobusů letiště neuvádí, najdeš je u dopravců.",
+ "tam": [
+  [
+   "Vlak Leonardo Express",
+   "32 min z Roma Termini bez zastavení",
+   "14 €",
+   "Jede každých 15 minut od 4:50 do 23:05."
+  ],
+  [
+   "Regionální vlak FL1",
+   "27 min z Trastevere, 48 min z Tiburtiny",
+   "8 €",
+   "Jede každých 15 minut, o víkendu po 30 minutách. Z Termini nejede."
+  ],
+  [
+   "Taxi",
+   "",
+   "55 € pevná cena",
+   "Platí z centra uvnitř Aureliánských hradeb včetně všech příplatků."
+  ]
+ ],
+ "tam_poznamka": "",
+ "S": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "cesta"
+  ],
+  "prijezd": "Do Schengenu se většinou létá z Terminálu 1, mimo Schengen z Terminálu 3. Může se to změnit, řiď se palubním lístkem a tabulemi.",
+  "odbaveni": "",
+  "bezpecnost": "Kontrola je hned za odbavením. Tekutiny smíš mít v nádobách do 2 litrů a notebook i tablet nech v tašce.",
+  "cesta": "",
+  "chuze": 12
+ },
+ "N": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "pasy",
+   "cesta"
+  ],
+  "prijezd": "Do Schengenu se většinou létá z Terminálu 1, mimo Schengen z Terminálu 3. Může se to změnit, řiď se palubním lístkem a tabulemi.",
+  "odbaveni": "",
+  "bezpecnost": "Tekutiny smíš mít v nádobách do 2 litrů a notebook nech v tašce. Na přímé lety do USA a Izraele dál platí 100 ml v litrovém sáčku a elektronika jde ven.",
+  "pasy": "Automatickou bránou projdeš s biometrickým pasem EU od 12 let.",
+  "cesta": "Ke gatům E31 až E44 teď místo vláčku jezdí autobus, jdi podle cedulí.",
+  "chuze": 12
+ },
+ "prilet": {
+  "ven": "",
+  "pasy": "S biometrickým pasem EU můžeš od 12 let projít automatickou bránou. Cizinci mimo EU se při vstupu registrují v systému EES.",
+  "zavazadla": "",
+  "cedule": "",
+  "kontrola": "",
+  "prestup": "",
+  "mesto": "Nádraží je hned u terminálů, jdi podle cedulí k vlaku. Taxi stojí před přílety Terminálu 1 a 3, autobusy do města u Terminálu 3."
+ },
+ "tipy": [
+  "Rodiny s dětmi a těhotné mají u bezpečnostní kontroly vlastní pruh Family Lane.",
+  "Ceny taxi určuje město a mohou se změnit, před jízdou se podívej na ceník."
+ ],
+ "zdroje": [
+  [
+   "Letiště Řím Fiumicino, vlak",
+   "https://www.adr.it/web/aeroporti-di-roma-en/pax-fco-train"
+  ],
+  [
+   "Letiště Řím Fiumicino, taxi",
+   "https://www.adr.it/web/aeroporti-di-roma-en/pax-fco-taxi"
+  ],
+  [
+   "Letiště Řím Fiumicino, autobusy",
+   "https://www.adr.it/web/aeroporti-di-roma-en/pax-fco-bus"
+  ],
+  [
+   "Letiště Řím Fiumicino, bezpečnostní kontrola",
+   "https://www.adr.it/web/aeroporti-di-roma-en/pax-fco-cheks"
+  ],
+  [
+   "Letiště Řím Fiumicino, časté otázky",
+   "https://www.adr.it/web/aeroporti-di-roma-en/pax-fco-faq1"
+  ],
+  [
+   "Letiště Řím Fiumicino, který terminál",
+   "https://www.adr.it/web/aeroporti-di-roma-en/pax-fco-which-terminal"
+  ],
+  [
+   "Letiště Řím Fiumicino, automatické brány",
+   "https://www.adr.it/web/aeroporti-di-roma-en/e-gates"
+  ],
+  [
+   "Letiště Řím Fiumicino, hranice a celnice",
+   "https://www.adr.it/web/aeroporti-di-roma-en/pax-fco-immigration-and-customs"
+  ],
+  [
+   "Northleg, regionální vlak FL1",
+   "https://en.northleg.com/rome/transport/how-to-get-to-rome-from-fiumicino-airport/regional-train-fl1"
+  ]
+ ]
+}

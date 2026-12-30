@@ -1,0 +1,96 @@
+{
+ "overeno": "2026-12-30",
+ "predstih": 120,
+ "doprava": [
+  [
+   "Autobus 100E",
+   "asi 40 min na Deák Ferenc tér",
+   "2 500 Ft",
+   "Jezdí nonstop, ve dne každých 6 až 10 minut, v noci asi po 30 až 40 minutách. Staví i na Kálvin tér, lístek koupíš kartou v autobuse."
+  ],
+  [
+   "Autobus 200E a metro M3",
+   "na konečnou metra Kőbánya-Kispest",
+   "",
+   "Jezdí nonstop. Lístek na 100E v něm neplatí, potřebuješ běžnou jízdenku nebo předplatné."
+  ],
+  [
+   "Taxi",
+   "",
+   "",
+   "Jede se podle taxametru, nástupní sazba z letiště je 2 100 Ft."
+  ]
+ ],
+ "doprava_poznamka": "Lístek na 100E koupíš i v aplikaci BudapestGO nebo v automatu. S platným předplatným stojí jen 1 000 Ft.",
+ "tam": [
+  [
+   "Autobus 100E",
+   "asi 40 min z Deák Ferenc tér",
+   "2 500 Ft",
+   "Jezdí nonstop, ve dne každých 6 až 10 minut. Staví i na Kálvin tér, lístek koupíš kartou v autobuse."
+  ],
+  [
+   "Metro M3 a autobus 200E",
+   "z konečné metra Kőbánya-Kispest",
+   "",
+   "Jezdí nonstop. Lístek na 100E v něm neplatí, potřebuješ běžnou jízdenku nebo předplatné."
+  ],
+  [
+   "Taxi",
+   "",
+   "",
+   "Jede se podle taxametru, cena je stejná ve dne v noci u všech firem. Za jízdu na letiště se účtuje nástupní sazba 2 100 Ft."
+  ]
+ ],
+ "tam_poznamka": "",
+ "S": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "cesta"
+  ],
+  "prijezd": "",
+  "odbaveni": "",
+  "bezpecnost": "",
+  "cesta": "",
+  "chuze": 12
+ },
+ "N": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "pasy",
+   "cesta"
+  ],
+  "prijezd": "",
+  "odbaveni": "",
+  "bezpecnost": "",
+  "pasy": "",
+  "cesta": "",
+  "chuze": 12
+ },
+ "prilet": {
+  "ven": "",
+  "pasy": "",
+  "zavazadla": "",
+  "cedule": "",
+  "kontrola": "",
+  "prestup": "",
+  "mesto": ""
+ },
+ "tipy": [],
+ "zdroje": [
+  [
+   "BKK, autobus 100E na letiště",
+   "https://bkk.hu/en/travel-information/airport-express/"
+  ],
+  [
+   "BKK, ceny jízdenek",
+   "https://bkk.hu/en/tickets-and-passes/prices/single-tickets-valid-for-one-ride/"
+  ],
+  [
+   "BKK, taxi v Budapešti",
+   "https://bkk.hu/en/travel-information/taxi-services/"
+  ]
+ ]
+}

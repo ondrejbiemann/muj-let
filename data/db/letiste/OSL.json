@@ -1,0 +1,124 @@
+{
+ "overeno": "2026-12-30",
+ "predstih": 120,
+ "doprava": [
+  [
+   "Vlak Flytoget",
+   "asi 20 min na Oslo S",
+   "276 NOK",
+   "Jezdí každých 10 minut, brzy ráno, pozdě večer a o víkendech každých 20 minut."
+  ],
+  [
+   "Vlak Vy",
+   "na Oslo S",
+   "",
+   "Jezdí průměrně třikrát za hodinu. Lístek koupíš v automatu Entur nebo v aplikaci Vy."
+  ],
+  [
+   "Autobus Flybussen",
+   "40 až 50 min do centra",
+   "",
+   "Jezdí každých 20 minut každý den."
+  ],
+  [
+   "Taxi",
+   "asi 40 min na Oslo S",
+   "",
+   "Objednej si ho v automatu venku před příletovou halou, ukáže ceny všech taxi. Bez objednání nenastupuj."
+  ]
+ ],
+ "doprava_poznamka": "Lístek na Flytoget neplatí v jiných vlacích.",
+ "tam": [
+  [
+   "Vlak Flytoget",
+   "asi 20 min z Oslo S",
+   "276 NOK",
+   "Jezdí každých 10 minut, brzy ráno, pozdě večer a o víkendech každých 20 minut."
+  ],
+  [
+   "Vlak Vy",
+   "z Oslo S",
+   "",
+   "Jezdí průměrně třikrát za hodinu. Lístek koupíš v automatu Entur nebo v aplikaci Vy."
+  ],
+  [
+   "Autobus Flybussen",
+   "40 až 50 min z centra",
+   "",
+   "Jezdí každých 20 minut každý den."
+  ],
+  [
+   "Taxi",
+   "asi 40 min z Oslo S",
+   "",
+   "Řidič ti musí na požádání říct cenu ještě před jízdou."
+  ]
+ ],
+ "tam_poznamka": "",
+ "S": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "cesta"
+  ],
+  "prijezd": "",
+  "odbaveni": "",
+  "bezpecnost": "Tekutiny jen v nádobách do 100 ml v jednom průhledném litrovém sáčku a elektroniku vyndej. Nové skenery jsou zatím jen v pár pruzích a pravidla se nemění.",
+  "cesta": "",
+  "chuze": 12
+ },
+ "N": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "pasy",
+   "cesta"
+  ],
+  "prijezd": "",
+  "odbaveni": "",
+  "bezpecnost": "Tekutiny jen v nádobách do 100 ml v jednom průhledném litrovém sáčku a elektroniku vyndej. Nové skenery jsou zatím jen v pár pruzích a pravidla se nemění.",
+  "pasy": "",
+  "cesta": "",
+  "chuze": 12
+ },
+ "prilet": {
+  "ven": "",
+  "pasy": "",
+  "zavazadla": "",
+  "cedule": "Jdi podle cedulí Transfer nebo Connecting flights. Při přestupu ze zahraničí na vnitrostátní let jdi ke gatu D2 do žluté zóny Domestic Transfer.",
+  "kontrola": "Kdo nesplní podmínky pro Domestic Transfer, vyzvedne kufr, projde celnicí, znovu se odbaví a jde znovu přes bezpečnostní kontrolu.",
+  "prestup": "Když je na štítku kufru cílové letiště, letí kufr až tam. Když je na něm OSL, vyzvedni ho v Oslu a znovu odbav.",
+  "mesto": "Taxi stojí venku před příletovou halou mezinárodních letů v úrovni země."
+ },
+ "tipy": [
+  "Bezpečnostní kontrola se přestavuje do roku 2028. V odletové hale jsou stavební stěny a otevřené pruhy se mění.",
+  "S kartou Oslo Pass jedeš vlakem Vy bez dalšího lístku, na Flytoget neplatí.",
+  "Zóna Domestic Transfer u gatu D2 funguje od 7:00 asi do 23:00 a jen s jednou letenkou."
+ ],
+ "zdroje": [
+  [
+   "Flytoget, jízdné",
+   "https://flytoget.no/en/travel-information/tickets-and-fares/"
+  ],
+  [
+   "Visit Oslo, doprava z letiště",
+   "https://www.visitoslo.com/en/transport/transport-airport/oslo-gardermoen/"
+  ],
+  [
+   "Letiště Oslo, veřejná doprava",
+   "https://www.avinor.no/en/airport/oslo/info/public-transportation/"
+  ],
+  [
+   "Letiště Oslo, taxi",
+   "https://www.avinor.no/en/airport/oslo/info/Taxi/"
+  ],
+  [
+   "Letiště Oslo, přestup",
+   "https://www.avinor.no/en/airport/oslo/info/transfer/"
+  ],
+  [
+   "Avinor, nová bezpečnostní kontrola v Oslu",
+   "https://www.avinor.no/praktisk-info/sikkerhetskontrollen/osl--ny-sikkerhetskontroll/"
+  ]
+ ]
+}

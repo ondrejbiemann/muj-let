@@ -1,0 +1,118 @@
+{
+ "overeno": "2026-12-30",
+ "predstih": 120,
+ "doprava": [
+  [
+   "Autobus 60",
+   "na San Telmo a Santa Catalina v Las Palmas",
+   "2,30 € San Telmo, 2,95 € Santa Catalina",
+   "Jede přímo každých 30 minut ze zastávky u odletů v prvním patře. Z letiště první v 6:15, poslední ve 23:15."
+  ],
+  [
+   "Autobusy 1, 11 a 91",
+   "na San Telmo v Las Palmas",
+   "2,30 €",
+   "Linka 1 jede ve špičce asi každých 20 minut, linka 91 asi po hodině. Zastávka je u odletů v prvním patře."
+  ],
+  [
+   "Autobusy 66 a 90 na jih ostrova",
+   "na Playa del Inglés a Faro de Maspalomas",
+   "3,50 € a 4,05 €",
+   "Obě linky jedou asi každou hodinu ze zastávky u odletů v prvním patře."
+  ],
+  [
+   "Taxi",
+   "",
+   "",
+   "Stanoviště je venku v přízemí. Nástup stojí přes den 3,85 €, kilometr 1,35 € a letištní příplatek 2,10 €."
+  ]
+ ],
+ "doprava_poznamka": "V noci a o svátcích je taxi dražší, nástup 4,25 € a kilometr 1,55 €.",
+ "tam": [
+  [
+   "Autobus 60",
+   "ze Santa Cataliny a ze San Telma",
+   "2,30 € San Telmo, 2,95 € Santa Catalina",
+   "Jede každých 30 minut, ze Santa Cataliny z nástupiště 20, ze San Telma z nástupiště 24. První v 5:15, poslední ve 22:15."
+  ],
+  [
+   "Autobusy 1, 11 a 91",
+   "ze San Telma",
+   "2,30 €",
+   "Vystoupíš u odletů v prvním patře."
+  ],
+  [
+   "Taxi",
+   "",
+   "",
+   "K ceně se připočítává letištní příplatek 2,10 €."
+  ]
+ ],
+ "tam_poznamka": "Večer jezdí linka 60 jen jednou za hodinu.",
+ "S": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "cesta"
+  ],
+  "prijezd": "Na vnitrostátní lety a lety do Schengenu přijeď dvě hodiny předem.",
+  "odbaveni": "Přepážky jsou v horním patře.",
+  "bezpecnost": "Před kontrolou ti zkontrolují palubní lístek. Tekutiny jen do 100 ml v litrovém průhledném sáčku, sáček i elektroniku dej zvlášť do přepravky.",
+  "cesta": "Gate najdeš po kontrole na obrazovkách.",
+  "chuze": 12
+ },
+ "N": {
+  "term": "",
+  "poradi": [
+   "bezpecnost",
+   "pasy",
+   "cesta"
+  ],
+  "prijezd": "Na lety mimo Schengen přijeď tři hodiny předem.",
+  "odbaveni": "Přepážky jsou v horním patře.",
+  "bezpecnost": "Před kontrolou ti zkontrolují palubní lístek. Tekutiny jen do 100 ml v litrovém průhledném sáčku, sáček i elektroniku dej zvlášť do přepravky.",
+  "pasy": "Pasovou kontrolou projdeš jen při letu mimo Schengen. Stačí pas, do některých zemí i občanský průkaz.",
+  "cesta": "Gate najdeš po kontrole na obrazovkách.",
+  "chuze": 12
+ },
+ "prilet": {
+  "ven": "Po vystoupení jdi podle cedulí do haly s výdejem zavazadel, která patří k tvému letu.",
+  "pasy": "Z letu mimo Schengen jdeš po vystoupení nejdřív přes pasovou kontrolu.",
+  "zavazadla": "Výdej má dvě haly v přízemí. Číslo pásu ukážou obrazovky.",
+  "cedule": "",
+  "kontrola": "",
+  "prestup": "",
+  "mesto": "Autobusy jezdí od odletů v prvním patře. Taxi stojí venku v přízemí."
+ },
+ "tipy": [
+  "Ber taxi jen z označeného stanoviště u terminálu.",
+  "Přednostní průchod kontrolou Fast Lane si můžeš koupit.",
+  "Když se odbavíš předem, vytiskni si palubní lístek. Některé aerolinky si za nové vystavení na letišti účtují poplatek."
+ ],
+ "zdroje": [
+  [
+   "Aena, letiště Gran Canaria: autobusy",
+   "https://www.aena.es/en/gran-canaria/getting-there/bus.html"
+  ],
+  [
+   "Aena, letiště Gran Canaria: taxi",
+   "https://www.aena.es/en/gran-canaria/getting-there/taxi.html"
+  ],
+  [
+   "Aena, letiště Gran Canaria: odlety",
+   "https://www.aena.es/en/gran-canaria/airport-services/categories/departures-area.html"
+  ],
+  [
+   "Aena, letiště Gran Canaria: přílety",
+   "https://www.aena.es/en/gran-canaria/airport-services/categories/arrivals-area.html"
+  ],
+  [
+   "Aena, příruční zavazadlo a tekutiny",
+   "https://www.aena.es/en/passengers/baggage-controls/hand-luggage.html"
+  ],
+  [
+   "Global, linka 60",
+   "https://www.guaguasglobal.com/en/lineas-horarios/linea/?id=60"
+  ]
+ ]
+}
