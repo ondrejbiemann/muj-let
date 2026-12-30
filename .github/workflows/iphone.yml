@@ -1,13 +1,20 @@
-name: Sestavit aplikaci
+# Sestaví aplikaci pro iPhone (složka ios/) na počítači GitHubu s macOS. Spouští se ručně v záložce Actions
+# nebo po změně ve složce ios/. Výsledek MujLet.ipa je ke stažení u doběhnutého běhu.
+name: Aplikace pro iPhone
 on:
-  push: { branches: [main] }
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['ios/**', '.github/workflows/iphone.yml']
 jobs:
   iphone:
     runs-on: macos-26
     timeout-minutes: 45
+    defaults: { run: { working-directory: ios } }
     steps:
       - uses: actions/checkout@v4
+      - name: Webová část
+        run: bash pripravit.sh
       - run: brew install xcodegen
       - run: xcodegen generate
       - name: Aplikace pro iPhone
@@ -17,7 +24,10 @@ jobs:
           mkdir Payload && cp -R tel/Build/Products/Release-iphoneos/MujLet.app Payload/
           zip -qry MujLet.ipa Payload && ls -la MujLet.ipa
       - uses: actions/upload-artifact@v4
-        with: { name: MujLet, path: MujLet.ipa, compression-level: 0 }
+        with: { name: MujLet, path: ios/MujLet.ipa, compression-level: 0 }
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with: { name: sestaveni-log, path: ios/sestaveni.log, if-no-files-found: ignore }
       - name: Snímky ze simulátoru
         continue-on-error: true
         run: |
@@ -29,4 +39,4 @@ jobs:
           for i in 1 2 3; do sleep 25; xcrun simctl io $ID screenshot snimek$i.png; done
       - uses: actions/upload-artifact@v4
         if: always()
-        with: { name: snimky, path: "snimek*.png", if-no-files-found: ignore }
+        with: { name: snimky, path: "ios/snimek*.png", if-no-files-found: ignore }
