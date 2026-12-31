@@ -286,7 +286,7 @@ setInterval(() => { if (!document.hidden && !chystam) tabule(); }, 60000);
 // živá poloha letadla (adsb.lol přes vlastní server): podle ní se posune čas odletu a příletu, aby let v appce seděl se skutečností
 let polNe = 0, polBezi = false;
 async function poloha() {
-  const n = L, ted = Date.now(), T_ = n.arr - n.dep, p0 = n.depP || n.dep; if (polBezi || n.ukazka || chystam || !n.znak || polNe > 2 || document.hidden || ted < p0 - 40 * 6e4 || ted > n.arr + 2 * 36e5 || ted - (n.polZ || 0) < 40000) return; polBezi = true; n.polZ = ted;
+  const n = L, ted = Date.now(), T_ = n.arr - n.dep, p0 = n.depP || n.dep; if (polBezi || n.ukazka || chystam || !n.znak || polNe > 8 || document.hidden || ted < p0 - 40 * 6e4 || ted > n.arr + 2 * 36e5 || ted - (n.polZ || 0) < 40000) return; polBezi = true; n.polZ = ted;
   try { const r = await fetch(`${SRV}/poloha?znak=${encodeURIComponent(n.znak.trim())}`); if (!r.ok) throw Error('poloha ' + r.status); const a = await r.json(); polNe = 0; if (n !== L || chystam) return; if (!a || !a.je) { if (n.ziva) { n.ziva = null; hlavicka(); } return; }
     const km = (x) => uhel({ lat: a.lat, lon: a.lon }, x) * 6371, dOd = km(n.od), dKam = km(n.kam), nyni = Date.now(); let dep = n.dep, arr = n.arr, stav = '';
     if (a.zem && dOd < 12) { stav = 'z'; if (a.rychlost < 6 && nyni > n.dep - 6e4 && !(n.tabO && n.dep > nyni)) { dep = nyni + 3 * 6e4; arr = dep + T_; } /* po plánovaném odletu pořád stojí: odlet se posouvá */ }
