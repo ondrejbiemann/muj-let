@@ -38,7 +38,7 @@ const mistni = new Set(['127.0.0.1', '::1', '::ffff:127.0.0.1']);
 createServer(async (q, o) => {
   try {
     const u = new URL(q.url, 'http://x');
-    if (u.pathname === '/tabule') { const r = await odpoved('http://x' + q.url); o.writeHead(r.status, Object.fromEntries(r.headers)); return o.end(await r.text()); } // tabule letišť, stejný kód poběží na serveru
+    if (u.pathname === '/tabule' || u.pathname === '/poloha' || u.pathname === '/kurzy') { const r = await odpoved('http://x' + q.url); o.writeHead(r.status, Object.fromEntries(r.headers)); return o.end(await r.text()); } // tabule letišť, stejný kód poběží na serveru
     if (u.pathname.startsWith('/__mistni/')) {
       if (u.pathname.endsWith('/claude.js')) { o.writeHead(200, { 'content-type': TYPY['.js'], 'cache-control': 'no-store' }); return o.end(NAHRADA); }
       // Dotazy stojí peníze a zapisují: jen POST s JSON ze stejné stránky. Z jiného zařízení jen s volbou --sit.
